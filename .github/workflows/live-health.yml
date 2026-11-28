@@ -1,0 +1,30 @@
+name: Live Site Health Check
+
+on:
+  schedule:
+    # 12:00 UTC (7:00 AM ET / 8:00 AM EDT) — 1 hour after the daily 6:00 AM ET sweep
+    - cron: '0 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: live-health
+  cancel-in-progress: true
+
+jobs:
+  smoke-live:
+    name: Verify Live Production Edition (financialcrimes.fyi)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version-file: '.nvmrc'
+
+      - name: Run live production smoke check
+        run: node scripts/smoke-live.mjs --attempts 4 --delay-ms 3000

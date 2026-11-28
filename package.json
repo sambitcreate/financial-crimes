@@ -15,7 +15,8 @@
     "verify": "npm run validate:content && npm test && npm run check && npm run build:site",
     "rollup:recompute": "node scripts/recompute-rollup.mjs",
     "judge:slap": "node pipeline/judge-wrist-slap.mjs",
-    "deploy": "npm run verify && CI=1 wrangler deploy"
+    "smoke:live": "node scripts/smoke-live.mjs",
+    "deploy": "npm run verify && CI=1 wrangler deploy && npm run smoke:live"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.19",
