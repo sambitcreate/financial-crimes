@@ -953,6 +953,32 @@ button {
 .fc-ledger-strip-section {
   border-top: 1px solid var(--fc-rule-strong);
   padding: 12px 0 20px;
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 460px;
+}
+
+.fc-ledger-strip-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--fc-rule-light);
+}
+
+.fc-ledger-more-btn {
+  padding: 7px 14px;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.fc-ledger-strip-meta {
+  font-family: var(--fc-font-mono);
+  font-size: 11px;
+  color: var(--fc-ink-muted);
 }
 
 .fc-ledger-strip-head {

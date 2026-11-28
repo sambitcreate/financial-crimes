@@ -7,7 +7,7 @@ import RightRail from '../components/RightRail.astro';
 import { loadAllArticles, loadEdition, loadRollupStats } from '../loaders/articles';
 import { resolvePaintRef } from '../painting/refs-loader';
 import type { ArticleRecord } from '../schemas/article';
-import { listedArticles } from '../utils/ledger';
+import { HOME_LEDGER_INITIAL, HOME_LEDGER_STEP, listedArticles } from '../utils/ledger';
 import { penaltyLabel } from '../utils/format';
 import { PUBLISHER_LOGO_PATH, PUBLISHER_LOGO_SIZE } from '../layouts/article-meta';
 
@@ -86,8 +86,18 @@ const ledgerGridArticles = remaining.filter(
     !globalCompanions.some((c) => c.slug === a.slug)
 );
 
-// Only stories not already on the page; the section hides itself when everything is placed above
+// Keep the homepage HTML permanently bounded: render only the first batch in static HTML and
+// load further cases on demand from /ledger-index.json only when the reader clicks "See more".
 const bottomLedger = ledgerGridArticles;
+const initialBottomLedger = bottomLedger.slice(0, HOME_LEDGER_INITIAL);
+const initialHiddenLedgerCount = Math.max(0, bottomLedger.length - initialBottomLedger.length);
+const excludedOnHomeSlugs = [
+  ...placed,
+  ...(secondaryBlurb ? [secondaryBlurb.slug] : []),
+  ...wallStCompanions.map((a) => a.slug),
+  ...globalCompanions.map((a) => a.slug),
+  ...initialBottomLedger.map((a) => a.slug),
+];
 
 const displayDate = edition?.display_date ?? 'Thursday, Nov. 19, 2026';
 const editionDate = edition?.edition_date ?? '2026-11-19';
@@ -170,9 +180,16 @@ const orgJsonLd = {
           companionArticles={globalCompanions}
         />
 
-        {/* Compact Ledger Grid */}
-        {bottomLedger.length > 0 && (
-          <section class="fc-ledger-strip-section" aria-label="The Ledger">
+        {/* Compact Ledger Grid (capped initial render + lazy on-demand "See more") */}
+        {initialBottomLedger.length > 0 && (
+          <section
+            class="fc-ledger-strip-section"
+            id="fc-home-ledger-section"
+            aria-label="The Ledger"
+            data-excluded-slugs={excludedOnHomeSlugs.join(',')}
+            data-total-ledger={bottomLedger.length}
+            data-step={HOME_LEDGER_STEP}
+          >
             <div class="fc-ledger-strip-head">
               <h2 style="font-family: var(--fc-font-headline); font-size: 21px; font-weight: 700; margin: 0;">
                 The Ledger
@@ -182,8 +199,8 @@ const orgJsonLd = {
               </a>
             </div>
 
-            <div class="fc-ledger-strip-grid">
-              {bottomLedger.map((item) => (
+            <div class="fc-ledger-strip-grid" id="fc-home-ledger-grid">
+              {initialBottomLedger.map((item) => (
                 <article
                   class="fc-ledger-card"
                   data-story-card
@@ -220,6 +237,25 @@ const orgJsonLd = {
                 </article>
               ))}
             </div>
+
+            {initialHiddenLedgerCount > 0 && (
+              <div class="fc-ledger-strip-footer">
+                <button
+                  type="button"
+                  class="fc-btn-outline fc-ledger-more-btn"
+                  id="fc-home-ledger-more"
+                  data-requires-js
+                >
+                  See more cases ({initialHiddenLedgerCount} more)
+                </button>
+                <span class="fc-ledger-strip-meta" id="fc-home-ledger-status" role="status" aria-live="polite">
+                  Showing {initialBottomLedger.length} of {bottomLedger.length} ledger cases
+                </span>
+                <a href="/ledger" class="fc-see-more">
+                  Browse full Ledger ({allArticles.length}) &rsaquo;
+                </a>
+              </div>
+            )}
           </section>
         )}
       </div>
@@ -248,7 +284,10 @@ const orgJsonLd = {
 </style>
 
 <script>
-  const storyCards = document.querySelectorAll<HTMLElement>('[data-story-card]');
+  import { penaltyLabel } from '../utils/format';
+  import { HOME_LEDGER_STEP, selectMoreLedgerEntries, type LedgerEntry } from '../utils/ledger';
+
+  const getStoryCards = () => document.querySelectorAll<HTMLElement>('[data-story-card]');
   const notice = document.getElementById('fc-edition-notice');
   const noticeLabel = document.getElementById('fc-edition-notice-label');
   const noticeCount = document.getElementById('fc-edition-notice-count');
@@ -327,7 +366,7 @@ const orgJsonLd = {
     });
 
     const matchedStories = new Set<string>();
-    storyCards.forEach((card, idx) => {
+    getStoryCards().forEach((card, idx) => {
       if (key === 'all') {
         card.classList.remove('fc-edition-dimmed', 'fc-edition-match');
         return;
@@ -389,6 +428,149 @@ const orgJsonLd = {
       applyEdition(next, { syncUrl: true, emit: false });
     }
   }) as EventListener);
+
+  // Lazy on-demand "See more cases" for the homepage Ledger strip (zero upfront fetch)
+  const homeLedgerSection = document.getElementById('fc-home-ledger-section');
+  const homeLedgerGrid = document.getElementById('fc-home-ledger-grid');
+  const homeLedgerMoreBtn = document.getElementById('fc-home-ledger-more') as HTMLButtonElement | null;
+  const homeLedgerStatus = document.getElementById('fc-home-ledger-status');
+
+  if (homeLedgerSection && homeLedgerGrid && homeLedgerMoreBtn) {
+    const shownSlugs = new Set(
+      (homeLedgerSection.dataset.excludedSlugs || '')
+        .split(',')
+        .map((s) => s.trim())
+        .filter(Boolean)
+    );
+    const step = Math.max(1, Number(homeLedgerSection.dataset.step || HOME_LEDGER_STEP) || HOME_LEDGER_STEP);
+    const totalLedger = Math.max(0, Number(homeLedgerSection.dataset.totalLedger || 0) || 0);
+    let renderedCount = homeLedgerGrid.querySelectorAll('[data-story-card]').length;
+    let cachedEntries: LedgerEntry[] | null = null;
+    let fetchPromise: Promise<LedgerEntry[]> | null = null;
+
+    const loadLedgerEntries = async (): Promise<LedgerEntry[]> => {
+      if (cachedEntries) return cachedEntries;
+      if (!fetchPromise) {
+        fetchPromise = fetch('/ledger-index.json')
+          .then((res) => {
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            return res.json();
+          })
+          .then((data: { entries?: LedgerEntry[] }) => {
+            cachedEntries = Array.isArray(data.entries) ? data.entries : [];
+            return cachedEntries;
+          })
+          .catch((err) => {
+            fetchPromise = null;
+            throw err;
+          });
+      }
+      return fetchPromise;
+    };
+
+    const buildLedgerCard = (item: LedgerEntry): HTMLElement => {
+      const article = document.createElement('article');
+      article.className = 'fc-ledger-card';
+      article.dataset.storyCard = '';
+      article.dataset.edition = item.edition;
+      article.dataset.city = item.city.toLowerCase();
+
+      const top = document.createElement('div');
+      top.className = 'fc-ledger-card-top';
+
+      const eyebrow = document.createElement('span');
+      eyebrow.className = 'fc-eyebrow';
+      eyebrow.textContent = `${item.city} · ${item.agencies[0] ?? ''}`;
+      top.appendChild(eyebrow);
+
+      const badge = document.createElement('span');
+      if (item.slap_on_wrist_score !== null) {
+        badge.className =
+          item.slap_on_wrist_score >= 70
+            ? 'fc-score-badge fc-score-badge--high'
+            : 'fc-score-badge';
+        badge.textContent = `SLAP ${item.slap_on_wrist_score}`;
+      } else {
+        badge.className = 'fc-score-badge fc-score-badge--pending';
+        badge.textContent = 'PENDING';
+      }
+      top.appendChild(badge);
+      article.appendChild(top);
+
+      const h3 = document.createElement('h3');
+      h3.className = 'fc-ledger-card-title';
+      const link = document.createElement('a');
+      link.href = item.url;
+      link.className = 'fc-headline-link';
+      link.textContent = item.headline;
+      h3.appendChild(link);
+      article.appendChild(h3);
+
+      const stats = document.createElement('div');
+      stats.className = 'fc-ledger-card-stats';
+
+      const amtSpan = document.createElement('span');
+      const amtStrong = document.createElement('strong');
+      amtStrong.textContent = item.financials.amount_display;
+      amtSpan.appendChild(amtStrong);
+      stats.appendChild(amtSpan);
+
+      const fineSpan = document.createElement('span');
+      fineSpan.appendChild(document.createTextNode(`${penaltyLabel(item.legal_stage)} `));
+      const fineStrong = document.createElement('strong');
+      fineStrong.textContent = item.financials.fine_display;
+      fineSpan.appendChild(fineStrong);
+      stats.appendChild(fineSpan);
+
+      const prisonSpan = document.createElement('span');
+      prisonSpan.textContent = item.financials.prison_display;
+      stats.appendChild(prisonSpan);
+
+      article.appendChild(stats);
+      return article;
+    };
+
+    homeLedgerMoreBtn.addEventListener('click', async () => {
+      if (homeLedgerMoreBtn.disabled) return;
+      const previousLabel = homeLedgerMoreBtn.textContent || 'See more cases';
+      homeLedgerMoreBtn.disabled = true;
+      homeLedgerMoreBtn.textContent = 'Loading cases…';
+
+      try {
+        const entries = await loadLedgerEntries();
+        const { batch, remaining } = selectMoreLedgerEntries(entries, shownSlugs, step);
+        const frag = document.createDocumentFragment();
+        for (const entry of batch) {
+          shownSlugs.add(entry.slug);
+          frag.appendChild(buildLedgerCard(entry));
+        }
+        homeLedgerGrid.appendChild(frag);
+        renderedCount += batch.length;
+
+        if (currentEdition !== 'all') {
+          applyEdition(currentEdition, { syncUrl: false, emit: false });
+        }
+
+        const totalShown = Math.max(totalLedger, renderedCount + remaining);
+        if (homeLedgerStatus) {
+          homeLedgerStatus.textContent = `Showing ${renderedCount} of ${totalShown} ledger cases`;
+        }
+
+        if (remaining > 0) {
+          homeLedgerMoreBtn.disabled = false;
+          homeLedgerMoreBtn.textContent = `See more cases (${remaining} more)`;
+        } else {
+          homeLedgerMoreBtn.hidden = true;
+        }
+      } catch {
+        homeLedgerMoreBtn.disabled = false;
+        homeLedgerMoreBtn.textContent = previousLabel;
+        if (homeLedgerStatus) {
+          homeLedgerStatus.textContent = 'Could not load more cases — open the full Ledger instead.';
+        }
+      }
+    });
+  }
 
   // Support deep-linking from other pages via /?edition=<key>
   const initialParam = new URLSearchParams(window.location.search).get('edition');

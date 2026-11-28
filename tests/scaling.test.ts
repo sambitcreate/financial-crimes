@@ -7,14 +7,18 @@ import {
   buildLedgerEntries,
   computeFilteredTotals,
   CREDITS_PAGE_SIZE,
+  EDITION_LEDGER_INITIAL,
   filterAndSortLedger,
   filterCreditEntries,
   formatMonthLabel,
   groupArticlesByMonth,
+  HOME_LEDGER_INITIAL,
+  HOME_LEDGER_STEP,
   LEDGER_PAGE_SIZE,
   matchesEdition,
   paginateItems,
   RSS_MAX_ITEMS,
+  selectMoreLedgerEntries,
   selectRssItems,
   summarizeLicenses,
   type LedgerEntry,
@@ -114,6 +118,43 @@ describe('paginateItems (Stage 1 static scale-proofing)', () => {
     expect(paginateItems(items, 0, 2).page).toBe(1);
     expect(paginateItems(items, -5, 2).page).toBe(1);
     expect(paginateItems(items, Number.NaN, 2).page).toBe(1);
+  });
+
+  it('batches unseen homepage ledger entries progressively without duplicates', () => {
+    expect(HOME_LEDGER_INITIAL).toBe(6);
+    expect(HOME_LEDGER_STEP).toBe(6);
+    expect(EDITION_LEDGER_INITIAL).toBe(8);
+
+    const all = Array.from({ length: 16 }, (_, i) => ({ slug: `case-${i + 1}` }));
+    const shown = new Set(['case-1', 'case-2', 'case-3', 'case-4']);
+
+    const first = selectMoreLedgerEntries(all, shown, HOME_LEDGER_STEP);
+    expect(first.batch.map((e) => e.slug)).toEqual([
+      'case-5',
+      'case-6',
+      'case-7',
+      'case-8',
+      'case-9',
+      'case-10',
+    ]);
+    expect(first.remaining).toBe(6);
+    first.batch.forEach((e) => shown.add(e.slug));
+
+    const second = selectMoreLedgerEntries(all, shown, HOME_LEDGER_STEP);
+    expect(second.batch.map((e) => e.slug)).toEqual([
+      'case-11',
+      'case-12',
+      'case-13',
+      'case-14',
+      'case-15',
+      'case-16',
+    ]);
+    expect(second.remaining).toBe(0);
+    second.batch.forEach((e) => shown.add(e.slug));
+
+    const third = selectMoreLedgerEntries(all, shown, HOME_LEDGER_STEP);
+    expect(third.batch).toEqual([]);
+    expect(third.remaining).toBe(0);
   });
 });
 

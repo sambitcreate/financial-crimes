@@ -5,7 +5,7 @@ import FcArt from '../../components/FcArt.astro';
 import { loadAllArticles, loadAllEditions, loadEdition, loadRollupStats } from '../../loaders/articles';
 import type { ArticleRecord, EditionManifest } from '../../schemas/article';
 import { formatBroadsheetDate, penaltyLabel } from '../../utils/format';
-import { listedArticles } from '../../utils/ledger';
+import { EDITION_LEDGER_INITIAL, listedArticles } from '../../utils/ledger';
 
 export async function getStaticPaths() {
   const [editions, loadedArticles, rollup] = await Promise.all([
@@ -253,15 +253,20 @@ const topicLinks = [
       </section>
     )}
 
-    {/* Section B: Ledger */}
+    {/* Section B: Ledger (capped static preview + direct link to paginated Running Ledger) */}
     {pageBusiness.length > 0 && (
-      <section style="padding: 24px 0;">
+      <section class="fc-ledger-strip-section" style="padding: 24px 0; border-top: 0;">
         <p class="fc-eyebrow" style="margin: 0 0 4px;">SECTION B</p>
-        <h2 style="font-family: var(--fc-font-headline); font-size: 24px; font-weight: 700; margin: 0 0 16px;">
-          The Ledger
-        </h2>
+        <div class="fc-ledger-strip-head">
+          <h2 style="font-family: var(--fc-font-headline); font-size: 24px; font-weight: 700; margin: 0;">
+            The Ledger
+          </h2>
+          <a href="/ledger" class="fc-see-more" style="font-size: 10.5px;">
+            All {allArticles.length} cases &rsaquo;
+          </a>
+        </div>
         <div class="fc-ledger-strip-grid">
-          {pageBusiness.map((item) => (
+          {pageBusiness.slice(0, EDITION_LEDGER_INITIAL).map((item) => (
             <article class="fc-ledger-card">
               <span class="fc-eyebrow">{item.city} &middot; {item.agencies[0]}</span>
               <h3 class="fc-ledger-card-title">
@@ -275,6 +280,16 @@ const topicLinks = [
             </article>
           ))}
         </div>
+        {pageBusiness.length > EDITION_LEDGER_INITIAL && (
+          <div class="fc-ledger-strip-footer">
+            <span class="fc-ledger-strip-meta">
+              Showing {EDITION_LEDGER_INITIAL} of {pageBusiness.length} Section B filings
+            </span>
+            <a href="/ledger" class="fc-see-more">
+              Browse all {allArticles.length} cases in The Running Ledger &rsaquo;
+            </a>
+          </div>
+        )}
       </section>
     )}
   </div>

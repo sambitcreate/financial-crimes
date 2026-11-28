@@ -11,6 +11,9 @@ import {
 } from './format';
 
 export const LEDGER_PAGE_SIZE = 24;
+export const HOME_LEDGER_INITIAL = 6;
+export const HOME_LEDGER_STEP = 6;
+export const EDITION_LEDGER_INITIAL = 8;
 export const RSS_MAX_ITEMS = 40;
 export const CREDITS_PAGE_SIZE = 30;
 
@@ -328,6 +331,24 @@ export function paginateItems<T>(
     totalPages,
     startIndex: offset + 1,
     endIndex: offset + slice.length,
+  };
+}
+
+/**
+ * Selects the next batch of ledger entries not yet rendered on the page (used by the homepage
+ * "See more cases" button after lazily fetching `/ledger-index.json`).
+ */
+export function selectMoreLedgerEntries<T extends { slug: string }>(
+  entries: readonly T[],
+  shownSlugs: ReadonlySet<string>,
+  limit = HOME_LEDGER_STEP
+): { batch: T[]; remaining: number } {
+  const safeLimit = Math.max(1, Math.floor(limit));
+  const unseen = entries.filter((entry) => !shownSlugs.has(entry.slug));
+  const batch = unseen.slice(0, safeLimit);
+  return {
+    batch,
+    remaining: Math.max(0, unseen.length - batch.length),
   };
 }
 
