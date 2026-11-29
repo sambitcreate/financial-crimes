@@ -79,6 +79,38 @@
     "toySubtext": "INDICTED · PENDING TRIAL",
     "alt": "Impressionist oil painting of the columned New York Stock Exchange facade in Lower Manhattan, accompanying coverage of the Backward Hat Capital federal indictment."
   },
+  "bafin-energiekontor-accounting-audit": {
+    "refImage": "/paint-refs/bafin-energiekontor-accounting-audit.jpg",
+    "subject": "Wind turbines rising above a grain field near Bremen, Germany",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weizenfeld_%26_Windkraft_bei_Bremen_(2024).jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.66,
+      "v": 0.3
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "redaction",
+    "toyText": "DEFERRED TAX PROBE",
+    "toySubtext": "BAFIN AUDIT · OPEN PROBE",
+    "alt": "Impressionist oil painting of wind turbines over a grain field near Bremen, Germany, illustrating BaFin's for-cause accounting examination of Energiekontor AG."
+  },
+  "bafin-hypoport-accounting-error-finding": {
+    "refImage": "/paint-refs/bafin-hypoport-accounting-error-finding.jpg",
+    "subject": "Federal Financial Supervisory Authority (BaFin) offices, Frankfurt am Main",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bafin_Frankfurt.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.56,
+      "v": 0.48
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "stamp",
+    "toyText": "€0 FINE · €10M ERR",
+    "toySubtext": "PUBLIC NOTICE ONLY · BAFIN",
+    "alt": "Impressionist oil painting of Germany's Federal Financial Supervisory Authority building in Frankfurt, accompanying coverage of BaFin's accounting error finding against Hypoport SE."
+  },
   "bafin-jpmorgan-germany-record-aml-fine": {
     "refImage": "/paint-refs/bafin-jpmorgan-germany-record-aml-fine.jpg",
     "subject": "Frankfurt am Main banking district skyline",
@@ -527,6 +559,22 @@
     "toySubtext": "SEBI BAN · PROBES ACTIVE",
     "alt": "Impressionist oil painting of D.L.F. high-rise towers under storm clouds in Gurugram, illustrating SEBI's allegations that electric-vehicle fleet loans to Gensol Engineering were diverted."
   },
+  "icac-one-satoshi-usdt-bribery-plea": {
+    "refImage": "/paint-refs/icac-one-satoshi-usdt-bribery-plea.jpg",
+    "subject": "Fanling Magistrates' Courts, Hong Kong",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fanling_Magistrates%27_Courts.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.44
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "coins",
+    "toyText": "HK$5.6K FOR HK$9M",
+    "toySubtext": "GUILTY PLEA · DEC 11 SENT.",
+    "alt": "Impressionist oil painting of Fanling Magistrates' Courts in Hong Kong, where former One Satoshi clerk Hung Pak-hin pleaded guilty to bribery over diverted Tether trades."
+  },
   "india-cgst-faridabad-pan-masala-cess-evasion": {
     "refImage": "/paint-refs/india-cgst-faridabad-pan-masala-cess-evasion.jpg",
     "subject": "North Block, Ministry of Finance, New Delhi",
@@ -719,6 +767,22 @@
     "toySubtext": "6-MO NEW PIE CLIENT BAN",
     "alt": "Impressionist oil painting of Prince's Building in Central, Hong Kong, home to PwC Hong Kong's offices, accompanying coverage of the firm's $167 million in regulatory fines and compensation over its Evergrande audits and Evergrande liquidators' $8.4 billion claim."
   },
+  "rbi-money-mule-account-freeze-sop": {
+    "refImage": "/paint-refs/rbi-money-mule-account-freeze-sop.jpg",
+    "subject": "Reserve Bank of India Central Office building, Mint Road, Mumbai",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mumbai,_reserve_bank_of_india_01.jpg",
+    "sourceLicense": "CC BY 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.44,
+      "v": 0.42
+    },
+    "paletteMood": "monochrome-noir",
+    "toyKind": "envelopes",
+    "toyText": "MULE HOLD: JUL '27",
+    "toySubtext": "7-MO RUNWAY · 6 RBI RULES",
+    "alt": "Monochrome impressionist oil study of the Reserve Bank of India building on Mint Road in Mumbai, accompanying an Opinion column on the central bank's July 2027 money-mule debit-hold directives."
+  },
   "roger-ver-bitcoin-exit-tax-dpa": {
     "refImage": "/paint-refs/roger-ver-bitcoin-exit-tax-dpa.jpg",
     "subject": "Roger Ver, Early Bitcoin Investor",
@@ -910,6 +974,22 @@
     "toyText": "50% D.P.A. DISCOUNT",
     "toySubtext": "NO COMPLIANCE MONITOR",
     "alt": "Impressionist oil portrait of U.S. Attorney General Todd Blanche, accompanying coverage of the Justice Department's post-Blanche Memo F.C.P.A. and F.E.P.A. bribery enforcement shift."
+  },
+  "uk-cps-ashfield-councillor-zadrozny-sentenced": {
+    "refImage": "/paint-refs/uk-cps-ashfield-councillor-zadrozny-sentenced.jpg",
+    "subject": "Sessions House, Northampton, United Kingdom",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northampton_074_Sessions_House_(50381410913).jpg",
+    "sourceLicense": "CC BY-SA 2.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.48
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "gavel-ripple",
+    "toyText": "27 MOS FOR £6,200",
+    "toySubtext": "CONVICTED · POCA PENDING",
+    "alt": "Impressionist oil painting of the historic Sessions House in Northampton, illustrating Northampton Crown Court's 27-month prison sentence for former councillor Jason Zadrozny."
   },
   "uk-eu-fragrance-cartel-givaudan-iff-firmenich": {
     "refImage": "/paint-refs/uk-eu-fragrance-cartel-givaudan-iff-firmenich.jpg",

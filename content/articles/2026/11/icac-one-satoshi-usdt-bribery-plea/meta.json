@@ -1,0 +1,67 @@
+{
+  "id": "fc-2026-061",
+  "slug": "icac-one-satoshi-usdt-bribery-plea",
+  "publish_date": "2026-11-29T06:04:00-05:00",
+  "edition_date": "2026-11-29",
+  "city": "Hong Kong",
+  "edition": "asia-pacific",
+  "jurisdiction": {
+    "country_iso": "HK",
+    "venue": "Fanling Magistrates’ Courts, Hong Kong"
+  },
+  "category": "Asia-Pacific",
+  "agencies": [
+    "ICAC"
+  ],
+  "docket_number": "ICAC Press Release (Nov. 27, 2026) · POBO s. 9(1)(a)",
+  "legal_stage": "guilty_plea",
+  "template": "news",
+  "eyebrow": "HONG KONG · CRYPTO BRIBERY",
+  "headline": "Hong Kong Crypto-Shop Clerk Pleads Guilty to Diverting HK$9 Million in Tether Trades for $720 in Bribes",
+  "deck": "Former One Satoshi assistant Hung Pak-hin secretly routed over 1.1 million USDT of store customers’ cash transactions into outside wallets over three months in exchange for HK$5,600 — roughly six basis points of the volume.",
+  "byline": "By The Asia-Pacific Bureau",
+  "dateline": "HONG KONG",
+  "read_time_min": 3,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "Hung Pak-hin, 31, pleads guilty at Fanling Magistrates’ Courts to conspiracy for an agent to accept advantages.",
+      "ago": "2d ago"
+    },
+    {
+      "text": "Magistrate Frances Leung Nga-yan remands defendant in custody pending Dec. 11 sentencing and background report.",
+      "ago": "2d ago"
+    }
+  ],
+  "financials": {
+    "amount_usd": 1150000,
+    "amount_display": "1.1M+ USDT Diverted (~HK$9M / $1.15M)",
+    "fine_usd": null,
+    "fine_display": "HK$5,600 (~$720) Bribes Taken; Sentence Pending",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Remanded in Custody (Sentencing Dec. 11)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "A former clerk at Hong Kong crypto OTC store One Satoshi pleaded guilty to accepting HK$5,600 (~$720) in bribes to route more than 1.1 million USDT (nearly HK$9 million / ~$1.15M) in customer transactions through external wallets, and was immediately remanded in custody pending Dec. 11 sentencing.",
+    "street_equivalent": "Standing behind a currency-exchange counter, handing over $1.15 million in customer orders to two acquaintances waiting in the lobby, and pocketing a $720 tip",
+    "street_sentence": "Immediate custodial remand ahead of sentencing under Hong Kong’s Prevention of Bribery Ordinance, which carries up to seven years’ imprisonment"
+  },
+  "sources": [
+    {
+      "title": "Ex-employee of crypto trading store admits bribery over HK$9m customer transaction diversion",
+      "agency": "Independent Commission Against Corruption (ICAC), Hong Kong",
+      "url": "https://www.icac.org.hk/en/p/press/index_id_5064.html",
+      "date": "2026-11-27"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "Fanling Magistrates’ Courts in Hong Kong’s New Territories, where former One Satoshi clerk Hung Pak-hin pleaded guilty to bribery over the diversion of nearly HK$9 million in Tether transactions.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

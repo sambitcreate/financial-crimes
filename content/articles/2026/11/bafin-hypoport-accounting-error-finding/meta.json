@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-060",
+  "slug": "bafin-hypoport-accounting-error-finding",
+  "publish_date": "2026-11-29T06:05:00-05:00",
+  "edition_date": "2026-11-29",
+  "city": "Frankfurt",
+  "edition": "europe",
+  "jurisdiction": {
+    "country_iso": "DE",
+    "venue": "Federal Financial Supervisory Authority (BaFin), Germany"
+  },
+  "category": "Europe",
+  "agencies": [
+    "BaFin"
+  ],
+  "docket_number": "BaFin § 109(2) WpHG Error Finding (Nov. 27, 2026)",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "EUROPE · ACCOUNTING ENFORCEMENT",
+  "headline": "German Regulator Finds Fintech Group Hypoport Overstated Pre-Tax Profit by €10 Million — and Issues a Public Notice",
+  "deck": "BaFin determined that Hypoport SE’s 2023 consolidated accounts also netted away €133 million in revenue and commission expenses and €35 million in receivables and liabilities, concluding the audit with mandatory transparency and €0 in fines.",
+  "byline": "By The European Bureau",
+  "dateline": "FRANKFURT",
+  "read_time_min": 3,
+  "layout_slot": "lead-hero",
+  "financials": {
+    "amount_usd": 10800000,
+    "amount_display": "€10M+ Profit Overstated (€133M Revenue Netted)",
+    "fine_usd": 0,
+    "fine_display": "€0 (Statutory Error Publication Only)",
+    "fine_ratio_pct": 0,
+    "prison_months": 0,
+    "prison_display": "0 Days (0 Executives Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 100,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-11-29T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 50,
+      "no_admission": 15,
+      "accountability_gap": 35
+    },
+    "rationale": "BaFin concluded its accounting audit of Hypoport SE’s €10 million-plus pre-tax profit overstatement and €133 million revenue-netting error with €0 in monetary penalties, no admission of wrongdoing, and zero executives charged."
+  },
+  "street_crime_compare": {
+    "exec_summary": "Germany’s financial supervisor BaFin published a formal § 109(2) WpHG error finding concluding that listed fintech group Hypoport SE overstated FY 2023 pre-tax profit by at least €10 million (~$10.8M), netted €133 million in revenue and commission expenses, and netted €35 million in receivables and liabilities — imposing €0 in monetary fines and charging zero executives.",
+    "street_equivalent": "Inflating your household income on a mortgage application by 10 percent and netting out six figures of side obligations, then resolving the audit by posting a one-page correction on the county bulletin board",
+    "street_sentence": "Loan rescission, restitution, and felony false-statement prosecution for individual borrowers, contrasted with a €0 statutory publication notice here"
+  },
+  "sources": [
+    {
+      "title": "Hypoport SE: BaFin stellt Fehler im Konzernabschluss fest",
+      "agency": "Federal Financial Supervisory Authority (BaFin)",
+      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Massnahmen/Bilko/meldung_2026_11_27_hypoport_se.html",
+      "date": "2026-11-27"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The Frankfurt offices of Germany’s Federal Financial Supervisory Authority (BaFin), which published a formal error finding against listed fintech group Hypoport SE over its 2023 consolidated financial statements.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

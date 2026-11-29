@@ -1,0 +1,57 @@
+{
+  "id": "fc-2026-063",
+  "slug": "bafin-energiekontor-accounting-audit",
+  "publish_date": "2026-11-29T06:02:00-05:00",
+  "edition_date": "2026-11-29",
+  "city": "Bremen",
+  "edition": "europe",
+  "jurisdiction": {
+    "country_iso": "DE",
+    "venue": "Federal Financial Supervisory Authority (BaFin), Germany"
+  },
+  "category": "Europe",
+  "agencies": [
+    "BaFin"
+  ],
+  "docket_number": "BaFin § 107(1) WpHG Examination Notice (Nov. 27, 2026)",
+  "legal_stage": "investigation",
+  "template": "news",
+  "eyebrow": "EUROPE · ACCOUNTING PROBE",
+  "headline": "BaFin Opens For-Cause Accounting Examination of Renewable Developer Energiekontor Over Tax Assets and Disclosures",
+  "deck": "Germany’s market watchdog cited concrete indications that the Bremen-based wind and solar operator may have overvalued capitalized deferred tax assets on loss carryforwards and omitted available information from its 2025 and H1 2026 reports.",
+  "byline": "By The European Bureau",
+  "dateline": "BREMEN, Germany",
+  "read_time_min": 2,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "FY 2025 & H1 2026 Accounts Under Review",
+    "fine_usd": null,
+    "fine_display": "None (Examination Opened Nov. 26)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "None (No Finding of Error)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "BaFin publicly disclosed under § 107(1) S. 5 WpHG that it opened a for-cause accounting audit of Bremen-based Energiekontor AG’s FY 2025 and H1 2026 financial statements over possible overvaluation of deferred tax assets on loss carryforwards and potentially incomplete management reports; no error has yet been established.",
+    "street_equivalent": "Receiving a formal tax-office letter asking why your projected future write-offs look unusually rosy and why several footnotes are missing",
+    "street_sentence": "Administrative accounting examination only; BaFin explicitly emphasized that opening a review does not mean the financial statements are erroneous"
+  },
+  "sources": [
+    {
+      "title": "Energiekontor AG: BaFin prüft Abschlüsse und Lageberichte",
+      "agency": "Federal Financial Supervisory Authority (BaFin)",
+      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Massnahmen/Bilko/meldung_2026_11_27_energiekontor_ag.html",
+      "date": "2026-11-27"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Wind turbines standing above a grain field near Bremen, Germany, where renewable-energy developer Energiekontor AG is headquartered. BaFin opened a for-cause examination of the company’s FY 2025 and H1 2026 financial reports.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

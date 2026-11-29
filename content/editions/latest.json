@@ -1,34 +1,39 @@
 {
-  "edition_date": "2026-11-28",
-  "volume": "Vol. I, No. 9",
-  "display_date": "Saturday, November 28, 2026",
+  "edition_date": "2026-11-29",
+  "volume": "Vol. I, No. 10",
+  "display_date": "Sunday, November 29, 2026",
   "tagline": "All the Crimes Fit to Fine.",
-  "published_at": "2026-11-28T06:10:00-05:00",
+  "published_at": "2026-11-29T06:10:00-05:00",
   "slots": {
-    "lead_hero": "india-ed-vuenow-mycloudparticle-data-center-attachment",
-    "lead_live": "eppo-italy-telecom-vat-nine-countries-seizure",
-    "lead_right": "eppo-romania-belgium-smart-buildings-iot-fraud",
+    "lead_hero": "bafin-hypoport-accounting-error-finding",
+    "lead_live": "icac-one-satoshi-usdt-bribery-plea",
+    "lead_right": "uk-cps-ashfield-councillor-zadrozny-sentenced",
     "lead_grid": [
-      "india-ed-karaikal-hotel-france-hawala-attachment",
-      "india-ed-ozone-urbana-homebuyer-pmla-attachment",
-      "eppo-investigation-pecunia-vat-underground-banking",
-      "india-ed-vatika-group-double-sold-plots-attachment"
+      "bafin-energiekontor-accounting-audit",
+      "india-ed-vuenow-mycloudparticle-data-center-attachment",
+      "eppo-italy-telecom-vat-nine-countries-seizure",
+      "eppo-romania-belgium-smart-buildings-iot-fraud"
     ],
-    "secondary_1": "asic-aig-australia-complaints-handling-lawsuit",
-    "secondary_2": "uk-hope-and-pride-director-suspended-sentence",
+    "secondary_1": "india-ed-karaikal-hotel-france-hawala-attachment",
+    "secondary_2": "india-ed-ozone-urbana-homebuyer-pmla-attachment",
     "rail_feature": "sebi-jane-street-mumbai-options-manipulation",
     "rail_mini": [
+      "eppo-investigation-pecunia-vat-underground-banking",
+      "india-ed-vatika-group-double-sold-plots-attachment",
+      "asic-aig-australia-complaints-handling-lawsuit",
+      "uk-hope-and-pride-director-suspended-sentence"
+    ],
+    "rail_opinion": [
+      "rbi-money-mule-account-freeze-sop",
+      "fincen-sdtm-outage-bsa-sar-filing-holiday",
+      "asic-big-four-audit-complaints-review"
+    ],
+    "ledger": [
       "sec-petiq-former-coo-smith-insider-trading-judgment",
       "nyag-novatechfx-petion-billion-crypto-judgment",
       "eppo-bulgaria-haskovo-eu-subsidy-fraud",
-      "sfc-china-longevity-directors-disqualified"
-    ],
-    "rail_opinion": [
-      "fincen-sdtm-outage-bsa-sar-filing-holiday",
-      "asic-big-four-audit-complaints-review",
-      "roger-ver-bitcoin-exit-tax-dpa"
-    ],
-    "ledger": [
+      "sfc-china-longevity-directors-disqualified",
+      "roger-ver-bitcoin-exit-tax-dpa",
       "bafin-jpmorgan-germany-record-aml-fine",
       "doj-huawei-sanctions-bank-fraud-conviction",
       "uk-eu-fragrance-cartel-givaudan-iff-firmenich",
@@ -73,22 +78,27 @@
     ]
   },
   "article_slugs": [
+    "bafin-hypoport-accounting-error-finding",
+    "icac-one-satoshi-usdt-bribery-plea",
+    "uk-cps-ashfield-councillor-zadrozny-sentenced",
+    "bafin-energiekontor-accounting-audit",
     "india-ed-vuenow-mycloudparticle-data-center-attachment",
     "eppo-italy-telecom-vat-nine-countries-seizure",
     "eppo-romania-belgium-smart-buildings-iot-fraud",
     "india-ed-karaikal-hotel-france-hawala-attachment",
     "india-ed-ozone-urbana-homebuyer-pmla-attachment",
+    "sebi-jane-street-mumbai-options-manipulation",
     "eppo-investigation-pecunia-vat-underground-banking",
     "india-ed-vatika-group-double-sold-plots-attachment",
     "asic-aig-australia-complaints-handling-lawsuit",
     "uk-hope-and-pride-director-suspended-sentence",
-    "sebi-jane-street-mumbai-options-manipulation",
+    "rbi-money-mule-account-freeze-sop",
+    "fincen-sdtm-outage-bsa-sar-filing-holiday",
+    "asic-big-four-audit-complaints-review",
     "sec-petiq-former-coo-smith-insider-trading-judgment",
     "nyag-novatechfx-petion-billion-crypto-judgment",
     "eppo-bulgaria-haskovo-eu-subsidy-fraud",
     "sfc-china-longevity-directors-disqualified",
-    "fincen-sdtm-outage-bsa-sar-filing-holiday",
-    "asic-big-four-audit-complaints-review",
     "roger-ver-bitcoin-exit-tax-dpa",
     "bafin-jpmorgan-germany-record-aml-fine",
     "doj-huawei-sanctions-bank-fraud-conviction",

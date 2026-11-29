@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-062",
+  "slug": "uk-cps-ashfield-councillor-zadrozny-sentenced",
+  "publish_date": "2026-11-29T06:03:00-05:00",
+  "edition_date": "2026-11-29",
+  "city": "Northampton",
+  "edition": "europe",
+  "jurisdiction": {
+    "country_iso": "GB",
+    "venue": "Northampton Crown Court, United Kingdom"
+  },
+  "category": "United Kingdom",
+  "agencies": [
+    "CPS"
+  ],
+  "docket_number": "Northampton Crown Court Sentencing (Nov. 27, 2026)",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "UNITED KINGDOM · PUBLIC OFFICIAL",
+  "headline": "Former Nottinghamshire Councillor Gets 27 Months in Prison for £6,200 Ghost-Charity Grants and Rental Tax Evasion",
+  "deck": "Northampton Crown Court jailed Jason Zadrozny after a jury convicted him of inventing the “Ashfield Heritage Society” to tap discretionary council grants, withdrawing £5,000 in cash for a house purchase, and evading tax on four rental properties.",
+  "byline": "By The London Bureau",
+  "dateline": "NORTHAMPTON, England",
+  "read_time_min": 3,
+  "layout_slot": "lead-right",
+  "financials": {
+    "amount_usd": 7850,
+    "amount_display": "£6,200 Council Grants + 4 Rental Tax Counts",
+    "fine_usd": null,
+    "fine_display": "Pending Proceeds of Crime Act Hearing",
+    "fine_ratio_pct": null,
+    "prison_months": 27,
+    "prison_display": "27 Months Immediate Custody",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 16,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-11-29T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 10,
+      "no_admission": 0,
+      "accountability_gap": 6
+    },
+    "rationale": "Convicted by a Northampton Crown Court jury on nine fraud counts (£6,200 in fictitious discretionary grants) and four counts of rental income tax evasion, former councillor Jason Zadrozny received 27 months’ immediate imprisonment with Proceeds of Crime Act confiscation and costs deferred to a future hearing."
+  },
+  "street_crime_compare": {
+    "exec_summary": "Former Nottinghamshire councillor Jason Zadrozny was sentenced to 27 months’ immediate imprisonment at Northampton Crown Court after jury convictions on nine counts of fraud totaling £6,200 (~$7,850) in council discretionary grants and four counts of fraudulent evasion of income tax on four rental properties, with POCA asset recovery pending.",
+    "street_equivalent": "Fabricating a neighborhood war-memorial charity to collect £6,200 in municipal grants, using £5,000 of it to close on a house, and skipping taxes on four rental units",
+    "street_sentence": "27 months in Crown Court custody for £6,200 in public-grant fraud — roughly 27 months more prison time than the directors in multi-million-pound corporate settlements"
+  },
+  "sources": [
+    {
+      "title": "Updated: Former Nottinghamshire councillor sentenced for fraud",
+      "agency": "Crown Prosecution Service (CPS East Midlands)",
+      "url": "https://www.cps.gov.uk/east-midlands/news/updated-former-nottinghamshire-councillor-sentenced-fraud",
+      "date": "2026-11-27"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The historic Sessions House in Northampton, where Northamptonshire’s courts sit. Northampton Crown Court sentenced former councillor Jason Zadrozny to 27 months in prison on Nov. 27 for grant fraud and income tax evasion.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

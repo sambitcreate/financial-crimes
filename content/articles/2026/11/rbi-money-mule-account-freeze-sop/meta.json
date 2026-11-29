@@ -1,0 +1,57 @@
+{
+  "id": "fc-2026-064",
+  "slug": "rbi-money-mule-account-freeze-sop",
+  "publish_date": "2026-11-29T06:01:00-05:00",
+  "edition_date": "2026-11-29",
+  "city": "Mumbai",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Reserve Bank of India (RBI), Mumbai"
+  },
+  "category": "Opinion",
+  "agencies": [
+    "RBI"
+  ],
+  "docket_number": "RBI Press Release 2026-2027/1584 (Nov. 27, 2026)",
+  "legal_stage": "interim_order",
+  "template": "opinion",
+  "eyebrow": "OPINION",
+  "headline": "India’s Central Bank Cracks Down on Cyber-Fraud Money Mules — With a Generous Seven-Month Notice Period",
+  "deck": "The Reserve Bank of India issued six final KYC amendments authorizing banks to unilaterally place temporary debit holds on suspected mule accounts, politely scheduling the mandatory start date for July 1, 2027.",
+  "byline": "By The Editorial Board",
+  "dateline": "MUMBAI",
+  "read_time_min": 3,
+  "layout_slot": "rail-opinion",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "6 Banking-Sector KYC Amendment Directives",
+    "fine_usd": null,
+    "fine_display": "₹0 (Compliance Deadline: July 1, 2027)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "None (Supervisory SOP Rulemaking)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "The Reserve Bank of India issued six final KYC Second Amendment Directions on Nov. 27 establishing a uniform Standard Operating Procedure for banks to place temporary debit holds on suspected cyber-fraud money-mule accounts — with mandatory implementation deferred until July 1, 2027 unless banks volunteer earlier.",
+    "street_equivalent": "Installing an automatic bank-vault lock to stop getaway couriers, then taping a note to the lobby door announcing the lock will be switched on next July",
+    "street_sentence": "No enforcement penalties attached; banks receive a seven-month runway while cyber-fraud syndicates settle funds in milliseconds over instant-payment rails"
+  },
+  "sources": [
+    {
+      "title": "RBI Issues Amendment Directions on ‘Suspected Money Mule Accounts to Prevent Cyber-enabled Financial Frauds’",
+      "agency": "Reserve Bank of India (RBI)",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64062",
+      "date": "2026-11-27"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "monochrome",
+    "caption": "The Reserve Bank of India’s Mint Road building in Mumbai. On Nov. 27, the central bank issued six final KYC amendment directives governing temporary debit holds on suspected money-mule accounts, taking effect July 1, 2027.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
