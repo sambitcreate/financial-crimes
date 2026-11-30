@@ -1,0 +1,57 @@
+{
+  "id": "fc-2026-069",
+  "slug": "india-ed-style-o-safe-investment-plan-raids",
+  "publish_date": "2026-11-30T06:01:00-05:00",
+  "edition_date": "2026-11-30",
+  "city": "Jammu",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Directorate of Enforcement (ED), Jammu Sub Zonal Office"
+  },
+  "category": "India & Asia",
+  "agencies": [
+    "ED"
+  ],
+  "docket_number": "ED Jammu PMLA Search Release (Nov. 28, 2026)",
+  "legal_stage": "investigation",
+  "template": "news",
+  "eyebrow": "INDIA · PMLA INVESTIGATION",
+  "headline": "India’s ED Raids Eight Sites Over Alleged ₹70 Crore Paramilitary ‘Safe Investment Plan’ — Freezes ₹47 Lakh and Holiday Currency",
+  "deck": "Investigators probing former SSB border-force officer Gurmeet Singh and Kathua-based Style O entities seized two luxury vehicles, property papers, and ₹37,000 in Dirhams, Baht, Azerbaijani Manat, and Australian Dollars.",
+  "byline": "By The South Asia Bureau",
+  "dateline": "JAMMU",
+  "read_time_min": 3,
+  "layout_slot": "secondary-2",
+  "financials": {
+    "amount_usd": 8300000,
+    "amount_display": "₹70 Crore+ Alleged Collections (~$8.3M)",
+    "fine_usd": null,
+    "fine_display": "₹47 Lakh (~$56K) Frozen + 2 Vehicles (Pending)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Investigation Ongoing (Presumed Innocent)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "India’s Directorate of Enforcement conducted Nov. 27 PMLA searches across eight sites in Jammu & Kashmir and Punjab in a money-laundering probe into an alleged ₹70 crore+ (~$8.3M) ‘Safe Investment Plan’ linked to former SSB border-force officer Gurmeet Singh and Kathua-based Style O entities — freezing ₹47 lakh (~$56K) in bank accounts alongside two luxury vehicles and ₹37,000 in assorted foreign banknotes.",
+    "street_equivalent": "Allegedly collecting $8.3 million in promised ‘safe’ investments from fellow service members across six states while leaving $56,000 in checking balances and $440 in four vacation currencies when investigators knock",
+    "street_sentence": "Ongoing Prevention of Money Laundering Act (PMLA) investigation; all named individuals and entities remain presumed innocent pending formal charges and trial"
+  },
+  "sources": [
+    {
+      "title": "ED, Jammu Sub Zonal Office conducts search operations at 08 locations in J&K and Punjab in fraudulent investment scheme of Gurmeet Singh",
+      "agency": "Directorate of Enforcement (ED), India",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/cf3da7ce-4df9-42c7-b877-08f11e92176e_Draft-Press%20Release-Search-Gurmeet%20Singh_9.pdf",
+      "date": "2026-11-28"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "Bahu Fort in Jammu, where India’s Directorate of Enforcement Sub Zonal Office launched Nov. 27 PMLA searches across eight locations in Jammu & Kashmir and Punjab into an alleged ₹70 crore+ investment scheme.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "fc-2026-066",
+  "slug": "uk-bank-sepah-international-sanctions-administration",
+  "publish_date": "2026-11-30T06:04:00-05:00",
+  "edition_date": "2026-11-30",
+  "city": "London",
+  "edition": "uk",
+  "jurisdiction": {
+    "country_iso": "GB",
+    "venue": "HM Treasury, Bank of England & FCA, London"
+  },
+  "category": "United Kingdom",
+  "agencies": [
+    "HM Treasury",
+    "FCA",
+    "PRA",
+    "Bank of England"
+  ],
+  "docket_number": "Banking Act 2009 s. 120 · Iran (Sanctions) (Nuclear) Regs 2019",
+  "legal_stage": "interim_order",
+  "template": "news",
+  "eyebrow": "UNITED KINGDOM · SANCTIONS RESOLUTION",
+  "headline": "Sanctioned Iranian State Lender Bank Sepah’s London Arm Declared Failing and Headed for Urgent Administration",
+  "deck": "Fourteen months after UN and UK nuclear-proliferation sanctions returned, UK regulators deemed Bank Sepah International Plc unlikely to recover — with FSCS depositor payouts of up to £120,000 remaining subject to OFSI licences.",
+  "byline": "By The London Bureau",
+  "dateline": "LONDON",
+  "read_time_min": 3,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "PRA determines Bank Sepah International Plc is failing or likely to fail; Bank of England rules the lender is not reasonably likely to recover.",
+      "ago": "Nov 27"
+    },
+    {
+      "text": "HM Treasury and FCA publish coordinated Nov. 30 statements confirming Sepah’s board will file an urgent court petition for administration.",
+      "ago": "Today"
+    }
+  ],
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "£120K–£240K FSCS Cap (Sanctions-Gated)",
+    "fine_usd": null,
+    "fine_display": "UN/UK Sanctions & Administration Petition",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "None (Bank Resolution & Sanctions Action)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "Following UN and UK nuclear-proliferation sanctions reintroduced in autumn 2025, the PRA declared Iranian state subsidiary Bank Sepah International Plc failing or likely to fail, the Bank of England ruled it unlikely to recover, and HM Treasury and the FCA confirmed on Nov. 30 that the lender’s board will petition the court urgently to enter administration.",
+    "street_equivalent": "Operating a high-street currency exchange whose parent company is barred from global payment rails for 14 months until regulators agree it can no longer reopen and route account holders through a sanctions licensing desk",
+    "street_sentence": "Court-supervised bank administration with Financial Services Compensation Scheme payouts strictly conditioned on OFSI sanctions clearance"
+  },
+  "sources": [
+    {
+      "title": "HM Treasury's Statement on Bank Sepah International Plc",
+      "agency": "HM Treasury (GOV.UK)",
+      "url": "https://www.gov.uk/government/news/hm-treasurys-statement-on-bank-sepah-international-plc",
+      "date": "2026-11-30"
+    },
+    {
+      "title": "Bank Sepah International Plc intention to enter administration",
+      "agency": "Financial Conduct Authority (FCA)",
+      "url": "https://www.fca.org.uk/news/statements/bank-sepah-international-plc-intention-enter-administration",
+      "date": "2026-11-30"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "Threadneedle Street in the City of London, home to the Bank of England, which joined HM Treasury, the PRA, and the FCA in announcing on Nov. 30 that sanctioned Bank Sepah International Plc will petition the court to enter administration.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

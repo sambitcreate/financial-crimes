@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-068",
+  "slug": "bafin-volksbank-kleverland-capital-addon",
+  "publish_date": "2026-11-30T06:02:00-05:00",
+  "edition_date": "2026-11-30",
+  "city": "Bonn",
+  "edition": "europe",
+  "jurisdiction": {
+    "country_iso": "DE",
+    "venue": "Federal Financial Supervisory Authority (BaFin), Germany"
+  },
+  "category": "Europe",
+  "agencies": [
+    "BaFin"
+  ],
+  "docket_number": "BaFin § 10(3) & § 60b(1) KWG Order (Final Nov. 20, 2026)",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "EUROPE · BANKING SUPERVISION",
+  "headline": "Germany’s Watchdog Hits Volksbank Kleverland With Extra Capital Surcharge After Credit and Property Audit Flunks",
+  "deck": "Following a 2026 special examination that found organizational and risk-management failures across lending and real estate operations, BaFin imposed a binding own-funds buffer under § 10(3) KWG alongside €0 in fines.",
+  "byline": "By The European Bureau",
+  "dateline": "BONN",
+  "read_time_min": 2,
+  "layout_slot": "secondary-1",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Undisclosed Capital Buffer (Credit & Real Estate)",
+    "fine_usd": 0,
+    "fine_display": "€0 (Additional Own-Funds Surcharge Only)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (0 Executives Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 97,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-11-30T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 50,
+      "no_admission": 15,
+      "accountability_gap": 32
+    },
+    "rationale": "BaFin sanctioned Volksbank Kleverland eG for § 25a(1) KWG organizational and risk-management violations in its credit and real estate divisions solely with an undisclosed own-funds capital add-on, €0 in monetary fines, no admission, and zero executives charged."
+  },
+  "street_crime_compare": {
+    "exec_summary": "Germany’s financial supervisor BaFin published a final supervisory order on Nov. 30 requiring Volksbank Kleverland eG to hold additional own funds under § 10(3) KWG after a 2026 special audit uncovered structural and procedural failures in its lending and real estate businesses — with €0 in fines and zero executives sanctioned.",
+    "street_equivalent": "Failing a municipal building-safety inspection on your rental properties and resolving the violation by promising to keep extra cash in your checking account without paying a citation",
+    "street_sentence": "Mandatory statutory fines and operating suspensions for ordinary licensing failures, contrasted with a capital-buffer requirement and €0 monetary penalty here"
+  },
+  "sources": [
+    {
+      "title": "Volksbank Kleverland eG: BaFin ordnet zusätzliche Eigenmittel an",
+      "agency": "Federal Financial Supervisory Authority (BaFin)",
+      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Massnahmen/60b_KWG_84_WpIG_und_57_GwG/meldung_2026_11_30_volksbank_kleverland_eg.html",
+      "date": "2026-11-30"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "Schwanenburg Castle overlooking Kleve in North Rhine-Westphalia, Germany, home to cooperative lender Volksbank Kleverland eG, which BaFin ordered to hold additional regulatory own funds following a 2026 special audit.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-067",
+  "slug": "sebi-kanodia-front-running-oath-penalty",
+  "publish_date": "2026-11-30T06:03:00-05:00",
+  "edition_date": "2026-11-30",
+  "city": "Mumbai",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Securities and Exchange Board of India (SEBI), Mumbai"
+  },
+  "category": "India & Asia",
+  "agencies": [
+    "SEBI"
+  ],
+  "docket_number": "Order/JS/YK/2026-27/32869-32871 (Nov. 30, 2026)",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "INDIA · MARKET SURVEILLANCE",
+  "headline": "SEBI Drops Front-Running Charges Over ₹184 Crore in Derivatives Trades — Then Fines Dealer ₹10 Lakh for Lying Under Oath",
+  "deck": "Adjudicating Officer Jai Sebastian cleared Kanodia Stock Broking and trader Suresh Kanodia with ₹0 in penalties, but sanctioned Big Client dealer Ajaykumar Agarwal for repeatedly denying family ties, calls, and a ₹5 lakh transfer.",
+  "byline": "By The South Asia Bureau",
+  "dateline": "MUMBAI",
+  "read_time_min": 3,
+  "layout_slot": "lead-right",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "₹184.41 Cr Questioned Trades (₹26.85L Alleged; Not Sustained)",
+    "fine_usd": 11900,
+    "fine_display": "₹10 Lakh (~$11.9K) on Dealer; ₹0 on Brokerage",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (SEBI s. 15A(a) Civil Penalty Only)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 80,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-11-30T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 38,
+      "no_admission": 15,
+      "accountability_gap": 27
+    },
+    "rationale": "After disposing of all front-running allegations over ₹184.41 crore in derivatives trades with ₹0 penalty on the brokerage and trader, SEBI imposed a ₹10 lakh (~$11.9K) civil penalty — 10% of the ₹1 crore statutory ceiling under Section 15A(a) — on the Big Client’s dealer for deliberate repeated false statements under oath, with no admission and zero criminal referral."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In a Nov. 30 adjudication order, SEBI dropped all front-running charges against Kanodia Stock Broking Pvt. Ltd. and Suresh Kanodia over 27 questioned derivatives trades totaling ₹184.41 crore, while fining Big Client dealer Ajaykumar Vijaykumar Agarwal ₹10 lakh (~$11,900) — one-tenth of the ₹1 crore statutory ceiling — for repeatedly lying under oath about family ties, phone calls, and a ₹5 lakh transfer.",
+    "street_equivalent": "Being cleared of an alleged robbery after investigators cannot place you at the scene, then paying a 10 percent civil administrative fee for repeatedly swearing under oath that you had never met or borrowed money from your own relative",
+    "street_sentence": "Criminal perjury and obstruction charges in ordinary courtroom depositions, contrasted with a ₹10 lakh civil Section 15A(a) penalty payable online within 45 days"
+  },
+  "sources": [
+    {
+      "title": "Adjudication Order in the matter of alleged front running by Kanodia Stock Broking Private Limited",
+      "agency": "Securities and Exchange Board of India (SEBI)",
+      "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/adjudication-order-in-the-matter-of-alleged-front-running-by-kanodia-stock-broking-private-limited_105997.html",
+      "date": "2026-11-30"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Headquarters of the National Stock Exchange of India (NSE) in Mumbai’s Bandra Kurla Complex. An NSE surveillance alert triggered SEBI’s front-running inquiry into Kanodia Stock Broking, which ended Nov. 30 with front-running charges dropped and a ₹10 lakh penalty for false testimony.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
