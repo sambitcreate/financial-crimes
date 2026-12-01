@@ -1,0 +1,71 @@
+{
+  "id": "fc-2026-070",
+  "slug": "doj-karl-storz-endoscopy-kickbacks-settlement",
+  "publish_date": "2026-12-01T06:01:00-05:00",
+  "edition_date": "2026-12-01",
+  "city": "Newark",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the District of New Jersey"
+  },
+  "category": "Healthcare & Pharma",
+  "agencies": [
+    "DOJ",
+    "USAO-DNJ",
+    "HHS-OIG",
+    "FBI"
+  ],
+  "docket_number": "No. 2:20-cv-08730 (D.N.J.) · DOJ Press Release 26-1418",
+  "legal_stage": "settlement",
+  "template": "news",
+  "eyebrow": "UNITED STATES · HEALTHCARE KICKBACKS",
+  "headline": "Karl Storz U.S. Arm Pays $53 Million to Close ‘Centers of Excellence’ Kickback Claims — With No Admission and Zero Executives Charged",
+  "deck": "Federal prosecutors say the surgical-device maker used free loaner gear, hospitality, and physician grants to steer Medicare and Medicaid hospital orders for six years; two former compliance staffers split $8.75 million.",
+  "byline": "By The Washington & Healthcare Desk",
+  "dateline": "WASHINGTON",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "6 Years of Allegedly Tainted Medicare & Medicaid Sales (2014–2019)",
+    "fine_usd": 53000000,
+    "fine_display": "$53.0M Civil FCA Settlement ($46.35M U.S. / $6.65M States)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Civil Resolution; 0 Execs Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 74,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-01T06:10:00-05:00",
+    "components": {
+      "fine_ratio": 24,
+      "no_admission": 15,
+      "accountability_gap": 35
+    },
+    "rationale": "Karl Storz Endoscopy-America resolved six years of alleged nationwide Medicare and Medicaid kickback claims for a $53 million civil False Claims Act payment ($46.35M federal, $6.65M states) with no determination or admission of liability and zero executives or physicians criminally charged."
+  },
+  "street_crime_compare": {
+    "exec_summary": "Karl Storz Endoscopy-America Inc., the U.S. subsidiary of German medical-device manufacturer Karl Storz SE & Co. KG, agreed on Nov. 30, 2026 to pay $53 million ($46.35M federal, $6.65M states) to resolve False Claims Act kickback allegations spanning 2014–2019 without any admission or determination of liability and with zero individual prosecutions.",
+    "street_equivalent": "Handing purchasing managers free gear, meals, and side grants for six years to lock in taxpayer-funded hospital contracts, then signing a civil check with no admission of liability",
+    "street_sentence": "Federal Anti-Kickback Statute felonies carry up to 10 years in prison per violation for individuals, contrasted with a civil settlement carrying zero criminal charges and no admission"
+  },
+  "sources": [
+    {
+      "title": "Medical Device Company to Pay $53M to Resolve False Claims Act Allegations Relating to Improper Inducements",
+      "agency": "U.S. Department of Justice (Office of Public Affairs)",
+      "url": "https://www.justice.gov/opa/pr/medical-device-company-pay-53m-resolve-false-claims-act-allegations-relating-improper",
+      "date": "2026-11-30"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "Headquarters of Karl Storz SE & Co. KG in Tuttlingen, Germany. Its California-based U.S. subsidiary agreed on Nov. 30 to pay $53 million to resolve False Claims Act allegations tied to hospital ‘Centers of Excellence’ inducements, without a determination of liability.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

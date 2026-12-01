@@ -1,0 +1,65 @@
+{
+  "id": "fc-2026-071",
+  "slug": "eppo-investigation-calypso-piraeus-customs-trial",
+  "publish_date": "2026-12-01T06:02:00-05:00",
+  "edition_date": "2026-12-01",
+  "city": "Athens",
+  "edition": "europe",
+  "jurisdiction": {
+    "country_iso": "GR",
+    "venue": "Three-Member Court of Appeals for Felonies of Athens, Greece"
+  },
+  "category": "Europe",
+  "agencies": [
+    "EPPO",
+    "Greek Customs",
+    "Hellenic Police"
+  ],
+  "docket_number": "Investigation Calypso · Athens Court of Appeals for Felonies (Nov. 30, 2026)",
+  "legal_stage": "indicted",
+  "template": "news",
+  "eyebrow": "EUROPE · PIRAEUS CUSTOMS PROBE",
+  "headline": "Five Greek Customs Officers Stand Trial in Athens as E.P.P.O.’s €800 Million ‘Calypso’ Port Fraud Probe Reaches Court",
+  "deck": "Eleven defendants — including five customs officials and five brokers — face charges over €10.1 million in evaded duties and VAT on 135 inspected containers of Chinese e-bikes, part of a 2,435-container Piraeus seizure.",
+  "byline": "By The Brussels & Mediterranean Desk",
+  "dateline": "LUXEMBOURG",
+  "read_time_min": 3,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "First trial under EPPO Investigation Calypso opened Nov. 30 in Athens against 11 defendants, seven of whom remain in pre-trial detention; all accused are presumed innocent.",
+      "ago": "Nov 30"
+    }
+  ],
+  "financials": {
+    "amount_usd": 10900000,
+    "amount_display": "€10.1M Charged (~$10.9M; €800M Broader Calypso Probe)",
+    "fine_usd": null,
+    "fine_display": "Pending Trial",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial (Up to 20 Yrs Statutory Max per Count)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "The European Public Prosecutor’s Office opened its first criminal trial under Investigation Calypso in Athens on Nov. 30, 2026 against 11 defendants — five Greek customs officers, five customs brokers, and an alleged organizer — charged with €10.1 million (~$10.9M) in duty and VAT evasion tied to 135 containers of e-bikes inside a broader €800 million EU customs-fraud investigation.",
+    "street_equivalent": "Allegedly stamping customs clearances for 135 shipping containers of imported electric bicycles to dodge €10.1 million in border duties and sales taxes",
+    "street_sentence": "Greek felony statutes carry up to 20 years in prison per count for repeated false certification and customs fraud; all 11 defendants remain presumed innocent at trial"
+  },
+  "sources": [
+    {
+      "title": "Investigation Calypso: First trial starts in Greece for 11 suspects charged with customs fraud",
+      "agency": "European Public Prosecutor’s Office (EPPO)",
+      "url": "https://www.eppo.europa.eu/media/news/investigation-calypso-first-trial-starts-greece-11-suspects-charged-customs-fraud-2026-11-30_en",
+      "date": "2026-11-30"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Container terminals and gantry cranes at the Port of Piraeus, Greece. The European Public Prosecutor’s Office opened its first Investigation Calypso trial in Athens on Nov. 30 against 11 defendants charged over €10.1 million in alleged customs and VAT evasion.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

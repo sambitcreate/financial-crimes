@@ -399,6 +399,38 @@
     "toySubtext": "41 MOS PRISON · $1.75M",
     "alt": "Impressionist oil study of the pleated glass facade of the First Street United States Courthouse in Downtown Los Angeles, where film production accountant Joshua Mandel was sentenced to 41 months in federal prison."
   },
+  "doj-karl-storz-endoscopy-kickbacks-settlement": {
+    "refImage": "/paint-refs/doj-karl-storz-endoscopy-kickbacks-settlement.jpg",
+    "subject": "Karl Storz SE & Co. KG Headquarters, Tuttlingen",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KARL_STORZ_Tuttlingen_Zentrale.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.47,
+      "v": 0.43
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "stamp",
+    "toyText": "$53M NO ADMISSION",
+    "toySubtext": "0 EXECS CHARGED · 0 DAYS",
+    "alt": "Impressionist oil painting of the Karl Storz headquarters in Tuttlingen, Germany, illustrating the U.S. subsidiary's $53 million False Claims Act civil settlement reached without a determination of liability."
+  },
+  "doj-profit-connect-kovar-ai-crypto-ponzi": {
+    "refImage": "/paint-refs/doj-profit-connect-kovar-ai-crypto-ponzi.jpg",
+    "subject": "Lloyd D. George U.S. Courthouse, Las Vegas",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lasvegascourthouse.jpg",
+    "sourceLicense": "Public Domain",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.42
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "gavel-ripple",
+    "toyText": "12 YRS · $352 BTC",
+    "toySubtext": "$24M PONZI · 15 COUNTS",
+    "alt": "Impressionist oil painting of the Lloyd D. George United States Courthouse in Las Vegas, where Brent C. Kovar was sentenced to 12 years in federal prison for a $24 million cryptocurrency Ponzi scheme."
+  },
   "elie-schwartz-nightingale-crowdstreet-fraud": {
     "refImage": "/paint-refs/elie-schwartz-nightingale-crowdstreet-fraud.jpg",
     "subject": "Gold Swiss luxury dress wristwatch on black leather",
@@ -446,6 +478,22 @@
     "toyText": "€213.7M RAIL GRANT",
     "toySubtext": "INDICTED · TRIAL PENDING",
     "alt": "Impressionist oil painting of a Bulgarian State Railways electric locomotive at a station platform, accompanying coverage of an E.P.P.O. indictment over an alleged false solvency declaration on a €213.7 million Sofia–Plovdiv rail grant."
+  },
+  "eppo-investigation-calypso-piraeus-customs-trial": {
+    "refImage": "/paint-refs/eppo-investigation-calypso-piraeus-customs-trial.jpg",
+    "subject": "Container Port of Piraeus, Greece",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Container_port_of_Piraeus_2026.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.45,
+      "v": 0.65
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "envelopes",
+    "toyText": "11 ON TRIAL",
+    "toySubtext": "€10.1M ALLEGED · TRIAL",
+    "alt": "Impressionist oil painting of the Container Port of Piraeus in Greece, illustrating the opening of the first European Public Prosecutor's Office Investigation Calypso customs-fraud trial against 11 defendants presumed innocent."
   },
   "eppo-investigation-mela-electronics-vat-indictment": {
     "refImage": "/paint-refs/eppo-investigation-mela-electronics-vat-indictment.jpg",
@@ -622,6 +670,22 @@
     "toyText": "₹116.5CR ALLEGED",
     "toySubtext": "4 MACHINES SEIZED · CGST",
     "alt": "Impressionist oil painting of North Block on Raisina Hill in New Delhi, headquarters of India's Ministry of Finance, accompanying coverage of a C.G.S.T. Faridabad raid in Rewari under the H.S.N.S. Cess Act."
+  },
+  "india-ed-amira-pure-foods-feoa-restitution": {
+    "refImage": "/paint-refs/india-ed-amira-pure-foods-feoa-restitution.jpg",
+    "subject": "Raw Indian Basmati Rice",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basmati_Rice_India,_raw.jpg",
+    "sourceLicense": "CC BY 2.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.58,
+      "v": 0.36
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "coins",
+    "toyText": "₹147 CR RESTORED",
+    "toySubtext": "₹1,202 CR ALLEGED LOSS",
+    "alt": "Impressionist oil painting of raw Indian basmati rice, illustrating the Delhi High Court order restoring ₹147 crore in confiscated Amira Pure Foods properties to the liquidator while PMLA proceedings remain pending."
   },
   "india-ed-karaikal-hotel-france-hawala-attachment": {
     "refImage": "/paint-refs/india-ed-karaikal-hotel-france-hawala-attachment.jpg",
@@ -846,6 +910,22 @@
     "toyText": "0 PRISON DAYS",
     "toySubtext": "$49.9M CHECK · D.P.A.",
     "alt": "Monochrome impressionist oil portrait of early Bitcoin investor Roger Ver, accompanying an Opinion column on his $49.9 million exit-tax deferred prosecution agreement with zero prison time."
+  },
+  "sebi-gb-global-mandhana-fund-diversion-order": {
+    "refImage": "/paint-refs/sebi-gb-global-mandhana-fund-diversion-order.jpg",
+    "subject": "SEBI Bhavan, Bandra Kurla Complex, Mumbai",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SEBI_Bhavan.jpg",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.44,
+      "v": 0.45
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "stamp",
+    "toyText": "1.9% CIVIL FINE",
+    "toySubtext": "₹2.06 CR ON ₹107 CR",
+    "alt": "Impressionist oil painting of SEBI Bhavan in Mumbai's Bandra Kurla Complex, illustrating SEBI's order penalizing 16 entities ₹2.06 crore and issuing market debarments in the GB Global / Mandhana Industries fund-diversion matter."
   },
   "sebi-jane-street-mumbai-options-manipulation": {
     "refImage": "/paint-refs/sebi-jane-street-mumbai-options-manipulation.jpg",

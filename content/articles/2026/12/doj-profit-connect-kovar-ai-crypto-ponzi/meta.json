@@ -1,0 +1,69 @@
+{
+  "id": "fc-2026-072",
+  "slug": "doj-profit-connect-kovar-ai-crypto-ponzi",
+  "publish_date": "2026-12-01T06:03:00-05:00",
+  "edition_date": "2026-12-01",
+  "city": "Las Vegas",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the District of Nevada, Las Vegas"
+  },
+  "category": "Crypto & Fintech",
+  "agencies": [
+    "DOJ",
+    "USAO-NV"
+  ],
+  "docket_number": "No. 2:25-cr-00028-JAD-MDC (D. Nev.)",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "COURTS · AI & CRYPTO PONZI",
+  "headline": "Las Vegas Promoter Sentenced to 12 Years Over $24 Million ‘A.I. Supercomputer’ Crypto Ponzi That Mined $352 in Bitcoin",
+  "deck": "U.S. District Judge Jennifer A. Dorsey handed Brent C. Kovar 144 months in federal prison and $11 million in restitution after a jury convicted him on 15 wire fraud, mail fraud, and money laundering counts.",
+  "byline": "By The Courts & Digital Assets Desk",
+  "dateline": "LAS VEGAS",
+  "read_time_min": 3,
+  "layout_slot": "lead-right",
+  "financials": {
+    "amount_usd": 24000000,
+    "amount_display": "$24.0M Raised ($352 Actual Bitcoin Mining Revenue)",
+    "fine_usd": 11000000,
+    "fine_display": "$11.0M Restitution Ordered",
+    "fine_ratio_pct": 45.8,
+    "prison_months": 144,
+    "prison_display": "144 Months (12 Years) Federal Prison + 3 Yrs Sup. Release",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 16,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-01T06:10:00-05:00",
+    "components": {
+      "fine_ratio": 14,
+      "no_admission": 0,
+      "accountability_gap": 2
+    },
+    "rationale": "After a federal jury convicted Profit Connect owner Brent C. Kovar on 15 fraud and money laundering counts over a $24 million AI-mining Ponzi that produced $352 in real bitcoin revenue, Judge Jennifer A. Dorsey imposed 144 months in prison and $11 million in restitution (45.8% of funds raised) — a stringent custodial deterrent."
+  },
+  "street_crime_compare": {
+    "exec_summary": "Las Vegas federal Judge Jennifer A. Dorsey sentenced Profit Connect owner Brent C. Kovar on Nov. 30, 2026 to 144 months (12 years) in prison, three years of supervised release, and $11 million in restitution following a jury conviction on 11 wire fraud, two mail fraud, and two money laundering counts in a $24 million cryptocurrency Ponzi scheme that mined only $352 in bitcoin.",
+    "street_equivalent": "Collecting $24 million from 400 neighbors by promising an ‘FDIC-insured A.I. supercomputer’ while running $352 worth of mining hardware and recycling new deposits to pay old accounts",
+    "street_sentence": "Twelve years in federal prison after trial — illustrating how individual Ponzi promoters draw decade-plus custody while corporate settlement signers walk away without charges"
+  },
+  "sources": [
+    {
+      "title": "Las Vegas Business Owner Sentenced to 12 Years in Prison for $24 Million Cryptocurrency Ponzi Scheme",
+      "agency": "U.S. Attorney’s Office, District of Nevada",
+      "url": "https://www.justice.gov/usao-nv/pr/las-vegas-business-owner-sentenced-12-years-prison-24-million-cryptocurrency-ponzi",
+      "date": "2026-11-30"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The Lloyd D. George United States Courthouse in Las Vegas, where U.S. District Judge Jennifer A. Dorsey sentenced Profit Connect owner Brent C. Kovar on Nov. 30 to 144 months in federal prison for a $24 million cryptocurrency Ponzi scheme.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-073",
+  "slug": "sebi-gb-global-mandhana-fund-diversion-order",
+  "publish_date": "2026-12-01T06:04:00-05:00",
+  "edition_date": "2026-12-01",
+  "city": "Mumbai",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Securities and Exchange Board of India (SEBI), Mumbai"
+  },
+  "category": "India & Asia",
+  "agencies": [
+    "SEBI"
+  ],
+  "docket_number": "QJA/MN/CFID/CFID-TPD/32880/2026-27 (Nov. 30, 2026)",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "INDIA · CORPORATE ACCOUNTING",
+  "headline": "SEBI Establishes ₹107 Crore Diversion at Mandhana Industries — Fines 16 Entities ₹2.06 Crore and Clears Audit Board",
+  "deck": "Nine years after insolvency, SEBI banned former promoters Purushottam, Manish, and Biharilal Mandhana for two to three years and imposed civil penalties equal to 1.9% of diverted funds, with zero disgorgement and eight independent directors cleared.",
+  "byline": "By The South Asia Bureau",
+  "dateline": "MUMBAI",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": 12750000,
+    "amount_display": "₹107.13 Cr (~$12.75M) Established Fund Diversion",
+    "fine_usd": 245000,
+    "fine_display": "₹2.06 Cr (~$245K) Cumulative Penalties Across 16 Entities",
+    "fine_ratio_pct": 1.9,
+    "prison_months": 0,
+    "prison_display": "0 Days (6–36 Month Market Debarments Only)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 91,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-01T06:10:00-05:00",
+    "components": {
+      "fine_ratio": 47,
+      "no_admission": 15,
+      "accountability_gap": 29
+    },
+    "rationale": "SEBI imposed ₹2.06 crore (~$245K) in cumulative civil penalties — just 1.9% of the ₹107.13 crore (~$12.75M) established fund diversion — with zero disgorgement, no admission, zero prison time, 6-to-36-month market bans for 16 entities, and full exoneration of all eight Audit Committee independent directors."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In a 101-page order dated Nov. 30, 2026, SEBI Quasi Judicial Authority N. Murugan found that former promoters of GB Global Limited (formerly Mandhana Industries Limited) diverted ₹107.13 crore (~$12.75M) through employee-fronted conduit companies and booked fictitious circular trades, imposing ₹2.06 crore (~$245K, 1.9%) in cumulative civil penalties and 6-to-36-month market bans on 16 entities while clearing all eight Audit Committee independent directors.",
+    "street_equivalent": "Routing ₹107 crore out of a public textile company through staff-fronted side firms before insolvency, then paying ₹2.06 crore in administrative fines nine years later without disgorging a rupee",
+    "street_sentence": "Criminal breach-of-trust and corporate fraud statutes carry multi-year imprisonment, contrasted with civil penalties of 1.9% of diverted funds and two-to-three-year securities-market timeouts"
+  },
+  "sources": [
+    {
+      "title": "Order in the matter of GB Global Limited (earlier known as Mandhana Industries Limited)",
+      "agency": "Securities and Exchange Board of India (SEBI)",
+      "url": "https://www.sebi.gov.in/enforcement/orders/nov-2026/order-in-the-matter-of-gb-global-limited-earlier-known-as-mandhana-industries-limited-_106006.html",
+      "date": "2026-11-30"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "SEBI Bhavan in Mumbai’s Bandra Kurla Complex, where SEBI Quasi Judicial Authority N. Murugan issued Order QJA/MN/CFID/CFID-TPD/32880/2026-27 on Nov. 30 penalizing 16 entities ₹2.06 crore over ₹107.13 crore in diverted funds at Mandhana Industries.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

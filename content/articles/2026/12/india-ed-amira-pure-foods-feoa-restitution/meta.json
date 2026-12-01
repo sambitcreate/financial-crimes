@@ -1,0 +1,58 @@
+{
+  "id": "fc-2026-074",
+  "slug": "india-ed-amira-pure-foods-feoa-restitution",
+  "publish_date": "2026-12-01T06:05:00-05:00",
+  "edition_date": "2026-12-01",
+  "city": "Gurugram",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "High Court of Delhi & Special Court (PMLA), Rouse Avenue, New Delhi"
+  },
+  "category": "India & Asia",
+  "agencies": [
+    "ED",
+    "CBI"
+  ],
+  "docket_number": "CRL.A. 617/2026 & CRL.M.C. 6786/2026 (Delhi High Court)",
+  "legal_stage": "interim_order",
+  "template": "news",
+  "eyebrow": "INDIA · BANK FRAUD & FEOA",
+  "headline": "India’s E.D. Returns ₹147 Crore in Confiscated Karnal Real Estate to Lenders in ₹1,202 Crore Amira Basmati Rice Loan Probe",
+  "deck": "Following a Nov. 25 Delhi High Court order under Section 8(8) of the PMLA, nine properties seized under the Fugitive Economic Offenders Act are being restored to the liquidator for a Canara Bank-led consortium.",
+  "byline": "By The South Asia Bureau",
+  "dateline": "GURUGRAM",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": 143000000,
+    "amount_display": "₹1,201.85 Cr (~$143M) Alleged Bank Loss; ₹147 Cr Restored",
+    "fine_usd": null,
+    "fine_display": "₹147 Cr (~$17.5M) Properties Restored to Liquidator",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial (2 Fugitive Economic Offenders; 21 Accused)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "India’s Enforcement Directorate announced on Nov. 30, 2026 that it facilitated the Delhi High Court-ordered restitution of nine Karnal, Haryana properties worth approximately ₹147 crore (~$17.5M) — previously confiscated under the Fugitive Economic Offenders Act — to the liquidator of Amira Pure Foods Pvt. Ltd. for a Canara Bank-led consortium facing an alleged ₹1,201.85 crore (~$143M) loan loss.",
+    "street_equivalent": "Allegedly borrowing ₹1,367 crore against a basmati-rice business, layering funds through shell companies until loans default at ₹1,202 crore, and leaving public-sector banks to auction Karnal real estate nine years later",
+    "street_sentence": "Mandatory multi-year imprisonment under India’s PMLA upon trial, alongside asset confiscation under the Fugitive Economic Offenders Act; PMLA prosecution against 21 accused remains pending"
+  },
+  "sources": [
+    {
+      "title": "Press Release: ED Facilitates Restitution of 09 Immovable Properties Worth Rs. 147 Crore in Amira Pure Foods Case",
+      "agency": "Directorate of Enforcement (ED), India",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/e9ec63cd-8430-462e-8f16-7b81d2c8ed8b_Press%20Release_Amira_Restitution_2.pdf",
+      "date": "2026-11-30"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "Raw Indian basmati rice. India’s Enforcement Directorate announced on Nov. 30 the restitution of nine Karnal properties worth ₹147 crore to the liquidator of basmati exporter Amira Pure Foods Pvt. Ltd. for creditor banks owed an alleged ₹1,201.85 crore.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
