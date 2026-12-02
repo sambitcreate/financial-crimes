@@ -1,0 +1,77 @@
+{
+  "id": "fc-2026-076",
+  "slug": "doj-bmw-x7-roof-rails-china-tariff-settlement",
+  "publish_date": "2026-12-02T06:02:00-05:00",
+  "edition_date": "2026-12-02",
+  "city": "Detroit",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. Department of Justice Civil Division & Eastern District of Michigan"
+  },
+  "category": "Corporate Compliance",
+  "agencies": [
+    "DOJ",
+    "USAO-EDMI",
+    "CBP",
+    "Commerce-OIG"
+  ],
+  "docket_number": "DOJ Press Release 26-1416 · AD/CVD Orders A-570-967-000 & C-570-968-000",
+  "legal_stage": "settlement",
+  "template": "news",
+  "eyebrow": "UNITED STATES · CUSTOMS & TARIFFS",
+  "headline": "BMW Pays $23.7 Million to Settle Claims It Labeled Chinese X7 Roof Rails as Mexican to Dodge Tariffs",
+  "deck": "Prosecutors contend BMW staff toured supplier Minth’s factories in China while telling U.S. Customs the aluminum roof rails originated in Mexico; voluntary disclosure capped the False Claims Act tab at 1.45 times unpaid duties, with no admission and zero executives charged.",
+  "byline": "By The Trade & Enforcement Desk",
+  "dateline": "WASHINGTON",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "financials": {
+    "amount_usd": 16372849,
+    "amount_display": "$16.37M Unpaid Customs Duties (2017–2023)",
+    "fine_usd": 23722920,
+    "fine_display": "$23.72M FCA Settlement ($16.37M Restitution + $7.35M Civil Payment)",
+    "fine_ratio_pct": 144.9,
+    "prison_months": 0,
+    "prison_display": "0 Days (Civil FCA Settlement; 0 Execs Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 51,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-02T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 1,
+      "no_admission": 15,
+      "accountability_gap": 35
+    },
+    "rationale": "Three BMW U.S. entities paid $23.72 million (144.9% of the $16.37 million in unpaid customs duties, reflecting voluntary-disclosure credit well below False Claims Act treble damages) while denying the government's allegations and facing zero individual charges."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 1, 2026, BMW of North America LLC, BMW Manufacturing Co. LLC, and BMW Consolidated Services Co. LLC agreed to pay $23,722,920.43 ($16,372,848.73 in restitution already tendered plus $7,350,071.70 in civil payments) to resolve False Claims Act allegations that they evaded Section 301 China tariffs and antidumping/countervailing duties on BMW X7 roof rails from 2017 to 2023, expressly denying the government's contentions and with zero individuals charged.",
+    "street_equivalent": "Telling border inspectors for six years that imported aluminum auto parts came from Mexico after visiting the supplier’s factory in China, then settling for the back duties plus a 45-percent surcharge with no admission of liability",
+    "street_sentence": "Criminal customs-entry fraud under 18 U.S.C. § 542 carries up to 2 years in federal prison per false entry (and up to 20 years under wire-fraud statutes), contrasted with a civil settlement carrying zero criminal charges"
+  },
+  "sources": [
+    {
+      "title": "BMW Agrees to Pay $23.7M To Resolve False Claims Act Allegations Relating to Evaded Customs Duties",
+      "agency": "U.S. Department of Justice (Office of Public Affairs · Press Release 26-1416)",
+      "url": "https://www.justice.gov/opa/pr/bmw-agrees-pay-237m-resolve-false-claims-act-allegations-relating-evaded-customs-duties",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Civil Settlement Agreement: United States and BMW of North America LLC, BMW Manufacturing Co. LLC, and BMW Consolidated Services Co. LLC",
+      "agency": "U.S. Department of Justice (Civil Division)",
+      "url": "https://www.justice.gov/opa/media/1474651/dl",
+      "date": "2026-12-01"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "A BMW X7 (G07) sport-utility vehicle showing its roof rails. Three U.S. BMW entities agreed on Dec. 1 to pay $23.72 million to resolve False Claims Act allegations that Chinese-manufactured X7 roof rails were declared as originating in Mexico from 2017 to 2023.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

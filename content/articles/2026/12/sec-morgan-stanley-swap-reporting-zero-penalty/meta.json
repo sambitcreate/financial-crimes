@@ -1,0 +1,74 @@
+{
+  "id": "fc-2026-075",
+  "slug": "sec-morgan-stanley-swap-reporting-zero-penalty",
+  "publish_date": "2026-12-02T06:01:00-05:00",
+  "edition_date": "2026-12-02",
+  "city": "New York",
+  "edition": "new-york",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. Securities and Exchange Commission (Administrative Proceeding)"
+  },
+  "category": "Wall Street",
+  "agencies": [
+    "SEC"
+  ],
+  "docket_number": "File No. 3-22795 · Exchange Act Release No. 107024 · SEC Press Release 2026-119",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "WALL STREET · SWAP REPORTING",
+  "headline": "Morgan Stanley Misreported $7 Billion in Swap Notionals and Mislabeled 4.7 Million Reports. The S.E.C. Fine: $0.00.",
+  "deck": "For 31 months, three Morgan Stanley swap dealers re-broadcast erroneous prices — including seven trades listing the trade date as the price — before receiving a censure, no admission, and a complete civil penalty waiver.",
+  "byline": "By The Wall Street & Markets Desk",
+  "dateline": "WASHINGTON",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "$7B+ Erroneous 2022 Swap Notionals; 4.7M Mislabeled Reports",
+    "fine_usd": 0,
+    "fine_display": "$0 Civil Penalty (Cease-and-Desist & Censure Only)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Administrative Order; 0 Individuals Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 100,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-02T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 50,
+      "no_admission": 15,
+      "accountability_gap": 35
+    },
+    "rationale": "Three Morgan Stanley security-based swap dealers willfully violated Exchange Act Rule 906(c) over 31 months — broadcasting erroneous prices on 38,598 positions ($7B+ in 2022 notionals) and mislabeling 4.7 million reports — yet received a $0 civil penalty, no admission of the findings, and zero individual charges."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 1, 2026, the SEC found that three Morgan Stanley swap-dealer entities willfully violated Regulation SBSR over 31 months — disseminating erroneous prices and notionals on 38,598 swap positions ($7B+ in 2022 notionals) and mislabeling 4.7 million transaction reports — and imposed a cease-and-desist order, a censure, no admission of the findings, zero individual charges, and a $0 civil penalty.",
+    "street_equivalent": "Filing 4.7 million mislabeled regulatory reports and broadcasting the calendar date as the price on derivatives trades for two and a half years, then walking away with a formal scolding and a $0 fine for fixing the code later",
+    "street_sentence": "Small-business tax or regulatory reporting failures routinely trigger automatic statutory monetary penalties, contrasted with a $0 SEC civil penalty and zero individual accountability for a Wall Street swap dealer"
+  },
+  "sources": [
+    {
+      "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+      "agency": "U.S. Securities and Exchange Commission (Press Release 2026-119)",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Order Instituting Administrative and Cease-and-Desist Proceedings: Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE (Release No. 34-107024)",
+      "agency": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/files/litigation/admin/2026/34-107024.pdf",
+      "date": "2026-12-01"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "Morgan Stanley’s global headquarters at 1585 Broadway in Times Square, New York. On Dec. 1, the SEC imposed a cease-and-desist order, a censure, and a $0 civil penalty on three Morgan Stanley swap-dealer units over 31 months of Regulation SBSR reporting failures.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "fc-2026-078",
+  "slug": "doj-giampaolo-guarino-main-street-lending-hamptons",
+  "publish_date": "2026-12-02T06:04:00-05:00",
+  "edition_date": "2026-12-02",
+  "city": "Boston",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the District of Massachusetts"
+  },
+  "category": "Tax & Pandemic Fraud",
+  "agencies": [
+    "DOJ",
+    "USAO-MA"
+  ],
+  "docket_number": "U.S. District Court for the District of Massachusetts (Dec. 1, 2026)",
+  "legal_stage": "indicted",
+  "template": "news",
+  "eyebrow": "UNITED STATES · MAIN STREET LENDING",
+  "headline": "Miami Developer Signs Plea Deal Over Federal Reserve Pandemic Loan That Allegedly Bought a $1.1 Million Hamptons Home",
+  "deck": "Boston federal prosecutors say Giampaolo Guarino signed Main Street Lending certifications as ‘Vice President of Finance’ for an ineligible partner’s firm he did not work for, then collected $2 million from deals tied to the Hamptons property.",
+  "byline": "By The Boston & Real Estate Desk",
+  "dateline": "BOSTON",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": 1100000,
+    "amount_display": "$1.1M Allegedly Diverted to Hamptons Home ($2.0M Payouts)",
+    "fine_usd": null,
+    "fine_display": "Pending Plea Hearing (Up to $1M or 2x Gain/Loss)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Plea Hearing (Up to 30 Yrs Statutory Max)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 1, 2026, the U.S. Attorney’s Office for the District of Massachusetts announced that Miami real estate developer Giampaolo Guarino, 56, agreed to resolve one count of wire fraud affecting a financial institution stemming from a 2020 scheme involving ineligible Federal Reserve Bank of Boston Main Street Lending Program and EIDL loans, including $1.1 million allegedly diverted by a partner to buy a Hamptons house from which Guarino later received $2 million.",
+    "street_equivalent": "Allegedly signing pandemic emergency-loan certifications under a fabricated corporate finance title so a partner could buy a $1.1 million vacation home in the Hamptons, then taking $2 million out of subsequent property transactions",
+    "street_sentence": "Wire fraud affecting a financial institution carries up to 30 years in federal prison, 5 years of supervised release, and a fine of $1 million or twice the gross gain or loss; a plea hearing has not yet been scheduled by the Court"
+  },
+  "sources": [
+    {
+      "title": "Miami Developer Agrees to Plead Guilty to Defrauding Pandemic Relief Loan Programs",
+      "agency": "U.S. Attorney’s Office, District of Massachusetts",
+      "url": "https://www.justice.gov/usao-ma/pr/miami-developer-agrees-plead-guilty-defrauding-pandemic-relief-loan-programs",
+      "date": "2026-12-01"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The Federal Reserve Bank of Boston tower at 600 Atlantic Avenue, which administered the Main Street Lending Program. Prosecutors announced on Dec. 1 that Miami developer Giampaolo Guarino agreed to resolve a federal wire-fraud charge tied to ineligible 2020 pandemic relief loans.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

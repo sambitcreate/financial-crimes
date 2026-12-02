@@ -1,0 +1,69 @@
+{
+  "id": "fc-2026-077",
+  "slug": "asic-spark-marketing-ai-voice-bot-super-calls",
+  "publish_date": "2026-12-02T06:03:00-05:00",
+  "edition_date": "2026-12-02",
+  "city": "Sydney",
+  "edition": "asia-pacific",
+  "jurisdiction": {
+    "country_iso": "AU",
+    "venue": "Australian Securities and Investments Commission (ASIC)"
+  },
+  "category": "Crypto & AI",
+  "agencies": [
+    "ASIC"
+  ],
+  "docket_number": "ASIC Media Releases 26-299MR & 26-297MR · ACN 687 416 048",
+  "legal_stage": "investigation",
+  "template": "news",
+  "eyebrow": "AUSTRALIA · AI SUPERANNUATION COLD CALLS",
+  "headline": "Australia’s Regulator Issues Public Warning Over AI Voice Bot ‘Alex’ Cold-Calling Citizens to Harvest Retirement Data",
+  "deck": "ASIC suspects Spark Marketing Group — trading as Super Support Australia, National Super Support, and Callable AI — of misleading consumers with conversational bots that only admit ‘I am AI’ when pressed, screening for A$70,000-plus super balances to sell as advice leads.",
+  "byline": "By The Asia-Pacific & Tech Desk",
+  "dateline": "SYDNEY",
+  "read_time_min": 3,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "ASIC issued a formal public warning notice on Dec. 2 naming Spark Marketing Group Pty Ltd (ACN 687 416 048) under s12DA(1) of the ASIC Act after releasing sample AI cold-call recordings on Dec. 1.",
+      "ago": "Dec 2"
+    }
+  ],
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Targets Australians With A$70,000+ (~$46,000) Super Balances",
+    "fine_usd": null,
+    "fine_display": "Public Warning Notice Issued (Enforcement Under Review)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "No Charges Filed (Statutory Warning Stage)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 2, 2026, Australia’s corporate regulator ASIC issued a formal public warning notice against Spark Marketing Group Pty Ltd (also trading as Super Support Australia, National Super Support, and Callable AI), stating it has reasonable grounds to suspect misleading or deceptive conduct under s12DA(1) of the ASIC Act through human-sounding AI voice bots cold-calling consumers to harvest superannuation data for sale as financial-advice leads.",
+    "street_equivalent": "Deploying synthetic human-sounding voice bots to phone retirees under the guise of a 30-second ‘free health check’ survey, withholding that the caller is an AI unless challenged, and selling qualifying account details to commission-seeking advisers",
+    "street_sentence": "Civil penalty proceedings under Australia’s ASIC Act and Corporations Act can reach millions of dollars per contravention if brought; ASIC has issued a public warning notice while compliance inquiries continue"
+  },
+  "sources": [
+    {
+      "title": "26-299MR: ASIC warns consumers about AI-generated cold calls from Super Support Australia and National Super Support",
+      "agency": "Australian Securities and Investments Commission (ASIC)",
+      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-299mr-asic-warns-consumers-about-ai-generated-cold-calls-from-super-support-australia-and-national-super-support",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "26-297MR: ASIC warns Australians about AI bots calling to talk about superannuation",
+      "agency": "Australian Securities and Investments Commission (ASIC)",
+      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-297mr-asic-warns-australians-about-ai-bots-calling-to-talk-about-superannuation",
+      "date": "2026-12-01"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "A studio condenser microphone. Australia’s ASIC issued a formal public warning notice on Dec. 2 naming Spark Marketing Group Pty Ltd (Super Support Australia / Callable AI) over suspected misleading AI voice-bot cold calls targeting retirement savings.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
