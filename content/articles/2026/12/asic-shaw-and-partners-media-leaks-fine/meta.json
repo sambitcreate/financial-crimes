@@ -1,0 +1,74 @@
+{
+  "id": "fc-2026-079",
+  "slug": "asic-shaw-and-partners-media-leaks-fine",
+  "publish_date": "2026-12-03T06:01:00-05:00",
+  "edition_date": "2026-12-03",
+  "city": "Sydney",
+  "edition": "asia-pacific",
+  "jurisdiction": {
+    "country_iso": "AU",
+    "venue": "Australian Securities and Investments Commission (ASIC) — Markets Disciplinary Panel"
+  },
+  "category": "Securities & Advisory",
+  "agencies": [
+    "ASIC"
+  ],
+  "docket_number": "ASIC Gazette MDP03/26 · Matter MDP 0709/26 · Media Release 26-302MR",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "AUSTRALIA · CORPORATE ADVISORY LEAKS",
+  "headline": "Sydney Broker Leaked Client Deals to Journalists 31 Times, Denied It Four Times, and Got All 35 Breaches Bundled Into One 2021 Penalty",
+  "deck": "Shaw and Partners paid Australia’s first corporate advisory leak fine — A$2,000,220 (~$1.30M) — after two unnamed senior executives WhatsApped pre-written deal stories to reporters, told four clients they hadn’t, and received a statutory non-admission notice.",
+  "byline": "By The Asia-Pacific & Markets Desk",
+  "dateline": "SYDNEY",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "31 Leaked ASX Client Deals & 4 False Assurances (2021–2024)",
+    "fine_usd": 1300143,
+    "fine_display": "A$2,000,220 (~$1.30M) Infringement Notice (1st Breach Priced Only)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Administrative Notice; 2 Senior Execs Unnamed & Uncharged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 86,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-03T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 36,
+      "no_admission": 15,
+      "accountability_gap": 35
+    },
+    "rationale": "Although Shaw and Partners paid Australia’s first corporate advisory leak fine (A$2,000,220 / ~$1.30M), ASIC’s Markets Disciplinary Panel bundled all 31 media leaks and four false client denials into a single Jan. 2021 contravention at A$222 per penalty unit with no admission of liability and neither of the two senior executives named or charged."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 3, 2026, ASIC announced that Sydney investment manager Shaw and Partners Limited paid a A$2,000,220 (~$1.30M) Markets Disciplinary Panel infringement notice after two unnamed senior executives leaked confidential client capital-raising and takeover terms to journalists 31 times between Jan. 2021 and Apr. 2024 and falsely denied doing so to four clients facing ASX inquiries — with all 35 contraventions priced as a single 2021 breach, no admission of liability, and zero individuals named or charged.",
+    "street_equivalent": "Being hired under a signed nondisclosure agreement to guard 31 confidential transactions, texting pre-written press scoops to reporters on WhatsApp, telling four clients ‘wasn’t us’ when the exchange investigates, and paying one 2021-priced administrative ticket for the entire three-year run",
+    "street_sentence": "Per-breach court civil penalties under s. 1317G of Australia’s Corporations Act can reach up to 10% of annual corporate turnover per contravention, versus a single bundled infringement notice priced at 2021 rates with zero named executives"
+  },
+  "sources": [
+    {
+      "title": "26-302MR: Shaw and Partners fined $2 million for repeatedly leaking client deals to media",
+      "agency": "Australian Securities and Investments Commission (ASIC)",
+      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-302mr-shaw-and-partners-fined-2-million-for-repeatedly-leaking-client-deals-to-media",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "ASIC Gazette MDP03/26 — Markets Disciplinary Panel Infringement Notice: Shaw and Partners Limited (Matter MDP 0709/26)",
+      "agency": "Australian Securities and Investments Commission (ASIC)",
+      "url": "https://download.asic.gov.au/media/d4jb54t5/mdp-infringement-notice-shaw-and-partners-limited-mdp03-26.pdf",
+      "date": "2026-12-03"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "Chifley Square and Chifley Tower in Sydney, home to Shaw and Partners Limited’s headquarters at 2 Chifley Square. On Dec. 3, ASIC published a A$2,000,220 Markets Disciplinary Panel infringement notice over 31 media leaks of client deals and four false assurances to clients.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

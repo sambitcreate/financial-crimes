@@ -63,6 +63,22 @@
     "toySubtext": "NO FIRM LICENSE · REP 848",
     "alt": "Monochrome impressionist oil study of Sydney's central business district skyline, accompanying an Opinion column on ASIC Report 848 reviewing internal audit complaints at Deloitte, EY, KPMG, and PwC."
   },
+  "asic-noumi-freedom-foods-rory-macleod-penalty": {
+    "refImage": "/paint-refs/asic-noumi-freedom-foods-rory-macleod-penalty.jpg",
+    "subject": "Law Courts Building foyer at Queens Square, Sydney",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foyer_at_Law_Courts_Building,_Sydney_03.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.56
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "gavel-ripple",
+    "toyText": "0.8% CEO PENALTY",
+    "toySubtext": "A$300K · OWN COSTS PAID",
+    "alt": "Impressionist oil study of the sunlit foyer of the Law Courts Building at Queens Square in Sydney, accompanying coverage of the Federal Court civil penalty order against former Noumi chief executive Rory Macleod."
+  },
   "asic-shane-allan-rose-director-disqualification": {
     "refImage": "/paint-refs/asic-shane-allan-rose-director-disqualification.jpg",
     "subject": "Gold Coast skyline in Surfers Paradise, Queensland, Australia",
@@ -78,6 +94,22 @@
     "toyText": "A$6.45M · A$0 FINE",
     "toySubtext": "5-YR BAN · 0 PRISON DAYS",
     "alt": "Impressionist oil study of the Gold Coast skyline in Queensland, Australia, accompanying coverage of ASIC's five-year corporate disqualification of director Shane Allan Rose over six failed companies."
+  },
+  "asic-shaw-and-partners-media-leaks-fine": {
+    "refImage": "/paint-refs/asic-shaw-and-partners-media-leaks-fine.jpg",
+    "subject": "Chifley Square and Chifley Tower, Sydney",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chifley_Square_(2049714941).jpg",
+    "sourceLicense": "CC BY 2.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.42,
+      "v": 0.32
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "envelopes",
+    "toyText": "31 DEAL LEAKS",
+    "toySubtext": "1 FINE · 0 EXECS NAMED",
+    "alt": "Impressionist oil painting of Chifley Square and Chifley Tower in Sydney, home to Shaw and Partners Limited, illustrating ASIC's A$2,000,220 Markets Disciplinary Panel infringement notice over 31 media leaks of client deals."
   },
   "asic-spark-marketing-ai-voice-bot-super-calls": {
     "refImage": "/paint-refs/asic-spark-marketing-ai-voice-bot-super-calls.jpg",
@@ -655,6 +687,22 @@
     "toySubtext": "OFFICE BAN · EPPO SYRACUSE",
     "alt": "Impressionist oil study of Piazza Duomo in Syracuse, Sicily at twilight, accompanying coverage of E.P.P.O. precautionary public-office bans and asset seizures in an alleged €1.5 million school-grant kickback probe."
   },
+  "fincen-ofac-united-bank-limited-uae-iran-shadow-banking": {
+    "refImage": "/paint-refs/fincen-ofac-united-bank-limited-uae-iran-shadow-banking.jpg",
+    "subject": "Scott Bessent, U.S. Secretary of the Treasury",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scott_Bessent_2025_Official_Portrait.jpg",
+    "sourceLicense": "Public Domain",
+    "isPortrait": true,
+    "focalPoint": {
+      "u": 0.49,
+      "v": 0.37
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "stamp",
+    "toyText": "$775M+ SEC. 311",
+    "toySubtext": "PROPOSED RULE · E.O. 13902",
+    "alt": "Impressionist oil portrait of U.S. Secretary of the Treasury Scott Bessent, accompanying coverage of FinCEN's Section 311 proposed rule targeting United Bank Limited UAE and OFAC's sanctions under Operation Economic Outcast."
+  },
   "fincen-sdtm-outage-bsa-sar-filing-holiday": {
     "refImage": "/paint-refs/fincen-sdtm-outage-bsa-sar-filing-holiday.jpg",
     "subject": "United States Treasury Building, Washington",
@@ -1023,6 +1071,22 @@
     "toySubtext": "NO ADMISSION · 0 PRISON",
     "alt": "Impressionist oil painting of a 1923 German Weimar Republic 10-billion-mark Reichsbanknote, illustrating S.E.C. final consent judgments in a $3.85 million historical bond case settled without admission."
   },
+  "sec-american-ventures-parsi-double-close-fraud": {
+    "refImage": "/paint-refs/sec-american-ventures-parsi-double-close-fraud.jpg",
+    "subject": "United States Courthouse, Austin, Texas",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Federal_Courthouse_Austin_Texas_South_Elevation_2020.jpg",
+    "sourceLicense": "CC BY 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.45,
+      "v": 0.42
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "coins",
+    "toyText": "$45.2M ALLEGED",
+    "toySubtext": "SEC CIVIL COMPLAINT",
+    "alt": "Impressionist oil study of the limestone United States Courthouse in Austin, Texas, illustrating the SEC's civil complaint alleging $45.2 million in undisclosed real estate double-close transactions by American Ventures and Shravan Parsi."
+  },
   "sec-colorado-fake-crypto-advisers-ring": {
     "refImage": "/paint-refs/sec-colorado-fake-crypto-advisers-ring.jpg",
     "subject": "Byron White United States Courthouse, Denver",
@@ -1070,6 +1134,22 @@
     "toyText": "$0.00 PENALTY",
     "toySubtext": "4.7M MISLABELED REPORTS",
     "alt": "Impressionist oil painting of Morgan Stanley's headquarters at 1585 Broadway in New York, illustrating the SEC's $0-penalty administrative order over Regulation SBSR swap-reporting violations."
+  },
+  "sec-par-funding-vagnozzi-tierney-final-judgments": {
+    "refImage": "/paint-refs/sec-par-funding-vagnozzi-tierney-final-judgments.jpg",
+    "subject": "David W. Dyer Federal Building and U.S. Courthouse, Miami",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:David_W_Dyer_Justice_Building,_Miami_FL_2022.jpg",
+    "sourceLicense": "CC BY 2.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.46,
+      "v": 0.44
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "stamp",
+    "toyText": "3.6% RECOVERY",
+    "toySubtext": "NO ADMISSION · 0 PRISON",
+    "alt": "Impressionist oil painting of the David W. Dyer Federal Building and United States Courthouse in downtown Miami, accompanying coverage of final SEC civil judgments against three Par Funding agent fund managers."
   },
   "sec-petiq-former-coo-smith-insider-trading-judgment": {
     "refImage": "/paint-refs/sec-petiq-former-coo-smith-insider-trading-judgment.jpg",

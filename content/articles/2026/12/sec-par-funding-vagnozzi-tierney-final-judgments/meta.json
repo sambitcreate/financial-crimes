@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-083",
+  "slug": "sec-par-funding-vagnozzi-tierney-final-judgments",
+  "publish_date": "2026-12-03T06:05:00-05:00",
+  "edition_date": "2026-12-03",
+  "city": "Miami",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of Florida"
+  },
+  "category": "Wall Street",
+  "agencies": [
+    "SEC"
+  ],
+  "docket_number": "No. 1:23-cv-23749-RAR (S.D. Fla.) · SEC Litigation Release No. 26697",
+  "legal_stage": "settlement",
+  "template": "news",
+  "eyebrow": "WALL STREET · PAR FUNDING FALLOUT",
+  "headline": "Three Feeder-Fund Managers Who Raised $65 Million for $500 Million Par Funding Scheme Settle S.E.C. Claims for $484,723 in Combined Civil Penalties",
+  "deck": "Without admitting the SEC’s allegations, Albert Vagnozzi, Alec Vagnozzi, and Michael Tierney received final federal judgments totaling $2.32 million in disgorgement, interest, and penalties — including an $11,823 civil penalty for Alec Vagnozzi.",
+  "byline": "By The Wall Street & Markets Desk",
+  "dateline": "MIAMI",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": 65000000,
+    "amount_display": "$65M+ Raised by Agent Funds (Inside $500M+ Par Funding Scheme)",
+    "fine_usd": 2317501,
+    "fine_display": "$2.32M Combined ($1.65M Disgorgement, $181K Interest, $485K Penalties)",
+    "fine_ratio_pct": 3.6,
+    "prison_months": 0,
+    "prison_display": "0 Days (Civil SEC Judgments Only)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 86,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-03T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 46,
+      "no_admission": 15,
+      "accountability_gap": 25
+    },
+    "rationale": "After operating agent funds that raised over $65 million from at least 260 investors for the $500M+ Par Funding offering, Albert Vagnozzi, Alec Vagnozzi, and Michael Tierney resolved SEC claims without admitting the allegations for $2,317,501.03 in combined disgorgement, interest, and penalties (3.6% of the $65M raised, with civil penalties totaling $484,723) and zero prison time."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In Litigation Release No. 26697 (Dec. 2, 2026), the SEC announced Nov. 19 final judgments in the Southern District of Florida against Albert Vagnozzi, Alec Vagnozzi, and Michael Tierney — who with co-defendant Shannon Westhead operated agent funds raising over $65 million from 260+ investors for Complete Business Solutions Group’s $500M+ Par Funding offering — ordering $2,317,501.03 combined ($1,652,150.05 disgorgement, $180,627.98 interest, and $484,723 in civil penalties) without admitting the SEC’s allegations.",
+    "street_equivalent": "Operating unregistered feeder funds that steer more than $65 million from 260 retail investors into a $500 million merchant-cash-advance note scheme while omitting prior regulatory actions, then resolving civil claims without admission for 3.6 cents on the raised dollar",
+    "street_sentence": "Unregistered securities-offering and broker-dealer civil judgments ordered disgorgement of personal compensation plus $484,723 in combined civil penalties — as low as $11,823 for one defendant — with zero custody in this SEC action"
+  },
+  "sources": [
+    {
+      "title": "Litigation Release No. 26697: SEC Obtains Final Judgments Against Three Agent Fund Managers in $500 Million Fraudulent Securities Offering",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26697",
+      "date": "2026-12-02"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The David W. Dyer Federal Building and United States Courthouse in downtown Miami, part of the Southern District of Florida, where final SEC judgments totaling $2.32 million were entered against three Par Funding agent fund managers.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

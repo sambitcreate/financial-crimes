@@ -1,0 +1,86 @@
+{
+  "id": "fc-2026-082",
+  "slug": "asic-noumi-freedom-foods-rory-macleod-penalty",
+  "publish_date": "2026-12-03T06:04:00-05:00",
+  "edition_date": "2026-12-03",
+  "city": "Sydney",
+  "edition": "asia-pacific",
+  "jurisdiction": {
+    "country_iso": "AU",
+    "venue": "Federal Court of Australia"
+  },
+  "category": "Asia-Pacific",
+  "agencies": [
+    "ASIC"
+  ],
+  "docket_number": "[2026] FCA 1854 · ASIC Media Releases 26-304MR & 26-166MR",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "AUSTRALIA · CORPORATE ACCOUNTING",
+  "headline": "Former Freedom Foods C.E.O. Draws A$300,000 Penalty Over A$36.6 Million in Unsaleable Inventory — and Both Sides Pay Their Own Legal Costs",
+  "deck": "Australia’s Federal Court fined ex-Noumi chief Rory Macleod 0.8% of the half-year inventory overstatement for failing to ensure accurate accounts on unsaleable stock and undelivered lactoferrin sales, capping a nearly four-year ASIC civil campaign.",
+  "byline": "By The Asia-Pacific Bureau",
+  "dateline": "SYDNEY",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": 23790000,
+    "amount_display": "A$36.6M (~$23.8M) HY20 Unsaleable Inventory Overstatement",
+    "fine_usd": 195000,
+    "fine_display": "A$300,000 (~$195K) Civil Penalty (Each Party Pays Own Costs)",
+    "fine_ratio_pct": 0.8,
+    "prison_months": 0,
+    "prison_display": "0 Days (Civil Penalty Order; No Costs Order)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 75,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-03T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 49,
+      "no_admission": 0,
+      "accountability_gap": 26
+    },
+    "rationale": "Following a contested Federal Court liability finding over Noumi’s misstated accounts — including A$36.6M (~$23.8M) in overstated HY20 unsaleable inventory and A$9.8M in overstated revenue — former CEO Rory Macleod received a A$300,000 (~$195K, 0.8%) civil penalty with zero prison time and each party paying its own costs."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 3, 2026, Australia’s Federal Court ([2026] FCA 1854) ordered former Noumi Limited (formerly Freedom Foods Group) CEO and Managing Director Rory Macleod to pay a A$300,000 (~$195K) civil penalty — with each party paying its own legal costs — after finding he breached director and officer duties regarding Noumi’s FY19 and HY20 accounts, which overstated unsaleable inventory by A$31.77M (FY19) and A$36.6M (HY20) and booked revenue on undelivered lactoferrin invoices.",
+    "street_equivalent": "Presiding over an ASX-listed food maker whose financial reports counted A$36.6 million of unsaleable stock as good inventory and booked revenue on undelivered milk-protein invoices, resulting in a A$300,000 civil fine and split legal bills",
+    "street_sentence": "Criminal false-accounting offenses carry multi-year custodial sentences in Australia, whereas ASIC’s civil penalty proceeding ended in a A$300,000 personal fine for the former CEO and zero prison time"
+  },
+  "sources": [
+    {
+      "title": "26-304MR: Federal Court orders $300,000 penalty against former Noumi CEO and Managing Director Rory Macleod",
+      "agency": "Australian Securities and Investments Commission (ASIC)",
+      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-304mr-federal-court-orders-300-000-penalty-against-former-noumi-ceo-and-managing-director-rory-macleod",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "26-166MR: Federal Court finds former Noumi CEO breached directors’ duties and financial reporting obligations",
+      "agency": "Australian Securities and Investments Commission (ASIC)",
+      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-166mr-federal-court-finds-former-noumi-ceo-breached-directors-duties-and-financial-reporting-obligations",
+      "date": "2026-07-22"
+    },
+    {
+      "title": "24-174MR: Court orders Noumi pay $5 million penalty for breaching continuous disclosure obligations",
+      "agency": "Australian Securities and Investments Commission (ASIC)",
+      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2024-releases/24-174mr-court-orders-noumi-pay-5-million-penalty-for-breaching-continuous-disclosure-obligations",
+      "date": "2024-08-05"
+    },
+    {
+      "title": "Federal Court of Australia Penalty Judgment [2026] FCA 1854 (Justice Jackman)",
+      "agency": "Federal Court of Australia",
+      "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1854",
+      "date": "2026-12-03"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "sage",
+    "theme": "newsprint",
+    "caption": "The foyer of the Law Courts Building at Queens Square in Sydney, housing the New South Wales Registry of the Federal Court of Australia, which ordered former Noumi CEO Rory Macleod to pay a A$300,000 civil penalty on Dec. 3.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

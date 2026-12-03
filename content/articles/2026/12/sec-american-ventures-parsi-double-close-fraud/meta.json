@@ -1,0 +1,63 @@
+{
+  "id": "fc-2026-081",
+  "slug": "sec-american-ventures-parsi-double-close-fraud",
+  "publish_date": "2026-12-03T06:03:00-05:00",
+  "edition_date": "2026-12-03",
+  "city": "Austin",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Western District of Texas"
+  },
+  "category": "Wall Street",
+  "agencies": [
+    "SEC"
+  ],
+  "docket_number": "No. 1:26-cv-3324 (W.D. Tex.) · SEC Litigation Release No. 26698",
+  "legal_stage": "civil_complaint",
+  "template": "news",
+  "eyebrow": "REAL ESTATE · SECURITIES COMPLAINT",
+  "headline": "S.E.C. Accuses Austin Developer of Flipping Properties to His Own Investors in ‘Double-Close’ Deals Signed Under His Spouse’s Different Last Name",
+  "deck": "A federal civil complaint alleges Shravan Parsi and American Ventures LLC raised $45.2 million from 254 investors across eight Texas real estate offerings and extracted roughly $14 million in undisclosed markups and fees — while seven of the eight deals have paid zero returns.",
+  "byline": "By The Corporate & Markets Desk",
+  "dateline": "AUSTIN",
+  "read_time_min": 3,
+  "layout_slot": "lead-right",
+  "financials": {
+    "amount_usd": 45200000,
+    "amount_display": "$45.2M Raised (~$14M Alleged Undisclosed Compensation)",
+    "fine_usd": null,
+    "fine_display": "Disgorgement, Prejudgment Interest & Civil Penalties Sought",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Civil SEC Action Only (Pending; Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 1, 2026 (announced Dec. 2 in Litigation Release No. 26698), the SEC filed a civil complaint in the Western District of Texas alleging that Austin-based American Ventures, LLC and founder Shravan Parsi raised at least $45.2 million from roughly 254 investors across eight Texas real estate offerings, used undisclosed same-day ‘double-close’ flips signed by Parsi’s spouse under a different last name to inflate acquisition prices, and pocketed approximately $14 million in hidden compensation.",
+    "street_equivalent": "Allegedly buying a building from a third party and reselling it minutes later to your own investment syndicate at a steep undisclosed markup, with a differently surnamed spouse signing the seller paperwork to obscure common ownership",
+    "street_sentence": "Civil SEC remedies sought include permanent injunctions, disgorgement with prejudgment interest, and statutory civil penalties; no parallel criminal charges have been announced and all allegations remain contested"
+  },
+  "sources": [
+    {
+      "title": "Litigation Release No. 26698: SEC Charges Austin-based American Ventures and its Founder with Alleged Investment Fraud",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26698",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "SEC Complaint: Securities and Exchange Commission v. Shravan Parsi and American Ventures, LLC (No. 1:26-cv-3324, W.D. Tex.)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/files/litigation/complaints/2026/comp26698.pdf",
+      "date": "2026-12-01"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The United States Courthouse in Austin, Texas, where the SEC filed a federal civil complaint on Dec. 1 against American Ventures, LLC and founder Shravan Parsi over eight alleged real estate securities offerings totaling $45.2 million.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

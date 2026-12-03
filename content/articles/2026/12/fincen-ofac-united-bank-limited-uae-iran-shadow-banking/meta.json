@@ -1,0 +1,75 @@
+{
+  "id": "fc-2026-080",
+  "slug": "fincen-ofac-united-bank-limited-uae-iran-shadow-banking",
+  "publish_date": "2026-12-03T06:02:00-05:00",
+  "edition_date": "2026-12-03",
+  "city": "Washington",
+  "edition": "global",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. Department of the Treasury (FinCEN & OFAC)"
+  },
+  "category": "Sanctions & Fraud",
+  "agencies": [
+    "FinCEN",
+    "OFAC",
+    "Treasury"
+  ],
+  "docket_number": "RIN 1506-AB79 · Docket No. FINCEN-2026-0331 · Treasury SB0702 · E.O. 13902",
+  "legal_stage": "interim_order",
+  "template": "news",
+  "eyebrow": "SANCTIONS & AML · SECTION 311",
+  "headline": "Treasury Moves to Cut Off U.A.E. Branches of Pakistan’s United Bank Limited Over $775 Million in Suspected Iranian Shadow-Banking Flows",
+  "deck": "FinCEN designated UBL’s Emirati branches a primary money-laundering concern under Section 311 — citing 18 front companies tied to Hossein Shamkhani’s oil network — while OFAC sanctioned a Bur Dubai relationship manager accused of coaching clients to fake compliance paperwork.",
+  "byline": "By The Sanctions & Illicit Finance Desk",
+  "dateline": "WASHINGTON",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "FinCEN issued a Section 311 Notice of Proposed Rulemaking (RIN 1506-AB79) on Dec. 2 proposing to sever United Bank Limited UAE from U.S. correspondent banking, opening a 30-day Federal Register comment period.",
+      "ago": "Dec 2"
+    },
+    {
+      "text": "Concurrently, OFAC designated Bur Dubai Branch client relationship manager Omer Farooq Butt under Executive Order 13902 for allegedly guiding illicit Iranian fronts past bank AML screening.",
+      "ago": "Dec 2"
+    }
+  ],
+  "financials": {
+    "amount_usd": 775000000,
+    "amount_display": "$775M+ Processed for 18 Suspected Iranian Shadow-Banking Fronts",
+    "fine_usd": null,
+    "fine_display": "Proposed Section 311 U.S. Dollar Cutoff + OFAC Sanctions",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "0 Criminal Charges (Administrative Sanctions & Proposed Rule)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 2, 2026, under Operation Economic Outcast, FinCEN found that the UAE branches of Pakistan-based United Bank Limited processed over $775 million since Jan. 2024 for 18 suspected Iranian shadow-banking front companies (including $495 million between Aug. 2025 and Aug. 2026) and proposed severing UBL UAE from U.S. dollar correspondent banking under Section 311, while OFAC sanctioned Bur Dubai relationship manager Omer Farooq Butt under E.O. 13902.",
+    "street_equivalent": "Running a bank desk that allegedly coaches shell-company owners on how to falsify paperwork to fool your own compliance department while routing $775 million in sanctioned crude-oil proceeds into U.S. dollars",
+    "street_sentence": "Willful IEEPA sanctions-evasion conspiracies carry up to 20 years in federal prison per count if criminally prosecuted; Treasury’s Dec. 2 action imposes OFAC asset blocking on one branch manager and opens a 30-day rulemaking to sever UBL UAE from U.S. correspondent banking"
+  },
+  "sources": [
+    {
+      "title": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank (SB0702)",
+      "agency": "U.S. Department of the Treasury",
+      "url": "https://home.treasury.gov/news/press-releases/sb0702",
+      "date": "2026-12-02"
+    },
+    {
+      "title": "Proposal of Special Measure Regarding United Bank Limited UAE as a Financial Institution Operating Outside of the United States of Primary Money Laundering Concern (RIN 1506-AB79)",
+      "agency": "Financial Crimes Enforcement Network (FinCEN)",
+      "url": "https://www.fincen.gov/sites/default/files/100/United-Bank-Ltd-NPRM.pdf",
+      "date": "2026-12-02"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "U.S. Secretary of the Treasury Scott Bessent. On Dec. 2, Treasury announced a FinCEN Section 311 proposed rule targeting the U.A.E. branches of Pakistan-based United Bank Limited and concurrent OFAC sanctions against a Bur Dubai branch relationship manager under Operation Economic Outcast.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
