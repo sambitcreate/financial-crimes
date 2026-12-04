@@ -655,6 +655,22 @@
     "toySubtext": "62 DETAINED · 8-NATION RAIDS",
     "alt": "Impressionist oil portrait of European Chief Prosecutor Laura Codruța Kövesi against a European Union blue backdrop, accompanying coverage of E.P.P.O. Operation Hermes."
   },
+  "eppo-prometheus-cyprus-lng-terminal-watches": {
+    "refImage": "/paint-refs/eppo-prometheus-cyprus-lng-terminal-watches.jpg",
+    "subject": "Liquefied natural gas carrier Gulf Energy moored in harbor",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023-05-20_01_LNG_tanker,_GULF_ENERGY_-_IMO_7390143.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.54,
+      "v": 0.46
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "gavel-ripple",
+    "toyText": "258 WATCHES SEIZED",
+    "toySubtext": "€542M LNG · PROBE ACTIVE",
+    "alt": "Impressionist oil painting of a spherical-tank liquefied natural gas carrier moored in harbor, illustrating EPPO Investigation Prometheus into a terminated €542 million Cypriot LNG import terminal backed by European Union grants and loans."
+  },
   "eppo-romania-belgium-smart-buildings-iot-fraud": {
     "refImage": "/paint-refs/eppo-romania-belgium-smart-buildings-iot-fraud.jpg",
     "subject": "Palace of Culture (Palatul Culturii), Iași, Romania",
@@ -686,6 +702,22 @@
     "toyText": "15% ALLEGED SPLIT",
     "toySubtext": "OFFICE BAN · EPPO SYRACUSE",
     "alt": "Impressionist oil study of Piazza Duomo in Syracuse, Sicily at twilight, accompanying coverage of E.P.P.O. precautionary public-office bans and asset seizures in an alleged €1.5 million school-grant kickback probe."
+  },
+  "eppo-water-into-wine-designer-fuel-vat-raids": {
+    "refImage": "/paint-refs/eppo-water-into-wine-designer-fuel-vat-raids.jpg",
+    "subject": "Seefeld fuel tank farm in Brandenburg near Berlin",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tanklager_Seefeld_Luftbild_2020_01.jpg",
+    "sourceLicense": "CC BY 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.58,
+      "v": 0.52
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "envelopes",
+    "toyText": "€58.4M FUEL PROBE",
+    "toySubtext": "7 ARRESTED · ALLEGED",
+    "alt": "Impressionist aerial oil painting of the Seefeld fuel storage tank farm in Brandenburg near Berlin, illustrating EPPO Investigation Water into Wine into an alleged four-country designer-fuel VAT and excise-duty evasion scheme."
   },
   "fincen-ofac-united-bank-limited-uae-iran-shadow-banking": {
     "refImage": "/paint-refs/fincen-ofac-united-bank-limited-uae-iran-shadow-banking.jpg",
@@ -911,6 +943,22 @@
     "toySubtext": "11 YRS COMBINED",
     "alt": "Impressionist oil painting of Southwark Crown Court in London, where Redinel and Oerta Korfuzi received a record 11 combined years in prison for work-from-home insider trading."
   },
+  "mas-eagle-hospitality-reit-ceo-takoushian-fine": {
+    "refImage": "/paint-refs/mas-eagle-hospitality-reit-ceo-takoushian-fine.jpg",
+    "subject": "SGX Centre in Singapore, home to the Singapore Exchange",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SGX_Centre,_Singapore_-_20121015.jpg",
+    "sourceLicense": "CC BY-SA 2.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.49,
+      "v": 0.36
+    },
+    "paletteMood": "banknote-emerald",
+    "toyKind": "coins",
+    "toyText": "S$360K · 0 DAYS",
+    "toySubtext": "GUILTY PLEA · $341M LOAN",
+    "alt": "Impressionist oil painting of SGX Centre in Singapore, illustrating the conviction and S$360,000 fine of former Eagle Hospitality REIT Management C.E.O. Salvatore Gregory Takoushian over reckless continuous-disclosure failures."
+  },
   "michael-madigan-comed-bribery-appeal": {
     "refImage": "/paint-refs/michael-madigan-comed-bribery-appeal.jpg",
     "subject": "Michael J. Madigan, Former Illinois House Speaker",
@@ -1103,6 +1151,22 @@
     "toySubtext": "S.E.C. CIVIL COMPLAINT · D. COLO.",
     "alt": "Impressionist oil study of the neoclassical colonnade at the Byron White United States Courthouse in Denver, illustrating the S.E.C.'s civil complaint against eight Colorado entities over fake crypto platforms."
   },
+  "sec-freedom-holding-turlov-phantom-shares": {
+    "refImage": "/paint-refs/sec-freedom-holding-turlov-phantom-shares.jpg",
+    "subject": "Timur Turlov, founder, C.E.O., and Chairman of Freedom Holding Corp.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Timur_Turlov_in_2023_(cropped).jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": true,
+    "focalPoint": {
+      "u": 0.44,
+      "v": 0.43
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "redaction",
+    "toyText": "$4B PHANTOM SHARES",
+    "toySubtext": "SEC SUIT · ALLEGED",
+    "alt": "Impressionist oil portrait of Freedom Holding Corp. founder and chief executive Timur Turlov, illustrating the SEC civil fraud complaint filed in Manhattan federal court alleging nearly $4 billion in unexecuted U.S. customer share liabilities."
+  },
   "sec-j-streicher-hanlon-non-depleting-escrow": {
     "refImage": "/paint-refs/sec-j-streicher-hanlon-non-depleting-escrow.jpg",
     "subject": "Richard B. Russell Federal Building and U.S. Courthouse, Atlanta",
@@ -1134,6 +1198,22 @@
     "toyText": "$0.00 PENALTY",
     "toySubtext": "4.7M MISLABELED REPORTS",
     "alt": "Impressionist oil painting of Morgan Stanley's headquarters at 1585 Broadway in New York, illustrating the SEC's $0-penalty administrative order over Regulation SBSR swap-reporting violations."
+  },
+  "sec-nasdaq-microcap-ipo-listing-rule-fine": {
+    "refImage": "/paint-refs/sec-nasdaq-microcap-ipo-listing-rule-fine.jpg",
+    "subject": "Nasdaq MarketSite tower in Times Square, New York",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nasdaq_MarketSite_(51494550508).jpg",
+    "sourceLicense": "CC BY 2.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.49,
+      "v": 0.56
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "stamp",
+    "toyText": "55 OF 55 APPROVED",
+    "toySubtext": "$8M FINE · NO ADMISSION",
+    "alt": "Impressionist oil painting of the Nasdaq MarketSite tower in Times Square, illustrating the SEC administrative order fining The Nasdaq Stock Market LLC $8 million without admission over its approval of 55 high-volatility microcap IPO applications."
   },
   "sec-par-funding-vagnozzi-tierney-final-judgments": {
     "refImage": "/paint-refs/sec-par-funding-vagnozzi-tierney-final-judgments.jpg",

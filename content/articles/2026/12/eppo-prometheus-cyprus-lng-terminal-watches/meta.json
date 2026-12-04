@@ -1,0 +1,59 @@
+{
+  "id": "fc-2026-088",
+  "slug": "eppo-prometheus-cyprus-lng-terminal-watches",
+  "publish_date": "2026-12-04T06:05:00-05:00",
+  "edition_date": "2026-12-04",
+  "city": "Nicosia",
+  "edition": "europe",
+  "jurisdiction": {
+    "country_iso": "CY",
+    "venue": "European Public Prosecutor’s Office (EPPO Nicosia) — Cyprus & Greece"
+  },
+  "category": "EU Funds & Procurement",
+  "agencies": [
+    "EPPO",
+    "Europol",
+    "Interpol"
+  ],
+  "docket_number": "EPPO Investigation ‘Prometheus’ (3 Dec 2026)",
+  "legal_stage": "arrested",
+  "template": "news",
+  "eyebrow": "CYPRUS & GREECE · EU ENERGY PROBE",
+  "headline": "Cyprus’s €542 Million E.U.-Backed LNG Terminal Was Never Finished — but Raids Under ‘Prometheus’ Turned Up 258 Luxury Watches and €6.5 Million Frozen",
+  "deck": "E.P.P.O. Nicosia arrested one suspect, issued an international warrant for a second, and seized eight properties, eight high-end cars, and €485,600 in insurance policies while probing alleged expenditure fraud on a terminated natural gas project backed by €251 million in E.U. grants and loans.",
+  "byline": "By The Europe & Cross-Border Desk",
+  "dateline": "NICOSIA",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": 271080000,
+    "amount_display": "€251M EU Grant & EIB Loan (€542M Unfinished LNG Terminal)",
+    "fine_usd": null,
+    "fine_display": "€6.5M+ Frozen, 8 Properties, 8 Luxury Cars & 258 Watches Seized",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "1 Arrested & Remanded 5 Days; 1 Warrant Issued (Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 3, 2026, EPPO Nicosia announced raids in Cyprus and Greece under Investigation ‘Prometheus’ into a terminated, uncompleted €542 million Cyprus LNG import terminal backed by ~€101 million in EU Connecting Europe Facility funds and a €150 million European Investment Bank loan, arresting one suspect, issuing European and international warrants for a second, freezing over €6.5 million in bank accounts and €485,600 in insurance policies, and seizing eight properties (€3.7M+), eight luxury cars (€900K), four motorbikes, 258 luxury watches and jewelry pieces, and 18 firearms.",
+    "street_equivalent": "Participating in a €542 million EU-financed public energy terminal scheduled to finish in 2022 that gets terminated unbuilt, while investigators later freeze €6.5 million in accounts and haul away 258 luxury watches, eight properties, and eight high-end cars in dawn searches",
+    "street_sentence": "EU expenditure fraud and organized money laundering carry severe custodial terms and asset confiscation in Cyprus and Greece if proven; one suspect was remanded for five days and all persons concerned are presumed innocent"
+  },
+  "sources": [
+    {
+      "title": "Investigation Prometheus: One arrest and searches in Cyprus and Greece in probe into project for liquefied natural gas import terminal",
+      "agency": "European Public Prosecutor’s Office (EPPO)",
+      "url": "https://www.eppo.europa.eu/media/news/investigation-prometheus-one-arrest-and-searches-cyprus-and-greece-probe-project-liquefied-natural-2026-12-03_en",
+      "date": "2026-12-03"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "An LNG carrier moored in harbor. On Dec. 3, EPPO Nicosia announced searches across Cyprus and Greece in Investigation ‘Prometheus,’ probing a terminated €542 million Cypriot LNG import terminal project backed by €101 million in EU grants and a €150 million EIB loan.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

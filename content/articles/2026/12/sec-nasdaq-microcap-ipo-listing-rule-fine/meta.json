@@ -1,0 +1,84 @@
+{
+  "id": "fc-2026-085",
+  "slug": "sec-nasdaq-microcap-ipo-listing-rule-fine",
+  "publish_date": "2026-12-04T06:02:00-05:00",
+  "edition_date": "2026-12-04",
+  "city": "Washington",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. Securities and Exchange Commission (Administrative Proceeding)"
+  },
+  "category": "Wall Street",
+  "agencies": [
+    "SEC"
+  ],
+  "docket_number": "Exchange Act Release No. 107058 · Admin. Proc. File No. 3-22797 · PR 2026-122",
+  "legal_stage": "settlement",
+  "template": "news",
+  "eyebrow": "EXCHANGE GATEKEEPERS · SEC SETTLEMENT",
+  "headline": "Nasdaq Flagged 55 Microcap IPOs as ‘High’ Risk for Volatile Trading, Approved All 55 Anyway, and Paid an $8 Million S.E.C. Fine",
+  "deck": "Without admitting the Commission’s findings, The Nasdaq Stock Market LLC settled Section 19(g)(1) charges over ignoring its own Listing Rule 5101 discretion, FINRA allocation warnings, and tipster alerts — paying roughly 0.15% of its parent’s $5.2 billion annual net revenue.",
+  "byline": "By The Wall Street & Markets Desk",
+  "dateline": "WASHINGTON",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "The SEC issued Exchange Act Release No. 107058 on Dec. 4 imposing an $8 million civil penalty, censure, cease-and-desist order, and two years of nonpublic annual listing-review reports on The Nasdaq Stock Market LLC.",
+      "ago": "Dec 4"
+    },
+    {
+      "text": "Between Jan. 1, 2024 and Dec. 12, 2025, Nasdaq’s own Allocation Review rated 55 microcap IPO applications as presenting a ‘high’ possibility of post-IPO volatility and approved every single one.",
+      "ago": "Dec 4"
+    }
+  ],
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "55 High-Risk Microcap IPOs Approved (51 Completed; $5.2B Parent FY25 Net Rev)",
+    "fine_usd": 8000000,
+    "fine_display": "$8.0M Civil Penalty (~0.15% of Parent FY2025 Net Revenue)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Corporate Exchange Settlement; 0 Individuals Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 95,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-04T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 45,
+      "no_admission": 15,
+      "accountability_gap": 35
+    },
+    "rationale": "An $8 million civil penalty amounts to roughly 0.15% of parent Nasdaq, Inc.’s $5.2 billion FY2025 net revenue after approving 55 of 55 self-flagged high-volatility microcap IPOs, settled without admitting findings, with zero executives charged and two years of confidential staff reports."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 4, 2026, The Nasdaq Stock Market LLC agreed without admitting findings to pay an $8 million civil penalty (~0.15% of parent Nasdaq, Inc.’s $5.2 billion FY2025 net revenue), accept a censure, and file two years of nonpublic annual listing-review reports after approving all 55 microcap IPO applications (51 completed) that its own Allocation Review rated as presenting a ‘high’ possibility of post-IPO volatile trading between Jan. 2024 and Dec. 2025, with zero individuals charged.",
+    "street_equivalent": "Being the federally chartered bouncer who builds an internal red-flag watchlist, flags 55 guests as high risk for ramp-and-dump chaos, waves all 55 straight through the velvet rope anyway, and settles for roughly half a day’s net revenue with no admission and private compliance check-ins",
+    "street_sentence": "Exchange Act Section 19(h)(1) empowers the SEC to suspend or revoke a national securities exchange’s registration or remove officers for rule compliance failures; Nasdaq resolved the matter via an $8 million non-admission administrative settlement with zero individuals charged"
+  },
+  "sources": [
+    {
+      "title": "Press Release 2026-122: SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "SEC Administrative Order: In the Matter of The Nasdaq Stock Market LLC (Exchange Act Release No. 107058, File No. 3-22797)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/files/litigation/admin/2026/34-107058.pdf",
+      "date": "2026-12-04"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The Nasdaq MarketSite tower in Times Square, New York. On Dec. 4, The Nasdaq Stock Market LLC settled SEC Exchange Act Section 19(g)(1) charges for an $8 million civil penalty without admitting the Commission’s findings after approving all 55 microcap IPOs its own staff rated high risk for post-IPO volatility.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

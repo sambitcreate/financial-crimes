@@ -1,0 +1,75 @@
+{
+  "id": "fc-2026-086",
+  "slug": "mas-eagle-hospitality-reit-ceo-takoushian-fine",
+  "publish_date": "2026-12-04T06:03:00-05:00",
+  "edition_date": "2026-12-04",
+  "city": "Singapore",
+  "edition": "asia-pacific",
+  "jurisdiction": {
+    "country_iso": "SG",
+    "venue": "State Courts of Singapore (MAS & Singapore Police Force Joint Prosecution)"
+  },
+  "category": "Corporate & Securities",
+  "agencies": [
+    "MAS",
+    "SPF"
+  ],
+  "docket_number": "MAS–SPF Joint Statement (4 Dec 2026) · SFA s. 203(1) r/w s. 331(1)",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "SINGAPORE · REIT DISCLOSURE CONVICTION",
+  "headline": "Former Eagle Hospitality REIT C.E.O. Hid a $20 Million Deposit Shortfall and $8.58 Million in Unpaid Rent — and Walked Away With a S$360,000 Fine",
+  "deck": "Salvatore Gregory Takoushian pleaded guilty and was convicted on three Securities and Futures Act counts after undisclosed master-lessee defaults breached a $341 million loan facility — drawing zero prison time despite a seven-year statutory maximum per charge.",
+  "byline": "By The Asia-Pacific & Markets Desk",
+  "dateline": "SINGAPORE",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "financials": {
+    "amount_usd": 28580466,
+    "amount_display": "$28.58M Undisclosed Shortfall & Arrears ($341M Loan Default Triggered)",
+    "fine_usd": 270000,
+    "fine_display": "S$360,000 (~$270K) Criminal Fine (0.9% of Undisclosed Shortfalls)",
+    "fine_ratio_pct": 0.9,
+    "prison_months": 0,
+    "prison_display": "0 Days Prison (Max 7 Years Per Count Under SFA s. 204(1))",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 71,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-04T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 46,
+      "no_admission": 0,
+      "accountability_gap": 25
+    },
+    "rationale": "Although former Eagle Hospitality REIT Management CEO Salvatore Gregory Takoushian pleaded guilty and was criminally convicted on three SFA counts, his S$360,000 (~$270,000) fine equals just 0.9% of the $28.58 million in concealed security-deposit shortfalls and rental arrears (triggering a $341 million loan default) and carried zero prison time despite a seven-year maximum per offence."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 3, 2026 (announced Dec. 4 by MAS and the Singapore Police Force), former Eagle Hospitality REIT Management CEO Salvatore Gregory Takoushian pleaded guilty and was convicted of three Securities and Futures Act s. 203(1)/s. 331(1) offences (with two similar charges taken into consideration) for conniving in the reckless nondisclosure to SGX of a $20 million security deposit shortfall, two quiet 60-day extensions, and $8,580,466 in rental arrears that triggered defaults on a $341 million facilities agreement, receiving a S$360,000 (~$270,000) fine and zero prison time.",
+    "street_equivalent": "Running a publicly listed hotel trust whose sole tenants are short $20 million in required security deposits and $8.58 million behind on rent, quietly granting secret extensions while a $341 million bank loan falls into default, and paying a S$360,000 fine with zero jail days",
+    "street_sentence": "Section 204(1) of Singapore’s Securities and Futures Act prescribes up to seven years’ imprisonment, a S$250,000 fine, or both per count; across three convictions and two charges taken into consideration, Takoushian received a fine of S$360,000 and no custodial term"
+  },
+  "sources": [
+    {
+      "title": "Joint Statement by MAS and SPF: Former CEO of Eagle Hospitality REIT Management Convicted and Fined S$360,000",
+      "agency": "Monetary Authority of Singapore (MAS) & Singapore Police Force (SPF)",
+      "url": "https://www.mas.gov.sg/news/media-releases/2026/joint-statement-by-mas-and-spf",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "MAS Enforcement Action: Former CEO of Eagle Hospitality Trust Charged",
+      "agency": "Monetary Authority of Singapore (MAS)",
+      "url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2024/former-ceo-of-eagle-hospitality-trust-charged",
+      "date": "2024-07-04"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "sage",
+    "theme": "newsprint",
+    "caption": "SGX Centre in Singapore, home to the Singapore Exchange where Eagle Hospitality Trust was listed. On Dec. 4, MAS and the Singapore Police Force announced that former EHRM C.E.O. Salvatore Gregory Takoushian was convicted and fined S$360,000 for reckless disclosure failures.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

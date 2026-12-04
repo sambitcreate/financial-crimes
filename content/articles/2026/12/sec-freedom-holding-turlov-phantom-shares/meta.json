@@ -1,0 +1,69 @@
+{
+  "id": "fc-2026-084",
+  "slug": "sec-freedom-holding-turlov-phantom-shares",
+  "publish_date": "2026-12-04T06:01:00-05:00",
+  "edition_date": "2026-12-04",
+  "city": "New York",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of New York"
+  },
+  "category": "Wall Street",
+  "agencies": [
+    "SEC"
+  ],
+  "docket_number": "No. 1:26-cv-10652 (S.D.N.Y.) · SEC Press Release 2026-121 · LR-26699",
+  "legal_stage": "civil_complaint",
+  "template": "news",
+  "eyebrow": "WALL STREET · PHANTOM BROKERAGE",
+  "headline": "S.E.C. Accuses $11.2 Billion Nasdaq-Listed Brokerage of Selling Phantom U.S. IPO Shares — and Telling Clients to Buy Its Own Stock to Get More",
+  "deck": "A 65-page federal complaint alleges Freedom Holding Corp. and billionaire C.E.O. Timur Turlov never executed trades for millions of U.S. IPO shares and billions of other U.S. equities, leaving almost $4 billion in unrecorded customer share liabilities.",
+  "byline": "By The Wall Street & Markets Desk",
+  "dateline": "NEW YORK",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "financials": {
+    "amount_usd": 4000000000,
+    "amount_display": "~$4.0B Alleged Unexecuted Customer Share Liability (2020–2026)",
+    "fine_usd": null,
+    "fine_display": "Disgorgement, Prejudgment Interest, Civil Penalties & Officer Bar Sought",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Civil SEC Complaint Only (Pending; Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 4, 2026, the SEC filed a civil fraud complaint in Manhattan federal court alleging that Nasdaq-listed Freedom Holding Corp. (~$11.2B market cap) and 70% owner/CEO Timur Turlov promoted overseas brokerage access to 265 U.S. IPOs including Airbnb despite having no underwriter access, failed to execute trades for millions of IPO shares and billions of other U.S. shares, collected hundreds of millions in commissions, and concealed customer share liabilities that swelled from ~$400M in 2020 to nearly $4B in 2026.",
+    "street_equivalent": "Allegedly opening a brokerage window promising sought-after U.S. IPO shares, telling clients to buy your own stock to qualify for bigger allotments, printing imaginary shareholdings on account statements without ever executing the trades, and hiding a $4 billion IOU from auditors",
+    "street_sentence": "The SEC seeks permanent injunctions, disgorgement with prejudgment interest, civil monetary penalties, and an officer-and-director bar against Turlov; no criminal charges have been announced and all allegations remain contested"
+  },
+  "sources": [
+    {
+      "title": "Press Release 2026-121: SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Litigation Release No. 26699: Freedom Holding Corp. and Timur Turlov (No. 26-CV-10652, S.D.N.Y.)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26699",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "SEC Civil Complaint: SEC v. Freedom Holding Corp. and Timur Turlov (No. 1:26-cv-10652, S.D.N.Y.)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/files/litigation/complaints/2026/comp-pr2026-121.pdf",
+      "date": "2026-12-04"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Timur Turlov, founder, C.E.O., and Chairman of Freedom Holding Corp. On Dec. 4, the SEC filed a civil complaint in Manhattan federal court accusing Freedom and Turlov of concealing nearly $4 billion in unexecuted U.S. customer share liabilities. All allegations remain pending.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

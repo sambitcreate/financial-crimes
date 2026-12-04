@@ -1,0 +1,58 @@
+{
+  "id": "fc-2026-087",
+  "slug": "eppo-water-into-wine-designer-fuel-vat-raids",
+  "publish_date": "2026-12-04T06:04:00-05:00",
+  "edition_date": "2026-12-04",
+  "city": "Berlin",
+  "edition": "europe",
+  "jurisdiction": {
+    "country_iso": "EU",
+    "venue": "European Public Prosecutor’s Office (EPPO Berlin, Riga, Vilnius & Katowice)"
+  },
+  "category": "Tax & Customs",
+  "agencies": [
+    "EPPO",
+    "Europol"
+  ],
+  "docket_number": "EPPO Investigation ‘Water into Wine’ (4 Dec 2026)",
+  "legal_stage": "arrested",
+  "template": "news",
+  "eyebrow": "EUROPEAN UNION · EXCISE & VAT RAIDS",
+  "headline": "E.P.P.O. Raids 180 Sites in ‘Water into Wine’ Probe Over €58.4 Million in ‘Designer Fuels’ Shipped as Tax-Free Lubricating Oil",
+  "deck": "Seven suspects were arrested across Germany, Latvia, and Lithuania — with 200 tons of fuel worth over €5.5 million seized — in an alleged four-country pipeline that relabeled chemically modified Baltic blends into retail diesel at German filling stations.",
+  "byline": "By The Europe & Cross-Border Desk",
+  "dateline": "BERLIN",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": 63072000,
+    "amount_display": "€58.4M+ Estimated Tax Loss (~$63.1M Across Germany, Latvia & Lithuania)",
+    "fine_usd": null,
+    "fine_display": "€5.5M+ Fuel (200 Tons) & Luxury Cars Seized (Pending Prosecution)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "7 Arrested in Germany, Latvia & Lithuania (Pending; Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 4, 2026, EPPO offices in Berlin, Riga, Vilnius, and Katowice announced Investigation ‘Water into Wine,’ executing over 180 searches across Germany, Latvia, Lithuania, and Poland, arresting seven suspects, and seizing luxury cars and 200 tons of fuel worth over €5.5 million in an alleged VAT and excise-duty evasion scheme involving chemically modified ‘designer fuels’ invoiced as tax-exempt lubricating oil and causing at least €58.4 million (~$63.1 million) in estimated tax losses.",
+    "street_equivalent": "Allegedly tweaking Baltic diesel chemistry so tanker manifests can declare it tax-exempt lubricating oil at the Polish border, relabeling it back into regular diesel at German pumps, and running missing-trader invoices across nine more EU states to claim VAT refunds",
+    "street_sentence": "Cross-border organized excise-duty and VAT fraud carries multi-year prison terms across Germany and Baltic EU jurisdictions if convicted; seven suspects have been arrested and all persons concerned are presumed innocent"
+  },
+  "sources": [
+    {
+      "title": "Investigation Water into Wine: EPPO strikes against criminal organisation participating in large-scale VAT and excise duty fraud",
+      "agency": "European Public Prosecutor’s Office (EPPO)",
+      "url": "https://www.eppo.europa.eu/media/news/investigation-water-wine-eppo-strikes-against-criminal-organisation-participating-large-scale-vat-2026-12-04_en",
+      "date": "2026-12-04"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "Fuel storage tanks at the Seefeld tank farm in Brandenburg near Berlin. On Dec. 4, EPPO announced over 180 searches and seven arrests across Germany, Latvia, Lithuania, and Poland in Investigation ‘Water into Wine,’ probing at least €58.4 million in suspected fuel VAT and excise-duty losses.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
