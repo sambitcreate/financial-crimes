@@ -1,0 +1,59 @@
+{
+  "id": "fc-2026-093",
+  "slug": "india-ed-chennai-copper-bangles-gold-export-scam",
+  "publish_date": "2026-12-05T06:05:00-05:00",
+  "edition_date": "2026-12-05",
+  "city": "Chennai",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Directorate of Enforcement (ED), Chennai Zonal Office-I (PMLA)"
+  },
+  "category": "India & Asia",
+  "agencies": [
+    "ED",
+    "CBI",
+    "DRI"
+  ],
+  "docket_number": "ED Chennai Press Release (04 Dec 2026) · CBI ACB FIR / DRI Complaint",
+  "legal_stage": "investigation",
+  "template": "news",
+  "eyebrow": "INDIA · BULLION & CUSTOMS PROBE",
+  "headline": "India’s ED Raids Nine Sites Over Alleged 1,198-Kilogram Duty-Free Gold Diversion — Replaced on Export With Copper Bangles Containing 10% Gold",
+  "deck": "Tracing a CBI bribery FIR naming four Customs officials and four jewellery exporters across Chennai, Rajkot, and Kolkata, investigators allege 90% of imported bullion was sold for cash the same day while hawala channels recycled payments back to Dubai.",
+  "byline": "By The South Asia Bureau",
+  "dateline": "CHENNAI, India",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "1,198 kg Allegedly Diverted Gold (~90% of Imports; ₹5.68 Cr Seized)",
+    "fine_usd": null,
+    "fine_display": "3.6 kg Gold (₹4.54 Cr), 62 kg Silver (₹99 L) & ₹15 L Cash Seized",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "PMLA Investigation Ongoing (Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 4, 2026, India’s Directorate of Enforcement (Chennai Zonal Office-I) announced PMLA searches across nine sites in Chennai, Rajkot, and Kolkata tied to four jewellery exporters and a CBI FIR naming four Customs officials over the alleged Nov. 2020–Jan. 2022 diversion of roughly 1,198 kg (~90%) of duty-free gold bullion into India’s domestic cash market, concealed by exporting copper bangles containing only 10–12% gold cleared for alleged bribes and recycling cash to Dubai via hawala; searches seized ₹5.68 crore in gold, silver, and cash.",
+    "street_equivalent": "Allegedly importing 1,198 kilograms of duty-free gold bullion on a promise to re-export finished jewellery, selling 90% of the bars for domestic cash the very same afternoon, shipping out copper bangles dipped in 10% gold past bribed customs desks, and sending the cash back to Dubai via hawala",
+    "street_sentence": "Ongoing PMLA money-laundering investigation built on a CBI Anti-Corruption Branch FIR and Directorate of Revenue Intelligence interception; all named firms and officials remain presumed innocent pending trial"
+  },
+  "sources": [
+    {
+      "title": "ED Chennai Zonal Office-I Press Release: PMLA Searches Across Nine Locations in Fake Gold Export Scam Case",
+      "agency": "Directorate of Enforcement (ED), India",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/35ef6dc4-a87a-4031-80e2-d468eb9db975_Press%20Release-%20Fake%20Gold%20Export_Chennai_1.pdf",
+      "date": "2026-12-04"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "Gold bangles, illustrating India’s Directorate of Enforcement Dec. 4 announcement of PMLA searches across Chennai, Rajkot, and Kolkata into an alleged 1,198-kilogram duty-free gold diversion in which copper bangles containing just 10–12% gold were allegedly exported.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

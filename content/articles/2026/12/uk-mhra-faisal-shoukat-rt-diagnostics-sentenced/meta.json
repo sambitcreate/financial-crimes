@@ -1,0 +1,77 @@
+{
+  "id": "fc-2026-091",
+  "slug": "uk-mhra-faisal-shoukat-rt-diagnostics-sentenced",
+  "publish_date": "2026-12-05T06:03:00-05:00",
+  "edition_date": "2026-12-05",
+  "city": "Bradford",
+  "edition": "uk",
+  "jurisdiction": {
+    "country_iso": "GB",
+    "venue": "Bradford Crown Court, West Yorkshire"
+  },
+  "category": "United Kingdom",
+  "agencies": [
+    "MHRA",
+    "National Trading Standards",
+    "West Yorkshire Trading Standards"
+  ],
+  "docket_number": "Bradford Crown Court Sentencing (4 Dec 2026) · MHRA & WYTS Investigation",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "UNITED KINGDOM · PANDEMIC LAB CONVICTION",
+  "headline": "Former Yorkshire Councillor’s Covid-19 Lab Reported 99.96% Negative PCR Results Across 138,738 Tests — Drawing a Sentence That Frees Him in 15 Months",
+  "deck": "Faisal Shoukat, co-director of Halifax-based RT Diagnostics, received 3 years and 10 months concurrent at Bradford Crown Court and a 5-year director ban after junior staff were told to manually enter false negatives while 250,000 non-compliant testing items piled up.",
+  "byline": "By The London & Regulatory Desk",
+  "dateline": "BRADFORD, England",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Millions of Pounds (138,738 PCR Tests; 99.96% Reported Negative)",
+    "fine_usd": 0,
+    "fine_display": "£0 Fine at Sentencing (5-Year Company Director Disqualification)",
+    "fine_ratio_pct": null,
+    "prison_months": 46,
+    "prison_display": "3 Yrs 10 Mos Concurrent (Released After 15 Mos; 5-Yr Director Ban)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 49,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-05T06:07:00-05:00",
+    "components": {
+      "fine_ratio": 35,
+      "no_admission": 0,
+      "accountability_gap": 14
+    },
+    "rationale": "Former Calderdale councillor Faisal Shoukat was convicted at trial of fraudulent trading, causing a public nuisance, and money laundering after taking in millions of pounds on 138,738 PCR tests reported 99.96% negative, yet sentencing carried £0 in immediate criminal fines alongside a 5-year director ban and a 46-month concurrent sentence from which the MHRA confirms he will be released after 15 months."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 4, 2026, Bradford Crown Court sentenced former Calderdale councillor and RT Diagnostics co-director Faisal Shoukat to 3 years and 10 months (46 months) concurrent imprisonment — to be released after serving 15 months — plus a 5-year company director disqualification following his October 2026 trial conviction for causing a public nuisance, fraudulent trading, and money laundering after his Halifax lab generated millions of pounds while reporting 99.96% of 138,738 Covid-19 PCR tests as negative.",
+    "street_equivalent": "Operating a pandemic PCR lab that takes in millions of pounds, reports only 45 positive results out of 138,738 tests, tells teenagers to type in fake negatives when reviews turn sour, and walks out of prison after 15 months with a five-year directorship timeout",
+    "street_sentence": "Bradford Crown Court imposed concurrent terms of 3 years 10 months for causing a public nuisance, 3 years 10 months for fraudulent trading, and 2 years 6 months for money laundering (46 months total; release after 15 months) plus a 5-year director disqualification, with no fine announced at sentencing"
+  },
+  "sources": [
+    {
+      "title": "MHRA investigation helps bring former councillor to justice over fraudulent Covid-19 testing lab",
+      "agency": "Medicines and Healthcare products Regulatory Agency (MHRA), GOV.UK",
+      "url": "https://www.gov.uk/government/news/mhra-investigation-helps-bring-former-councillor-to-justice-over-fraudulent-covid-19-testing-lab",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Ex-councillor convicted for fraudulent Covid-19 testing lab",
+      "agency": "National Trading Standards",
+      "url": "https://www.nationaltradingstandards.uk/news/excouncillor-convicted-for-fraudulent-covid19-testing-lab/",
+      "date": "2026-10-09",
+      "secondary": true
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The sandstone portico of Halifax Town Hall in Calderdale, West Yorkshire, where Faisal Shoukat previously served as a councillor. On Dec. 4, Bradford Crown Court sentenced him to 3 years and 10 months (released after 15 months) over RT Diagnostics’ fraudulent Covid-19 testing lab.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

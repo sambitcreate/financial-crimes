@@ -1,0 +1,60 @@
+{
+  "id": "fc-2026-092",
+  "slug": "doj-robert-manning-pacific-air-force-it-bribery",
+  "publish_date": "2026-12-05T06:04:00-05:00",
+  "edition_date": "2026-12-05",
+  "city": "Honolulu",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the District of Hawaii"
+  },
+  "category": "Public Procurement",
+  "agencies": [
+    "DOJ",
+    "DCIS",
+    "AFOSI",
+    "GSA-OIG"
+  ],
+  "docket_number": "DOJ Press Release 26-1442 (D. Haw.) · Procurement Collusion Strike Force",
+  "legal_stage": "guilty_plea",
+  "template": "news",
+  "eyebrow": "DEFENSE PROCUREMENT · AIR FORCE IT BRIBERY",
+  "headline": "Texas Contractor Pleads Guilty to Inflating U.S. Pacific Air Force IT Contracts by $14 Million — and Paying Bribes Out of the Overcharge",
+  "deck": "Robert Manning admitted rigging bids, bribing federal employees and their family members with taxpayer funds, and laundering over $5 million into a shell company in the second guilty plea from a Honolulu procurement corruption probe.",
+  "byline": "By The Washington & Defense Desk",
+  "dateline": "HONOLULU",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": 14000000,
+    "amount_display": "$14.0M+ Inflated Air Force IT Contracts ($5.0M+ Shell Laundering)",
+    "fine_usd": null,
+    "fine_display": "$521.9K Forfeited & $1.87M+ Restitution Agreed (Fine Pending Sentencing)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Sentencing (Max 20 Yrs Wire Fraud / 15 Yrs Bribery)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 4, 2026, San Antonio contractor Robert Manning, 66, pleaded guilty in federal court in Honolulu to wire fraud conspiracy, money laundering conspiracy, bribery, and Sherman Act bid-rigging conspiracy after inflating U.S. Pacific Air Force (PACAF) IT contracts by at least $14 million (Oct. 2018–Oct. 2022), using the excess funds to bribe federal employees and their family members, and laundering over $5 million through a shell company; he forfeited $521,920 and agreed to pay at least $1,872,881 in restitution ahead of sentencing.",
+    "street_equivalent": "Overcharging the U.S. Air Force by $14 million for IT gear that often never fully showed up, paying off government insiders and their relatives out of the markup, and routing $5 million into a shell company while agreeing to repay $1.87 million in restitution",
+    "street_sentence": "Sentencing pending in the District of Hawaii; statutory maximums include 20 years for wire fraud conspiracy, 15 years for bribery, 10 years for money laundering conspiracy, and 10 years plus a $1 million fine for Sherman Act bid rigging"
+  },
+  "sources": [
+    {
+      "title": "Press Release 26-1442: Contractor Pleads Guilty to Conspiracy Involving Wire Fraud, Money Laundering, Bribery, and Bid Rigging Related to Information Technology Contracts for the U.S. Air Force",
+      "agency": "U.S. Department of Justice (DOJ), Antitrust Division",
+      "url": "https://www.justice.gov/opa/pr/contractor-pleads-guilty-conspiracy-involving-wire-fraud-money-laundering-bribery-and-bid",
+      "date": "2026-12-04"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "The Prince Jonah Kuhio Kalanianaole Federal Building and U.S. Courthouse in Honolulu, Hawaii, where Texas contractor Robert Manning pleaded guilty on Dec. 4 to a $14 million U.S. Pacific Air Force IT contract bribery, bid-rigging, and money-laundering conspiracy.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

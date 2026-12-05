@@ -1,0 +1,74 @@
+{
+  "id": "fc-2026-089",
+  "slug": "sec-alex-mashinsky-celsius-final-judgment",
+  "publish_date": "2026-12-05T06:01:00-05:00",
+  "edition_date": "2026-12-05",
+  "city": "New York",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of New York"
+  },
+  "category": "Crypto & Fintech",
+  "agencies": [
+    "SEC"
+  ],
+  "docket_number": "No. 1:23-cv-06005-PAE (S.D.N.Y.) · SEC LR-26700",
+  "legal_stage": "settlement",
+  "template": "news",
+  "eyebrow": "CRYPTO & FINTECH · SEC FINAL JUDGMENT",
+  "headline": "S.E.C. Closes Its Civil Fraud Case Against Former Celsius C.E.O. Alex Mashinsky With Zero Additional Fine — and a Carve-Out to Trade Stocks for Himself",
+  "deck": "Following his 12-year criminal prison sentence and $48 million forfeiture, the former crypto lender’s founder consented to a 10-year officer bar and a 10-year securities ban that expressly lets him buy and sell exchange-listed shares for his personal accounts — while the agency dismissed its Exchange Act Section 9(a)(2) claim with prejudice.",
+  "byline": "By The Crypto & Courts Desk",
+  "dateline": "NEW YORK",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Unregistered Earn Program ($48.0M Parallel Criminal Forfeiture)",
+    "fine_usd": 0,
+    "fine_display": "$0 SEC Civil Penalty (10-Yr O&D Bar; Personal Stock-Trading Carve-Out)",
+    "fine_ratio_pct": null,
+    "prison_months": 144,
+    "prison_display": "12 Years Federal Prison (Parallel Criminal Sentence; $48M Forfeiture)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 22,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-05T06:07:00-05:00",
+    "components": {
+      "fine_ratio": 18,
+      "no_admission": 0,
+      "accountability_gap": 4
+    },
+    "rationale": "Although the SEC closed its civil action with $0 in additional monetary penalties, dismissed its Section 9(a)(2) claim with prejudice, and granted a 10-year rather than permanent bar with a personal exchange-trading carve-out, Mashinsky pleaded guilty in the parallel criminal case and received 12 years (144 months) in federal prison plus $48 million in criminal forfeiture."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In Litigation Release No. 26700 (Dec. 4, 2026), the SEC announced a consented final judgment entered Nov. 23, 2026 by Judge Paul A. Engelmayer against former Celsius Network Limited CEO and founder Alexander “Alex” Mashinsky, permanently enjoining him from violating Securities Act §§ 5 and 17(a) and Exchange Act § 10(b)/Rule 10b-5, imposing a 10-year public-company officer-and-director bar and a 10-year securities issuance/sales ban (with a carve-out for personal exchange-listed trading), dismissing the SEC’s Exchange Act § 9(a)(2) claim with prejudice, and levying $0 in civil monetary penalties alongside his parallel criminal guilty plea, 12-year prison sentence, and $48 million criminal forfeiture.",
+    "street_equivalent": "Telling depositors for four years that “banks are not your friends” while running an unregistered crypto yield program, taking a 12-year federal prison sentence and $48 million criminal forfeiture, and getting the civil market regulator to wrap up its own docket for $0 while preserving your right to maintain a personal brokerage account",
+    "street_sentence": "Mashinsky pleaded guilty to securities fraud and commodities fraud in the parallel criminal prosecution and was sentenced to 12 years in prison with $48 million in forfeiture; the SEC civil final judgment adds permanent antifraud injunctions and 10-year officer and securities bars with no separate civil penalty"
+  },
+  "sources": [
+    {
+      "title": "Litigation Release No. 26700: SEC Obtains Final Judgment Against Former Celsius Network Limited CEO And Founder Alex Mashinsky",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26700",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Final Judgment as to Defendant Alexander Mashinsky (No. 1:23-cv-06005-PAE, Doc. 38, S.D.N.Y.)",
+      "agency": "U.S. District Court for the Southern District of New York",
+      "url": "https://www.sec.gov/files/litigation/litreleases/2026/judg26700.pdf",
+      "date": "2026-11-23"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "Former Celsius Network C.E.O. Alex Mashinsky on Centre Stage at Web Summit in Lisbon in 2021 wearing a “Banks are not your friends.” shirt. On Dec. 4, the SEC announced a consented final judgment imposing 10-year officer and securities bars — with a personal-account stock-trading carve-out — alongside his 12-year criminal sentence.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

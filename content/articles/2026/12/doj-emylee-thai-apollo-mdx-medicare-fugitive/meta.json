@@ -1,0 +1,75 @@
+{
+  "id": "fc-2026-090",
+  "slug": "doj-emylee-thai-apollo-mdx-medicare-fugitive",
+  "publish_date": "2026-12-05T06:02:00-05:00",
+  "edition_date": "2026-12-05",
+  "city": "Houston",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of Texas"
+  },
+  "category": "Healthcare & Pharma",
+  "agencies": [
+    "DOJ",
+    "FBI",
+    "HHS-OIG"
+  ],
+  "docket_number": "DOJ Press Release 26-1436 (S.D. Tex.)",
+  "legal_stage": "arrested",
+  "template": "news",
+  "eyebrow": "HEALTHCARE & MEDICARE · FUGITIVE RETURN",
+  "headline": "Former Houston Lab Owner Returned From Vietnam to Face $142 Million Medicare Genetic-Testing Charges After Allegedly Cutting Off Her Ankle Monitor",
+  "deck": "Federal prosecutors say Emylee Thai billed Medicare $142 million through ApolloMDx — collecting roughly $95 million — before allegedly directing associates to remotely wipe seized devices and flying to Vietnam by private plane under a false identity.",
+  "byline": "By The Justice & Healthcare Desk",
+  "dateline": "HOUSTON",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "Emylee Thai arrived in Houston after removal from Vietnam and made her initial appearance before U.S. Magistrate Judge Jason B. Libby on Dec. 4; she remains detained pending trial.",
+      "ago": "Dec 4"
+    },
+    {
+      "text": "Prosecutors allege ApolloMDx billed Medicare $142 million (and collected ~$95 million) for unnecessary genetic tests from Dec. 2019 through May 2022, and that Thai later ordered seized devices wiped remotely and fled on a private plane.",
+      "ago": "Dec 4"
+    }
+  ],
+  "financials": {
+    "amount_usd": 142000000,
+    "amount_display": "$142.0M Alleged Medicare Billings (~$95.0M Paid)",
+    "fine_usd": null,
+    "fine_display": "Pending Trial (Detained After Removal From Vietnam)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Detained Pending Trial (Up to 20 Yrs Statutory Max on Obstruction Count)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 4, 2026, the Justice Department announced that former Harris County clinical laboratory owner Emylee Thai, 42, was removed from Vietnam and returned to Houston to face federal charges stemming from an alleged $142 million Medicare genetic-testing billing and kickback conspiracy (with ~$95 million paid) through ApolloMDx, LLC, plus a separate indictment alleging she ordered remotely wiped data from seized devices, cut off her pretrial GPS ankle monitor, and fled aboard a private plane under a false identity.",
+    "street_equivalent": "Allegedly billing Medicare $142 million for genetic tests backed by fabricated doctors’ orders, telling associates to remotely wipe seized phones by claiming they were lost abroad, snipping off a court-ordered GPS ankle monitor, and boarding a private jet to Vietnam",
+    "street_sentence": "Pending federal prosecution in the Southern District of Texas; statutory maximums include up to 20 years on the destruction-of-records count, 10 years per health care fraud conspiracy and kickback count, and 5 years per kickback conspiracy count. All charges are allegations and Thai is presumed innocent"
+  },
+  "sources": [
+    {
+      "title": "Press Release 26-1436: FBI “Most Wanted Fraudster” Returned to Houston to Face Charges in $142M Medicare Fraud Scheme",
+      "agency": "U.S. Department of Justice (DOJ), Office of Public Affairs",
+      "url": "https://www.justice.gov/opa/pr/fbi-most-wanted-fraudster-returned-houston-face-charges-142m-medicare-fraud-scheme",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "USAO Southern District of Texas Release: FBI “Most Wanted Fraudster” Returned to Houston to Face Charges in $142M Medicare Fraud Scheme",
+      "agency": "U.S. Attorney’s Office, Southern District of Texas",
+      "url": "https://www.justice.gov/usao-sdtx/pr/fbi-most-wanted-fraudster-returned-houston-face-charges-142m-medicare-fraud-scheme",
+      "date": "2026-12-04"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "The Bob Casey United States Courthouse in Houston, Texas. On Dec. 4, former ApolloMDx lab owner Emylee Thai made her initial federal court appearance following removal from Vietnam to face pending $142 million Medicare billing, kickback, and obstruction charges.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
