@@ -1,0 +1,64 @@
+{
+  "id": "fc-2026-096",
+  "slug": "doj-volkswagen-engineers-rivian-insider-trading",
+  "publish_date": "2026-12-06T06:03:00-05:00",
+  "edition_date": "2026-12-06",
+  "city": "New York",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of New York"
+  },
+  "category": "Markets & Insider Trading",
+  "agencies": [
+    "DOJ",
+    "USAO-SDNY"
+  ],
+  "docket_number": "No. 26 Cr. 316 (S.D.N.Y.)",
+  "legal_stage": "guilty_plea",
+  "template": "news",
+  "eyebrow": "MARKETS & INSIDER TRADING · GUILTY PLEAS",
+  "headline": "Former Volkswagen Engineers Plead Guilty to Insider Trading Ahead of Rivian Joint Venture — After Googling “Statute of Limitations Insider Trading”",
+  "deck": "While on temporary U.S. assignment from Germany, Michael Stamp and Marcus Plank loaded up on Rivian shares and 13,700 call options ahead of “Project Climb,” pocketing more than $300,000 before a relative queried in German how insider trading is prosecuted.",
+  "byline": "By The Markets & Courts Desk",
+  "dateline": "NEW YORK",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "financials": {
+    "amount_usd": 312000,
+    "amount_display": "$312,000+ Insider Profits (Rivian Options & Shares)",
+    "fine_usd": null,
+    "fine_display": "Pending Sentencing (Forfeiture Sought; Feb. 2027)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Sentencing (Feb. 23 & Feb. 25, 2027)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 4, 2026, the U.S. Attorney’s Office for the Southern District of New York announced that former Volkswagen subsidiary engineers Michael Stamp and Marcus Plank pleaded guilty before Judge Katherine Polk Failla to federal securities fraud after purchasing Rivian Automotive shares and 13,700 call options ahead of Volkswagen’s June 2024 “Project Climb” joint venture announcement — realizing roughly $250,000 (Stamp), at least $50,000 (Plank), and $12,000 (a Plank family member), while searching online for “statute of limitations insider trading” and “how is insider trading prosecuted?”",
+    "street_equivalent": "Learning about your employer’s secret multi-billion-dollar electric-truck alliance, buying 13,700 call options before the press release, cashing out $312,000 on a 23% stock jump, and checking Google eight days beforehand to see how long you have to outrun the statute of limitations",
+    "street_sentence": "Both engineers pleaded guilty to federal securities fraud in Manhattan and face forfeiture of illicit proceeds plus sentencing before U.S. District Judge Katherine Polk Failla on Feb. 23 and Feb. 25, 2027"
+  },
+  "sources": [
+    {
+      "title": "Former Volkswagen Engineers Plead Guilty To Insider Trading",
+      "agency": "U.S. Attorney’s Office, Southern District of New York (DOJ)",
+      "url": "https://www.justice.gov/usao-sdny/pr/former-volkswagen-engineers-plead-guilty-insider-trading",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Indictment, United States v. Michael Stamp and Marcus Plank (No. 26 Cr. 316, S.D.N.Y.)",
+      "agency": "U.S. District Court for the Southern District of New York",
+      "url": "https://www.justice.gov/usao-sdny/media/1454196/dl",
+      "date": "2026-12-04"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "A Rivian R1T electric pickup truck. Two former Volkswagen Group subsidiary engineers pleaded guilty in Manhattan federal court to buying Rivian shares and 13,700 call options ahead of the automakers’ June 2024 “Project Climb” joint venture announcement.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

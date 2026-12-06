@@ -1,0 +1,57 @@
+{
+  "id": "fc-2026-098",
+  "slug": "sfc-victory-city-billion-undisclosed-borrowings",
+  "publish_date": "2026-12-06T06:05:00-05:00",
+  "edition_date": "2026-12-06",
+  "city": "Hong Kong",
+  "edition": "asia-pacific",
+  "jurisdiction": {
+    "country_iso": "HK",
+    "venue": "Court of First Instance, High Court of Hong Kong"
+  },
+  "category": "Asia-Pacific",
+  "agencies": [
+    "SFC"
+  ],
+  "docket_number": "SFC 26PR205 (Dec. 4, 2026) · SFO ss. 213 & 214",
+  "legal_stage": "civil_complaint",
+  "template": "news",
+  "eyebrow": "ASIA-PACIFIC · SECURITIES LITIGATION",
+  "headline": "Hong Kong S.F.C. Sues Eight Former Victory City Leaders Over Alleged HK$1 Billion+ in Omitted Mainland Borrowings Across Six 2020 Disclosures",
+  "deck": "Nearly six years after the textile group’s trading suspension and Bermuda liquidation, regulators seek investor restitution under Section 213 and boardroom disqualifications under Section 214 — alleging a rights-issue prospectus promised 12 months of working capital while leaving over HK$1 billion of subsidiary debt off the books.",
+  "byline": "By The Asia-Pacific Bureau",
+  "dateline": "HONG KONG",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": 128500000,
+    "amount_display": "HK$1.0B+ Undisclosed Subsidiary Borrowings (~$128.5M)",
+    "fine_usd": null,
+    "fine_display": "Pending Civil Suit (Seeking Investor Restitution & Bans)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Civil SFO ss. 213 & 214 Proceedings Only",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In Press Release 26PR205 (Dec. 4, 2026), Hong Kong’s Securities and Futures Commission announced civil Court of First Instance proceedings under Sections 213 and 214 of the Securities and Futures Ordinance against former CEO Chen Tien Tui, former chairman Li Ming Hung, former executive directors Choi Lin Hung and Andy Lee Yuen Chiu, former financial controller and company secretary Lee Chung Shing, and three former independent non-executive directors of Victory City International Holdings Limited — alleging the group omitted over HK$1 billion (~$128.5M) in borrowings at two Mainland subsidiaries across six 2020 corporate publications.",
+    "street_equivalent": "Allegedly asking public shareholders to fund a rights issue on the assurance of 12 months of sufficient working capital while omitting more than HK$1 billion in subsidiary debt across six consecutive disclosures before the company collapsed into Bermuda liquidation months later",
+    "street_sentence": "Pending civil proceedings in Hong Kong’s Court of First Instance seeking investor compensation/restitution orders under SFO Section 213 and disqualification or share-repurchase orders under SFO Section 214; all allegations remain contested"
+  },
+  "sources": [
+    {
+      "title": "26PR205: SFC commences legal proceedings against former directors and senior management of Victory City International Holdings Limited over suspected false or misleading financial disclosures",
+      "agency": "Securities and Futures Commission (SFC), Hong Kong",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR205",
+      "date": "2026-12-04"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "Exchange Square in Central, Hong Kong, home to the Stock Exchange of Hong Kong where Victory City International Holdings Limited traded under stock code 0539 until its 2021 suspension and 2022 delisting.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

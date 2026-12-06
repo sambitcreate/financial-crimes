@@ -1,0 +1,66 @@
+{
+  "id": "fc-2026-094",
+  "slug": "sec-safi-paris-restaurant-insider-trading-ring",
+  "publish_date": "2026-12-06T06:01:00-05:00",
+  "edition_date": "2026-12-06",
+  "city": "Boston",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the District of Massachusetts"
+  },
+  "category": "Markets & Insider Trading",
+  "agencies": [
+    "SEC",
+    "DOJ",
+    "FBI",
+    "FINRA"
+  ],
+  "docket_number": "No. 1:25-cv-10516-RGS (D. Mass.) · SEC LR-26701",
+  "legal_stage": "civil_complaint",
+  "template": "news",
+  "eyebrow": "MARKETS & INSIDER TRADING · SEC AMENDED COMPLAINT",
+  "headline": "“Socks,” “Shoes,” a Paris Bistro, and a DHL Toy Box: S.E.C. Expands $18.8 Million International Insider-Trading Lawsuit to Four More Defendants",
+  "deck": "Regulators allege a six-man ring spanning Dubai, Paris, Singapore, and Las Vegas traded ahead of LVMH’s bid for Tiffany & Co. and nine other market-moving deals — demanding 50% profit kickbacks in Vienna plastic bags and allegedly leaking deal news to reporters to trigger early pops.",
+  "byline": "By The Markets & Courts Desk",
+  "dateline": "BOSTON",
+  "read_time_min": 5,
+  "layout_slot": "lead-hero",
+  "financials": {
+    "amount_usd": 18803000,
+    "amount_display": "$18.8M Itemized Alleged Profits ($8.73M on Tiffany Alone)",
+    "fine_usd": null,
+    "fine_display": "Pending Civil Suit (Seeking Disgorgement & Section 21A Penalties)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Parallel Criminal Indictment Pending (D. Mass.)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In Litigation Release No. 26701 (Dec. 4, 2026), the SEC announced an amended civil complaint filed Nov. 20, 2026 in Boston adding Las Vegas trader Ronald Cordas, Paris restaurateur and former investment banker Samy Fadi Khouadja, French resident Christophe Dong, and Singapore citizen Dev Ananth Durai alongside Eamma Safi and Zhi “Josh” Ge — alleging more than $18.8 million in itemized trading profits across ten corporate announcements from 2017 through 2024, including $8.725 million ahead of LVMH’s unsolicited offer for Tiffany & Co.",
+    "street_equivalent": "Running an international deal-tipping syndicate out of a Paris restaurant using burner-phone code words (“socks and shoes”), collecting a €100,000 kickback in a Vienna café plastic bag, wiring $300,000 to Hong Kong covered by a DHL box containing a toy, and allegedly tipping journalists to move stocks on schedule",
+    "street_sentence": "Pending civil SEC enforcement action seeking permanent injunctions, disgorgement with prejudgment interest, and Exchange Act Section 21A civil penalties alongside a parallel superseding criminal indictment unsealed in the District of Massachusetts; all allegations are contested and defendants are presumed innocent"
+  },
+  "sources": [
+    {
+      "title": "Litigation Release No. 26701: SEC Charges Four Additional Defendants in Alleged International Insider Trading Scheme (SEC v. Eamma Safi, et al.)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26701",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Amended Complaint, SEC v. Eamma Safi, Zhi Ge, Ronald Cordas, Samy Fadi Khouadja, Christophe Dong, and Dev Ananth Durai (No. 1:25-cv-10516-RGS, Doc. 14, D. Mass.)",
+      "agency": "U.S. District Court for the District of Massachusetts",
+      "url": "https://www.sec.gov/files/litigation/complaints/2026/comp26701.pdf",
+      "date": "2026-11-20"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "Tiffany & Co.’s Fifth Avenue flagship store in Manhattan. In an amended complaint publicized Dec. 4, the SEC alleges an international insider-trading ring generated $8.725 million in profits on LVMH’s 2019 bid for Tiffany alone — part of more than $18.8 million in itemized alleged gains.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

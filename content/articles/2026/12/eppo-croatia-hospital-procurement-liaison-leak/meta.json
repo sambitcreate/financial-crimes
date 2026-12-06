@@ -1,0 +1,69 @@
+{
+  "id": "fc-2026-095",
+  "slug": "eppo-croatia-hospital-procurement-liaison-leak",
+  "publish_date": "2026-12-06T06:02:00-05:00",
+  "edition_date": "2026-12-06",
+  "city": "Zagreb",
+  "edition": "eu",
+  "jurisdiction": {
+    "country_iso": "HR",
+    "venue": "European Public Prosecutor’s Office (EPPO), Zagreb, Croatia"
+  },
+  "category": "European Union & Procurement",
+  "agencies": [
+    "EPPO",
+    "Europol",
+    "PNUSKOK"
+  ],
+  "docket_number": "EPPO Zagreb Release (Dec. 5, 2026)",
+  "legal_stage": "investigation",
+  "template": "news",
+  "eyebrow": "EUROPEAN UNION · PUBLIC PROCUREMENT PROBE",
+  "headline": "E.P.P.O. Probes Two Croatian Hospital Directors Over €10 Million Medical Tenders — and the Senior Police Liaison Assigned to Assist E.P.P.O. for Allegedly Tipping Them Off",
+  "deck": "European prosecutors in Zagreb opened dual investigations against ten individuals and one company, alleging 5% kickbacks totalling €213,400, €882,814 in inflated equipment bills, and a senior police coordinator who allegedly briefed suspects on the EPPO’s own planned raids.",
+  "byline": "By The European Bureau",
+  "dateline": "ZAGREB",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 5, the EPPO in Zagreb announced two investigations targeting ten individuals and one company — including the directors of General Hospital Varaždin and Special Hospital Varaždinske Toplice — following months of Europol- and PNUSKOK-backed inquiries.",
+      "ago": "Dec 5"
+    },
+    {
+      "text": "In a parallel obstruction probe, European prosecutors allege a then high-ranking police officer responsible for coordinating cooperation with the EPPO — together with his partner — leaked investigative progress and planned EPPO actions to suspects.",
+      "ago": "Dec 5"
+    }
+  ],
+  "financials": {
+    "amount_usd": 10600000,
+    "amount_display": "€10.0M EU Hospital Contracts (€882.8K Alleged Inflation)",
+    "fine_usd": null,
+    "fine_display": "Under EPPO Investigation (10 Individuals, 1 Company)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Investigation (Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 5, 2026, the European Public Prosecutor’s Office (EPPO) in Zagreb initiated two investigations against ten individuals and one company in Varaždin County, Croatia — alleging that two hospital directors manipulated ~€10 million in EU-funded medical equipment procurements in exchange for 5% bribes (€213,400) while inflating prices by €882,814, and that a then high-ranking police officer tasked with coordinating cooperation with the EPPO allegedly warned suspects about EPPO’s investigative progress and planned actions.",
+    "street_equivalent": "Allegedly steering €10 million in public hospital equipment bids to one supplier for a 5% commission, marking up the taxpayers’ invoice by €882,814, and having the police liaison assigned to the anti-fraud prosecutors allegedly tip off the targets ahead of raids",
+    "street_sentence": "Active EPPO criminal investigations in Croatia for suspected bribery, abuse of office and authority, and obstruction of prosecution; all ten individuals and the suspected company are presumed innocent until proven in competent Croatian courts"
+  },
+  "sources": [
+    {
+      "title": "Croatia: Investigations launched against two hospital directors and nine others in connection to procurement of medical equipment",
+      "agency": "European Public Prosecutor’s Office (EPPO)",
+      "url": "https://www.eppo.europa.eu/media/news/croatia-investigations-launched-against-two-hospital-directors-and-nine-others-connection-2026-12-05_en",
+      "date": "2026-12-05"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "Varaždin’s historic Stari Grad fortress in northern Croatia. On Dec. 5, the EPPO in Zagreb announced dual corruption and obstruction investigations involving the directors of two Varaždin County hospitals and a senior police officer who formerly coordinated EPPO liaison work.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

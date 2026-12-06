@@ -63,6 +63,22 @@
     "toySubtext": "NO FIRM LICENSE · REP 848",
     "alt": "Monochrome impressionist oil study of Sydney's central business district skyline, accompanying an Opinion column on ASIC Report 848 reviewing internal audit complaints at Deloitte, EY, KPMG, and PwC."
   },
+  "asic-dan-baxter-victory-offices-two-year-ban": {
+    "refImage": "/paint-refs/asic-dan-baxter-victory-offices-two-year-ban.jpg",
+    "subject": "Melbourne Central Business District skyline along Collins Street and the Yarra River",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melbourne_Skyline_from_Rialto_-_Nov_2008_(cropped).jpg",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.39,
+      "v": 0.56
+    },
+    "paletteMood": "banknote-emerald",
+    "toyKind": "stamp",
+    "toyText": "2-YR BAN · A$0",
+    "toySubtext": "A$101M OWED · 17 FIRMS",
+    "alt": "Impressionist oil painting of Melbourne's central business district skyline, illustrating ASIC's two-year corporate management disqualification of director Dan Baxter following the collapse of 17 companies owing over A$101 million to unsecured creditors."
+  },
   "asic-noumi-freedom-foods-rory-macleod-penalty": {
     "refImage": "/paint-refs/asic-noumi-freedom-foods-rory-macleod-penalty.jpg",
     "subject": "Law Courts Building foyer at Queens Square, Sydney",
@@ -543,6 +559,22 @@
     "toySubtext": "GUILTY PLEA · HONOLULU",
     "alt": "Impressionist oil painting of the Prince Jonah Kuhio Kalanianaole Federal Building and U.S. Courthouse in Honolulu, Hawaii, where defense contractor Robert Manning pleaded guilty to Air Force IT contract bribery and bid rigging."
   },
+  "doj-volkswagen-engineers-rivian-insider-trading": {
+    "refImage": "/paint-refs/doj-volkswagen-engineers-rivian-insider-trading.jpg",
+    "subject": "Rivian R1T electric pickup truck",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rivian-r1t-2021.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.65,
+      "v": 0.44
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "redaction",
+    "toyText": "GOOGLED STATUTE",
+    "toySubtext": "GUILTY PLEAS · $312K GAIN",
+    "alt": "Impressionist oil painting of a Rivian R1T electric pickup truck, illustrating guilty pleas by former Volkswagen subsidiary engineers Michael Stamp and Marcus Plank to insider trading ahead of the Volkswagen-Rivian joint venture."
+  },
   "elie-schwartz-nightingale-crowdstreet-fraud": {
     "refImage": "/paint-refs/elie-schwartz-nightingale-crowdstreet-fraud.jpg",
     "subject": "Gold Swiss luxury dress wristwatch on black leather",
@@ -590,6 +622,22 @@
     "toyText": "€213.7M RAIL GRANT",
     "toySubtext": "INDICTED · TRIAL PENDING",
     "alt": "Impressionist oil painting of a Bulgarian State Railways electric locomotive at a station platform, accompanying coverage of an E.P.P.O. indictment over an alleged false solvency declaration on a €213.7 million Sofia–Plovdiv rail grant."
+  },
+  "eppo-croatia-hospital-procurement-liaison-leak": {
+    "refImage": "/paint-refs/eppo-croatia-hospital-procurement-liaison-leak.jpg",
+    "subject": "Stari Grad fortress in Varaždin, Croatia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vara%C5%BEdin_Stari_Grad_Castle_August_2025.jpg",
+    "sourceLicense": "CC0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.45,
+      "v": 0.5
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "gavel-ripple",
+    "toyText": "EPPO LIAISON LEAK",
+    "toySubtext": "€10M PROBE · PENDING",
+    "alt": "Impressionist oil painting of Varaždin's historic Stari Grad fortress in northern Croatia, illustrating the European Public Prosecutor's Office investigations into alleged hospital procurement bribery and police liaison leaks."
   },
   "eppo-investigation-calypso-piraeus-customs-trial": {
     "refImage": "/paint-refs/eppo-investigation-calypso-piraeus-customs-trial.jpg",
@@ -1311,6 +1359,22 @@
     "toySubtext": "5-YR BAR · GUILTY PLEAS",
     "alt": "Impressionist oil study of the James A. McClure Federal Building and United States Courthouse in Boise framed by autumn foliage, accompanying coverage of S.E.C. final judgments against former PetIQ President Michael A. Smith and Douglas Joshua Dalton."
   },
+  "sec-safi-paris-restaurant-insider-trading-ring": {
+    "refImage": "/paint-refs/sec-safi-paris-restaurant-insider-trading-ring.jpg",
+    "subject": "Tiffany & Co. Fifth Avenue flagship facade in Manhattan",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiffany-fifth-ave-2007.jpg",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.47,
+      "v": 0.36
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "envelopes",
+    "toyText": "SOCKS & SHOES",
+    "toySubtext": "$18.8M ALLEGED · PENDING",
+    "alt": "Impressionist oil painting of Tiffany & Co.'s Fifth Avenue flagship store in New York, illustrating the SEC's amended civil insider-trading complaint against six international defendants."
+  },
   "sfc-china-longevity-directors-disqualified": {
     "refImage": "/paint-refs/sfc-china-longevity-directors-disqualified.jpg",
     "subject": "High Court Building, Queensway, Admiralty, Hong Kong",
@@ -1342,6 +1406,22 @@
     "toyText": "HK$29.6M SHORTFALL",
     "toySubtext": "SFC FREEZE · ~270 CLIENTS",
     "alt": "Impressionist oil study of Hong Kong's Victoria Harbour financial skyline at night, accompanying coverage of the Securities and Futures Commission restriction notice freezing client assets at DA YUE Financial Group Limited."
+  },
+  "sfc-victory-city-billion-undisclosed-borrowings": {
+    "refImage": "/paint-refs/sfc-victory-city-billion-undisclosed-borrowings.jpg",
+    "subject": "Exchange Square in Central, Hong Kong",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_%E4%B8%AD%E7%92%B0_Central_%E4%BA%A4%E6%98%93%E5%BB%A3%E5%A0%B4_Exchange_Square_October_2020_SS2_03.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.54,
+      "v": 0.44
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "crash-line",
+    "toyText": "HK$1B+ OFF BOOKS",
+    "toySubtext": "SFC CIVIL SUIT · PENDING",
+    "alt": "Impressionist oil painting of Exchange Square in Central, Hong Kong, illustrating the SFC's civil proceedings against former directors and officers of Victory City International Holdings Limited over alleged undisclosed borrowings."
   },
   "sfo-guralp-systems-bribery-dpa-enforcement": {
     "refImage": "/paint-refs/sfo-guralp-systems-bribery-dpa-enforcement.jpg",

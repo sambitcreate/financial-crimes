@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-097",
+  "slug": "asic-dan-baxter-victory-offices-two-year-ban",
+  "publish_date": "2026-12-06T06:04:00-05:00",
+  "edition_date": "2026-12-06",
+  "city": "Melbourne",
+  "edition": "asia-pacific",
+  "jurisdiction": {
+    "country_iso": "AU",
+    "venue": "Australian Securities and Investments Commission (ASIC), Victoria"
+  },
+  "category": "Asia-Pacific",
+  "agencies": [
+    "ASIC"
+  ],
+  "docket_number": "ASIC 26-305MR (Dec. 3, 2026) · Corporations Act s. 206F",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "ASIA-PACIFIC · CORPORATE COLLAPSE",
+  "headline": "Seventeen Failed Companies, A$101.3 Million Owed to Unsecured Creditors — and a Two-Year Boardroom Timeout for Melbourne Director Dan Baxter",
+  "deck": "Finding “serious dereliction and lack of competence” across the collapsed Victory Offices and Victory Aluminium groups, Australia’s corporate regulator issued A$0 in fines and less than half its five-year statutory disqualification cap.",
+  "byline": "By The Asia-Pacific Bureau",
+  "dateline": "MELBOURNE",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": 65600000,
+    "amount_display": "A$101.3M Unsecured Creditors (17 Failed Companies)",
+    "fine_usd": 0,
+    "fine_display": "A$0 Fine (2-Year Corporate Ban Until Nov. 21, 2028)",
+    "fine_ratio_pct": 0,
+    "prison_months": 0,
+    "prison_display": "0 Days (Administrative s. 206F Disqualification)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 96,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-06T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 50,
+      "no_admission": 15,
+      "accountability_gap": 31
+    },
+    "rationale": "ASIC found serious dereliction across 17 failed Victory Offices and Metals Group companies owing A$101.3 million (~$65.6M) to unsecured creditors, including A$440,729 to the ATO, yet imposed A$0 in monetary fines, zero prison time, no admission of wrongdoing, and only a two-year corporate ban — 40% of its five-year statutory cap."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In Media Release 26-305MR (Dec. 3, 2026), ASIC disqualified Melbourne director Dan Baxter from managing corporations for two years (until Nov. 21, 2028) under Section 206F of the Corporations Act after 17 companies he directed across Victory Offices and Victory Aluminium collapsed owing approximately A$101.3 million (~$65.6M) to unsecured creditors, including A$440,729 to the Australian Taxation Office — imposing A$0 in monetary fines and zero custody.",
+    "street_equivalent": "Directing seventeen interconnected businesses into an A$101.3 million unsecured-creditor crater — roughly A$50.65 million per year of disqualification — and resolving the regulator’s finding of serious dereliction with a 24-month break from serving as a company director and A$0 in penalties",
+    "street_sentence": "ASIC imposed an administrative two-year corporate management ban (out of a five-year statutory maximum under s. 206F) with A$0 fine and zero custody; Baxter retains the right to seek review by the Administrative Review Tribunal"
+  },
+  "sources": [
+    {
+      "title": "26-305MR ASIC disqualifies Victorian company director Dan Baxter for two years",
+      "agency": "Australian Securities and Investments Commission (ASIC)",
+      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-305mr-asic-disqualifies-victorian-company-director-dan-baxter-for-two-years",
+      "date": "2026-12-03"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "sage",
+    "theme": "newsprint",
+    "caption": "Melbourne’s central business district along Collins Street and the Yarra River, where several of the 17 failed Victory Offices and Metals Group entities operated before collapsing with more than A$101 million owed to unsecured creditors.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
