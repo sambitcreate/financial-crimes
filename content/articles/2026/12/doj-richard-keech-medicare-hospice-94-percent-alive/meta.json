@@ -1,0 +1,66 @@
+{
+  "id": "fc-2026-101",
+  "slug": "doj-richard-keech-medicare-hospice-94-percent-alive",
+  "publish_date": "2026-12-07T06:03:00-05:00",
+  "edition_date": "2026-12-07",
+  "city": "Los Angeles",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Central District of California"
+  },
+  "category": "Healthcare & Procurement",
+  "agencies": [
+    "DOJ",
+    "USAO-CDCA",
+    "HHS-OIG",
+    "FBI"
+  ],
+  "docket_number": "C.D. Cal. · Health Care Fraud Plea (Judge Hernán D. Vera)",
+  "legal_stage": "guilty_plea",
+  "template": "news",
+  "eyebrow": "HEALTHCARE FRAUD · GUILTY PLEA",
+  "headline": "94% of His “Terminally Ill” Hospice Patients Walked Out Alive: Los Angeles Doctor Pleads Guilty to $10.1 Million Medicare Fraud",
+  "deck": "Dr. Richard Keech, 83, admitted signing Certificates of Terminal Illness for Medicare beneficiaries who were neither dying nor even aware they had been enrolled at two North Hollywood hospices.",
+  "byline": "By The Healthcare & Courts Desk",
+  "dateline": "LOS ANGELES",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "financials": {
+    "amount_usd": 10100000,
+    "amount_display": "$10.1M Medicare Loss (94% of Hospice Patients Discharged Alive)",
+    "fine_usd": null,
+    "fine_display": "Pending Sentencing (Aug. 5, 2027)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Sentencing (Up to 10 Years Statutory Maximum)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 4, 2026, the Justice Department and USAO-CDCA announced that Dr. Richard Keech, 83, of Torrance, California — former medical director for North Hollywood hospice companies Blue Cross Hospice and Atlantica Management — pleaded guilty to one count of federal health care fraud after falsely signing Certificates of Terminal Illness for Medicare beneficiaries who were not terminally ill or unaware they were in hospice, causing roughly $10.1 million in Medicare losses while 94% of his enrolled patients were discharged alive.",
+    "street_equivalent": "Certifying healthy and unsuspecting seniors as having six months or less to live so two North Hollywood hospice operators could bill Medicare $10.1 million for end-of-life care, with 94% of the patients stubbornly surviving to discharge",
+    "street_sentence": "Pleaded guilty to one count of federal health care fraud carrying a 10-year statutory maximum; sentencing before U.S. District Judge Hernán D. Vera is set for Aug. 5, 2027"
+  },
+  "sources": [
+    {
+      "title": "Los Angeles-Area Doctor Pleads Guilty to $10M Hospice Fraud Scheme Targeting Medicare",
+      "agency": "U.S. Department of Justice, Office of Public Affairs (DOJ)",
+      "url": "https://www.justice.gov/opa/pr/los-angeles-area-doctor-pleads-guilty-10m-hospice-fraud-scheme-targeting-medicare",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Former Medical Director of North Hollywood Hospice Companies Pleads Guilty in $10.1 Million Medicare Fraud Scheme",
+      "agency": "U.S. Attorney’s Office, Central District of California (DOJ)",
+      "url": "https://www.justice.gov/usao-cdca/pr/former-medical-director-north-hollywood-hospice-companies-pleads-guilty-101-million",
+      "date": "2026-12-04"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The First Street U.S. Courthouse in downtown Los Angeles, where Torrance physician Dr. Richard Keech pleaded guilty to federal health care fraud over $10.1 million in bogus Medicare hospice billings.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

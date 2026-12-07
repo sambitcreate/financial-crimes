@@ -1,0 +1,58 @@
+{
+  "id": "fc-2026-103",
+  "slug": "india-ed-brahm-alloys-consortium-bank-fraud-raids",
+  "publish_date": "2026-12-07T06:05:00-05:00",
+  "edition_date": "2026-12-07",
+  "city": "Kolkata",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Directorate of Enforcement (ED), Kolkata Zonal Office-I"
+  },
+  "category": "India & Asia",
+  "agencies": [
+    "ED",
+    "CBI"
+  ],
+  "docket_number": "ED Kolkata PMLA s. 17 Search (CBI BS&FB Kolkata FIR)",
+  "legal_stage": "investigation",
+  "template": "news",
+  "eyebrow": "INDIA & SOUTH ASIA · BANK CONSORTIUM PROBE",
+  "headline": "Secret Accounts, 45 Kilograms of Silver, and a ₹57.92 Crore Loan Crater: India’s E.D. Raids Brahm Alloys Across Nine Sites",
+  "deck": "Enforcement Directorate investigators seized ₹2.67 crore in cash, 2.128 kg of gold coins, and 45.3 kg of silver bars and coins — part of ₹13.84 crore frozen across West Bengal and Assam in a CBI-predicated bank fraud probe.",
+  "byline": "By The South Asia Bureau",
+  "dateline": "KOLKATA",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": 6800000,
+    "amount_display": "₹57.92 Crore (~$6.8M) Alleged Bank Consortium Fraud",
+    "fine_usd": null,
+    "fine_display": "₹13.84 Crore (~$1.63M) Cash, Bullion & Accounts Seized/Frozen",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending PMLA & CBI Investigation (Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In a Dec. 4, 2026 press release, India’s Directorate of Enforcement (Kolkata Zonal Office-I) announced PMLA Section 17 searches across nine locations in West Bengal and Assam targeting M/s Brahm Alloys Limited, its promoters, and beneficiary M/s SRMB Srijan Pvt. Ltd. in a CBI-predicated ₹57.92 crore (~$6.8M) bank consortium fraud probe — seizing or freezing ₹13.84 crore (~$1.63M), including ₹2.67 crore in cash, 2.128 kg of gold coins, 45.3 kg of silver coins and bars, ₹5.30 crore in demat holdings, and ₹2.57 crore in bank balances.",
+    "street_equivalent": "Borrowing ₹57.92 crore from a lending consortium, allegedly doctoring the company’s books while routing sales through undisclosed off-consortium bank accounts, and channeling over ₹25 crore to a beneficiary where investigators later recovered ₹2.67 crore in cash plus 2.1 kg of gold and 45.3 kg of silver",
+    "street_sentence": "Active PMLA money-laundering search-and-seizure investigation predicated on a CBI BS&FB Kolkata FIR; assets worth ₹13.84 crore have been seized or frozen pending adjudication, and all allegations remain under investigation"
+  },
+  "sources": [
+    {
+      "title": "Press Release: ED Kolkata conducts search operations in Brahm Alloys Limited bank fraud case and seizes/freezes ₹13.84 Crore (04.12.2026)",
+      "agency": "Directorate of Enforcement, Government of India (ED)",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/5de0ee05-78d1-4ed8-b8ea-a8b493a532d1_Press%20Release-%20Brahm%20Alloys%20Limited_2.pdf",
+      "date": "2026-12-04"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The Reserve Bank of India tower and Writers’ Building in Kolkata’s B.B.D. Bagh financial district, where ED Kolkata Zonal Office-I announced ₹13.84 crore in cash, bullion, and demat freezes in the ₹57.92 crore Brahm Alloys consortium bank probe.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

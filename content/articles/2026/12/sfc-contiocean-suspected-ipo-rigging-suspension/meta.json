@@ -1,0 +1,74 @@
+{
+  "id": "fc-2026-100",
+  "slug": "sfc-contiocean-suspected-ipo-rigging-suspension",
+  "publish_date": "2026-12-07T06:02:00-05:00",
+  "edition_date": "2026-12-07",
+  "city": "Hong Kong",
+  "edition": "asia-pacific",
+  "jurisdiction": {
+    "country_iso": "HK",
+    "venue": "Securities and Futures Commission (SFC) & Stock Exchange of Hong Kong"
+  },
+  "category": "Asia-Pacific",
+  "agencies": [
+    "SFC",
+    "SEHK"
+  ],
+  "docket_number": "SFC 26PR208 · SMLR s. 8(1) · Stock Code 02613",
+  "legal_stage": "interim_order",
+  "template": "news",
+  "eyebrow": "ASIA-PACIFIC · HONG KONG TRADING HALT",
+  "headline": "Hong Kong’s S.F.C. Halts ContiOcean Trading Over Suspected IPO Rigging — Linking Listing Proceeds to the Same Syndicate Behind a Record HK$4.38 Billion Freeze",
+  "deck": "Regulators ordered the Stock Exchange of Hong Kong to suspend shares of ContiOcean Environment Tech (02613.HK) at 9:00 a.m., suspecting IPO proceeds were secretly routed back to major placees as “investments in financial products.”",
+  "byline": "By The Asia-Pacific Bureau",
+  "dateline": "HONG KONG",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "SFC directs SEHK to suspend ContiOcean Environment Tech Group (02613.HK) from 9:00 a.m. HKT under Section 8(1) of the Stock Market Listing Rules.",
+      "ago": "Today"
+    },
+    {
+      "text": "Regulator flags suspected involvement of Ms. Sun Ran and related entities previously tied to its record HK$4.38 billion October restriction notices.",
+      "ago": "Today"
+    }
+  ],
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Undisclosed IPO Proceeds (Linked to HK$4.38B Sun Ran Probe)",
+    "fine_usd": null,
+    "fine_display": "Pending Investigation (Section 8(1) Trading Suspension)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending SFC Investigation (No Charges Announced)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In Press Release 26PR208 (Dec. 7, 2026), Hong Kong’s Securities and Futures Commission directed the Stock Exchange of Hong Kong to suspend dealings in ContiOcean Environment Tech Group Co., Ltd. (02613.HK, listed Jan. 9, 2025) under Section 8(1) of the Stock Market Listing Rules over serious concerns that its IPO was rigged to manufacture artificial demand by secretly routing IPO proceeds back to major placees disguised as financial-product investments, naming Ms. Sun Ran and her related companies as suspected participants.",
+    "street_equivalent": "Allegedly funding buyers’ subscriptions to your own initial public offering with the IPO’s own proceeds disguised as third-party financial product investments so the debut order book appears enthusiastically oversubscribed",
+    "street_sentence": "Interim Section 8(1) trading halt imposed on the Stock Exchange of Hong Kong while the SFC’s investigation continues; no formal charges, fines, or findings of liability have been adjudicated"
+  },
+  "sources": [
+    {
+      "title": "SFC suspends dealings in ContiOcean shares over suspected IPO rigging (26PR208)",
+      "agency": "Securities and Futures Commission of Hong Kong (SFC)",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR208",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "SFC takes action against suspected IPO-rigging syndicates and suspends dealings in Baicha shares (26PR168)",
+      "agency": "Securities and Futures Commission of Hong Kong (SFC)",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/enforcement-news/doc?refNo=26PR168",
+      "date": "2026-10-13"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Exchange Square in Central, Hong Kong, home of the Stock Exchange of Hong Kong, which halted dealings in ContiOcean Environment Tech Group Co., Ltd. (02613.HK) at 9:00 a.m. on Dec. 7 under an SFC Section 8(1) direction.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

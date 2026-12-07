@@ -1,0 +1,74 @@
+{
+  "id": "fc-2026-099",
+  "slug": "sec-nathan-fuller-privvy-crypto-bots-judgment",
+  "publish_date": "2026-12-07T06:01:00-05:00",
+  "edition_date": "2026-12-07",
+  "city": "Houston",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of Texas"
+  },
+  "category": "Crypto & Ponzi Schemes",
+  "agencies": [
+    "SEC"
+  ],
+  "docket_number": "No. 4:26-cv-04237 (S.D. Tex.) · SEC LR-26702",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "CRYPTO & PONZI SCHEMES · SEC FINAL JUDGMENT",
+  "headline": "“Guaranteed” 100% Crypto Bot Profits in 21 Days End in $13.88 Million Default Judgment — and Zero Prison Days — for Texas Promoter Nathan Fuller",
+  "deck": "The SEC says Cypress resident Nathan Fuller raised $12.3 million from 150 investors through Privvy Investments, spending $6.2 million on personal expenses and $5.5 million on Ponzi payouts while sending fake account statements.",
+  "byline": "By The Crypto & Courts Desk",
+  "dateline": "HOUSTON",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "financials": {
+    "amount_usd": 12300000,
+    "amount_display": "$12.3M Raised (~150 Investors; $6.2M Personal Use)",
+    "fine_usd": 13878136,
+    "fine_display": "$13.88M Civil Default Judgment ($6.45M Disgorgement + $6.45M Penalty + $973K Interest)",
+    "fine_ratio_pct": 112.8,
+    "prison_months": 0,
+    "prison_display": "0 Days (Civil SEC Default Judgment)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 54,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-07T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 4,
+      "no_admission": 15,
+      "accountability_gap": 35
+    },
+    "rationale": "The Houston federal court ordered $13.88 million in disgorgement, interest, and civil penalties — 112.8% of the $12.3 million allegedly raised from 150 investors — yet the civil default judgment carries no admission of wrongdoing and zero prison time."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In Litigation Release No. 26702 (Dec. 4, 2026), the SEC announced that the U.S. District Court for the Southern District of Texas entered a final default judgment on Nov. 11, 2026 against Cypress, Texas resident Nathan Fuller (Privvy Investments, LLC / Gateway Digital Investments), ordering $6,452,612 in disgorgement, $972,912 in prejudgment interest, and a $6,452,612 civil penalty ($13,878,136 total) over an alleged $12.3 million crypto trading-bot scheme targeting roughly 150 investors — with no admission and zero custody.",
+    "street_equivalent": "Promising 150 investors guaranteed returns exceeding 100% in 21 days from non-functioning crypto arbitrage bots backed by a phantom surety bond, diverting $6.2 million to personal expenses and $5.5 million to Ponzi-style payouts, and mailing fake statements from fabricated entities",
+    "street_sentence": "Resolved via civil SEC default judgment imposing permanent securities injunctions and $13,878,136 in civil monetary relief with zero prison days and no admission of wrongdoing"
+  },
+  "sources": [
+    {
+      "title": "Litigation Release No. 26702: SEC Obtains Final Judgment as to Texas Resident Charged in Alleged Multi-Million Dollar Crypto Asset Fraud Scheme (SEC v. Nathan Fuller)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26702",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Final Default Judgment, SEC v. Nathan Fuller (No. 4:26-cv-04237, S.D. Tex.)",
+      "agency": "U.S. District Court for the Southern District of Texas",
+      "url": "https://www.sec.gov/files/litigation/litreleases/2026/judg26702.pdf",
+      "date": "2026-11-11"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The Bob Casey United States Courthouse in Houston, where a federal judge entered a $13.88 million default judgment against Cypress, Texas resident Nathan Fuller in the SEC’s civil action over Privvy Investments’ alleged $12.3 million crypto arbitrage bot scheme.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "fc-2026-102",
+  "slug": "eppo-investigation-autostrada-secondhand-car-vat-fraud",
+  "publish_date": "2026-12-07T06:04:00-05:00",
+  "edition_date": "2026-12-07",
+  "city": "Bucharest",
+  "edition": "eu",
+  "jurisdiction": {
+    "country_iso": "EU",
+    "venue": "European Public Prosecutor’s Office (Paris & Bucharest)"
+  },
+  "category": "European Union & Tax",
+  "agencies": [
+    "EPPO"
+  ],
+  "docket_number": "EPPO Investigation “Autostrada” (Paris / Bucharest)",
+  "legal_stage": "investigation",
+  "template": "news",
+  "eyebrow": "EUROPEAN UNION · CROSS-BORDER VAT PROBE",
+  "headline": "Operation “Autostrada”: 70 Investigators Raid Romania and the Netherlands Over €10 Million Used-Car VAT Fraud Hitting France",
+  "deck": "European prosecutors say a network running since 2017 moved second-hand German cars into France using disappearing shell firms and forged VAT-exemption invoices — yielding seizures of cash, a luxury watch, and a crypto stick.",
+  "byline": "By The European Bureau",
+  "dateline": "BUCHAREST",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": 10800000,
+    "amount_display": "€10M+ (~$10.8M) Estimated French Budget VAT Loss",
+    "fine_usd": null,
+    "fine_display": "€250,000 Frozen + Vehicles, Cash, Watch & Crypto Stick Seized",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Investigation (4 Suspects Questioned; Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 4, 2026, the European Public Prosecutor’s Office announced that 70 investigators acting at the request of EPPO Paris carried out coordinated searches in Bucharest, Bacău (Romania), and the South of the Netherlands under Investigation “Autostrada,” probing an alleged €10 million+ (~$10.8M) VAT fraud scheme running since November 2017 involving second-hand German cars sold into France via disappearing shell firms and altered invoices; four suspects were questioned in Bucharest and cash, a luxury watch, and a crypto stick were seized alongside €250,000 previously frozen.",
+    "street_equivalent": "Buying used cars in Germany, routing them through vanishing shell companies, swapping supplier names onto VAT-exempt forged invoices with fake ownership histories to register them tax-free in France, and leaving French taxpayers with a €10 million+ VAT shortfall",
+    "street_sentence": "Active EPPO criminal investigation across France, Romania, and the Netherlands with €250,000 frozen and four suspects questioned; all persons concerned are presumed innocent until proven in court"
+  },
+  "sources": [
+    {
+      "title": "Investigation ‘Autostrada’: EPPO carries out searches in Romania and the Netherlands in probe into VAT fraud involving second-hand cars",
+      "agency": "European Public Prosecutor’s Office (EPPO)",
+      "url": "https://www.eppo.europa.eu/media/news/investigation-autostrada-eppo-carries-out-searches-romania-and-netherlands-probe-vat-fraud-involving-2026-12-04_en",
+      "date": "2026-12-04"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "The Palace of Justice along the Dâmbovița River in Bucharest, where four suspects were brought to the European Public Prosecutor’s Office headquarters for questioning during Operation “Autostrada.”",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
