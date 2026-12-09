@@ -1,0 +1,77 @@
+{
+  "id": "fc-2026-104",
+  "slug": "doj-sec-uncle-nearest-whiskey-fraud-indictment",
+  "publish_date": "2026-12-09T06:01:00-05:00",
+  "edition_date": "2026-12-09",
+  "city": "New York",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of New York"
+  },
+  "category": "Corporate & Securities",
+  "agencies": [
+    "DOJ",
+    "SEC",
+    "FBI"
+  ],
+  "docket_number": "No. 26 Cr. 586 (S.D.N.Y.) · No. 1:26-cv-10702 (S.D.N.Y.) · SEC PR 2026-123",
+  "legal_stage": "indicted",
+  "template": "news",
+  "eyebrow": "SPIRITS & SECURITIES · S.D.N.Y. INDICTMENT & SEC COMPLAINT",
+  "headline": "Uncle Nearest Founders Indicted in Alleged $250 Million Whiskey Accounting Scheme Built on Calendar Gymnastics and a Non-Existent Barrel Buyer",
+  "deck": "Manhattan federal prosecutors and the SEC allege that Fawn and Keith Weaver reported $275.7 million in revenue when sales records showed $131.4 million, moved January sales back into December, and submitted a forged accounting-firm balance sheet before the brand slid into receivership.",
+  "byline": "By The Courts & Wall Street Desk",
+  "dateline": "NEW YORK",
+  "read_time_min": 5,
+  "layout_slot": "lead-hero",
+  "financials": {
+    "amount_usd": 250000000,
+    "amount_display": "$250M+ Alleged Investor & Lender Fraud ($136M+ Equity; $100M+ Credit Line)",
+    "fine_usd": null,
+    "fine_display": "Pending Trial (Forfeiture, Disgorgement & Civil Penalties Sought)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial (6-Count S.D.N.Y. Indictment; Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 7, 2026, the U.S. Attorney's Office for the Southern District of New York unsealed a six-count indictment (No. 26 Cr. 586) charging Uncle Nearest, Inc. co-founders Fawn Weaver and Keith Weaver with securities fraud, wire fraud affecting a financial institution, money laundering conspiracy, and conspiracy in an alleged $250 million+ investor and lender fraud, alongside a parallel SEC civil complaint (No. 1:26-cv-10702) alleging $136 million+ raised from at least 65 investors on inflated revenue reports. Both Weavers are presumed innocent pending trial.",
+    "street_equivalent": "Telling investors a private whiskey maker is worth $1.1 billion and booked $275.7 million in sales when internal records show $131.4 million, moving January orders back into the prior year, fabricating a $37.8 million barrel sale to a non-existent buyer, and sending a lender a forged balance sheet",
+    "street_sentence": "Pending trial in the Southern District of New York on six federal felony counts, including wire fraud affecting a financial institution and securities fraud; all charges against the Weavers are allegations unless proven in court"
+  },
+  "sources": [
+    {
+      "title": "Founders of Uncle Nearest Whiskey Charged With Defrauding Investors and Lenders of Over $250 Million",
+      "agency": "U.S. Attorney's Office, Southern District of New York (DOJ)",
+      "url": "https://www.justice.gov/usao-sdny/pr/founders-uncle-nearest-whiskey-charged-defrauding-investors-and-lenders-over-250",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Indictment: United States v. Fawn Weaver and Keith Weaver (No. 26 Cr. 586, S.D.N.Y.)",
+      "agency": "U.S. District Court for the Southern District of New York",
+      "url": "https://www.justice.gov/usao-sdny/media/1475836/dl",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Press Release 2026-123: SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Complaint: SEC v. Fawn Weaver, Keith Weaver, Michael Senzaki, and Uncle Nearest, Inc. (No. 1:26-cv-10702, S.D.N.Y.)",
+      "agency": "U.S. District Court for the Southern District of New York",
+      "url": "https://www.sec.gov/litigation/complaints/2026/comp-pr2026-123.pdf",
+      "date": "2026-12-07"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "A copper whiskey pot still on display at Nearest Green Distillery in Shelbyville, Tennessee. On Dec. 7, federal prosecutors and the SEC charged Uncle Nearest co-founders Fawn and Keith Weaver in Manhattan over an alleged $250 million investor and lender fraud scheme.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

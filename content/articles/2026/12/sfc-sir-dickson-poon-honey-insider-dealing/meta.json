@@ -1,0 +1,79 @@
+{
+  "id": "fc-2026-105",
+  "slug": "sfc-sir-dickson-poon-honey-insider-dealing",
+  "publish_date": "2026-12-09T06:02:00-05:00",
+  "edition_date": "2026-12-09",
+  "city": "Hong Kong",
+  "edition": "asia-pacific",
+  "jurisdiction": {
+    "country_iso": "HK",
+    "venue": "Market Misconduct Tribunal of Hong Kong (SFC Enforcement)"
+  },
+  "category": "Insider Trading",
+  "agencies": [
+    "SFC",
+    "MMT"
+  ],
+  "docket_number": "SFC Press Release 26PR209 · SFO ss. 257, 259, 307N & 307P",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "HONG KONG · MARKET MISCONDUCT TRIBUNAL ORDER",
+  "headline": "Sir Dickson Poon Hid a HK$1.15 Billion PayPal Windfall From His Own Board, Bought 2.76 Million Shares, and Received a Three-Year Ban With Zero Prison Time",
+  "deck": "Hong Kong’s Market Misconduct Tribunal called the luxury tycoon’s 13-day buying spree an “egregious breach of his fiduciary duty,” ordering HK$3.48 million in profit disgorgement plus interest and HK$1.9 million in fines against Poon and Dickson Concepts.",
+  "byline": "By The Asia-Pacific & Markets Desk",
+  "dateline": "HONG KONG",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 8, the SFC announced Market Misconduct Tribunal orders disqualifying Sir Dickson Poon from listed-company management and Hong Kong securities trading for three years.",
+      "ago": "Dec 8"
+    },
+    {
+      "text": "The Tribunal ordered HK$3.48 million in insider-dealing profit disgorgement with compound interest from Dec. 19, 2019, plus HK$1.5 million and HK$400,000 regulatory fines on Poon and Dickson Concepts.",
+      "ago": "Dec 8"
+    }
+  ],
+  "financials": {
+    "amount_usd": 447309,
+    "amount_display": "HK$3.48M (~$447K) Insider Dealing Profit (HK$1.15B Undisclosed Cash Windfall)",
+    "fine_usd": 691525,
+    "fine_display": "HK$5.38M (~$692K) Disgorgement & Fines (Plus Compound Interest & Legal Costs)",
+    "fine_ratio_pct": 154.6,
+    "prison_months": 0,
+    "prison_display": "0 Days (Civil MMT Order; 3-Year Director & Trading Ban)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 36,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-09T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 8,
+      "no_admission": 0,
+      "accountability_gap": 28
+    },
+    "rationale": "Although the Hong Kong Market Misconduct Tribunal proved liability after a contested proceeding and ordered HK$5.38 million (~$692K, 154.6% of the HK$3.48 million insider-dealing profit) plus interest, costs, and a three-year ban, the billionaire luxury chairman faced zero criminal charges and zero prison time for withholding a HK$1.15 billion PayPal–Honey windfall from his own board across 13 trading days."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 8, 2026, Hong Kong's SFC announced Market Misconduct Tribunal sanctions (Press Release 26PR209) against Sir Dickson Poon, Equity Advantage Limited, and Dickson Concepts (International) Limited following July 2026 liability findings over insider dealing and deliberate non-disclosure of PayPal's ~$4 billion Honey acquisition (generating ~HK$1.15 billion in cash for Dickson Concepts). Poon received a three-year director disqualification and Hong Kong trading ban, HK$3.48 million (~$447K) joint disgorgement with compound interest, and HK$1.9 million (~$244K) in combined regulatory fines (HK$1.5M personal, HK$400K corporate) with zero prison time.",
+    "street_equivalent": "Learning that your publicly traded luxury retailer is about to collect a HK$1.15 billion cash payout from PayPal's takeover of Honey, hiding the news from your own board of directors, quietly buying 2,756,500 shares over 13 trading days for a HK$3.48 million profit, and settling the regulatory ledger with a three-year hiatus and no jail time",
+    "street_sentence": "Resolved civilly before Hong Kong's Market Misconduct Tribunal under SFO sections 257, 259, 307N and 307P via a three-year cold-shoulder and disqualification order plus HK$5.38 million in disgorgement and regulatory fines (with interest and costs), rather than criminal prosecution carrying up to 10 years' imprisonment under SFO section 303"
+  },
+  "sources": [
+    {
+      "title": "Market Misconduct Tribunal Bans Sir Dickson Poon From Listed Company Management and Securities Trading for Three Years Over Insider Dealing and Disclosure Breaches",
+      "agency": "Securities and Futures Commission (Hong Kong)",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR209",
+      "date": "2026-12-08"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "A Dickson Watch & Jewellery boutique at The Landmark in Central, Hong Kong. On Dec. 8, Hong Kong's SFC announced three-year director and trading bans plus HK$5.38 million in disgorgement and fines against Dickson Concepts founder Sir Dickson Poon following Market Misconduct Tribunal insider-dealing findings.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

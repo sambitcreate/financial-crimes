@@ -1,0 +1,58 @@
+{
+  "id": "fc-2026-107",
+  "slug": "eppo-investigation-ebb-tide-chinese-textile-vat-fraud",
+  "publish_date": "2026-12-09T06:04:00-05:00",
+  "edition_date": "2026-12-09",
+  "city": "Gdańsk",
+  "edition": "eu",
+  "jurisdiction": {
+    "country_iso": "PL",
+    "venue": "European Public Prosecutor's Office (EPPO Gdańsk, Poland)"
+  },
+  "category": "Tax & Customs Fraud",
+  "agencies": [
+    "EPPO",
+    "KAS"
+  ],
+  "docket_number": "EPPO Investigation ‘Ebb Tide’ (7 Dec 2026)",
+  "legal_stage": "arrested",
+  "template": "news",
+  "eyebrow": "EUROPEAN UNION · EPPO CUSTOMS & VAT ARRESTS",
+  "headline": "Operation ‘Ebb Tide’: Eight Arrested in Poland Over Alleged €103 Million Chinese Textile Shell-Company Carousel",
+  "deck": "European prosecutors in Gdańsk say suspects cleared knitted and woven fabrics from China through five Polish front companies swapped out every 12 to 18 months while real buyers sat in Italy, generating €49 million in import VAT invoices and €103 million in fictitious EU supplies.",
+  "byline": "By The Europe & Brussels Desk",
+  "dateline": "GDAŃSK",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": 111200000,
+    "amount_display": "€103M (~$111.2M) Fictitious EU Supplies; €49M + $130K Import Invoices",
+    "fine_usd": null,
+    "fine_display": "Pending Trial (8 Suspects Remanded in Pre-Trial Detention)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pre-Trial Detention in Poland (Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 7, 2026, the European Public Prosecutor's Office (EPPO) in Gdańsk announced the arrest and pre-trial remand of eight suspects in Investigation 'Ebb Tide' following 31 searches across Poland on Dec. 2 (and 36 earlier searches in May 2026). Investigators identified €49 million and over $130,000 in import VAT invoices and €103 million in allegedly fictitious intra-EU textile supply invoices routed through five rotating Polish shell companies between 2023 and June 2026. All suspects are presumed innocent.",
+    "street_equivalent": "Clearing Chinese knitted and woven fabrics through Polish customs using five revolving paper companies swapped out every 12 to 18 months, declaring €103 million in phantom intra-EU trades while shipping the cloth straight to undisclosed buyers in Italy",
+    "street_sentence": "Eight suspects were remanded in pre-trial detention by a Polish court following coordinated EPPO and Pomeranian customs raids; all persons concerned are presumed innocent until proven otherwise in competent Polish courts"
+  },
+  "sources": [
+    {
+      "title": "Investigation ‘Ebb Tide’: Eight Arrested in Poland in Probe Into Customs and VAT Fraud Involving Chinese Textile Imports",
+      "agency": "European Public Prosecutor's Office (EPPO)",
+      "url": "https://www.eppo.europa.eu/media/news/investigation-ebb-tide-eight-arrested-poland-probe-customs-and-vat-fraud-involving-chinese-textile-2026-12-07_en",
+      "date": "2026-12-07"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Container gantry cranes at the Baltic Hub deepwater terminal in Gdańsk, Poland. On Dec. 7, the European Public Prosecutor's Office announced eight arrests in Investigation ‘Ebb Tide’ over an alleged Chinese textile customs and VAT fraud ring.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

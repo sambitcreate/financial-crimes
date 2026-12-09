@@ -351,6 +351,22 @@
     "toySubtext": "15 YRS · $7.3M/DAY",
     "alt": "Impressionist oil portrait of Terraform Labs co-founder Do Kwon, who was sentenced to 15 years in federal prison following the $40 billion TerraUSD and LUNA collapse."
   },
+  "doj-amazon-flanagan-24m-film-marketing-fraud": {
+    "refImage": "/paint-refs/doj-amazon-flanagan-24m-film-marketing-fraud.jpg",
+    "subject": "The Culver Studios Mansion in Culver City, Home of Amazon MGM Studios",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CulverStudios.jpg",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.5,
+      "v": 0.54
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "envelopes",
+    "toyText": "$24M FAKE INVOICES",
+    "toySubtext": "GUILTY PLEA · UP TO 20 YRS",
+    "alt": "Impressionist oil study of the colonnaded Culver Studios Mansion in Culver City, illustrating former Amazon employee Brian Christopher Flanagan's guilty plea in a $24 million fake film-marketing invoice conspiracy."
+  },
   "doj-binance-north-korea-crypto-forfeiture": {
     "refImage": "/paint-refs/doj-binance-north-korea-crypto-forfeiture.jpg",
     "subject": "E. Barrett Prettyman U.S. Courthouse, Washington",
@@ -575,6 +591,22 @@
     "toySubtext": "GUILTY PLEA · HONOLULU",
     "alt": "Impressionist oil painting of the Prince Jonah Kuhio Kalanianaole Federal Building and U.S. Courthouse in Honolulu, Hawaii, where defense contractor Robert Manning pleaded guilty to Air Force IT contract bribery and bid rigging."
   },
+  "doj-sec-uncle-nearest-whiskey-fraud-indictment": {
+    "refImage": "/paint-refs/doj-sec-uncle-nearest-whiskey-fraud-indictment.jpg",
+    "subject": "Copper Whiskey Pot Still at Nearest Green Distillery, Shelbyville, Tennessee",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nearest_Green_Distillery_(Shelbyville,_Tennessee)_-_whiskey_still.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.36,
+      "v": 0.54
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "stamp",
+    "toyText": "$275M REPORTED",
+    "toySubtext": "$131M ACTUAL · INDICTED",
+    "alt": "Impressionist oil painting of a burnished copper whiskey pot still at Nearest Green Distillery in Shelbyville, Tennessee, accompanying coverage of the S.D.N.Y. indictment and SEC complaint against Uncle Nearest co-founders Fawn and Keith Weaver."
+  },
   "doj-volkswagen-engineers-rivian-insider-trading": {
     "refImage": "/paint-refs/doj-volkswagen-engineers-rivian-insider-trading.jpg",
     "subject": "Rivian R1T electric pickup truck",
@@ -686,6 +718,22 @@
     "toyText": "11 ON TRIAL",
     "toySubtext": "€10.1M ALLEGED · TRIAL",
     "alt": "Impressionist oil painting of the Container Port of Piraeus in Greece, illustrating the opening of the first European Public Prosecutor's Office Investigation Calypso customs-fraud trial against 11 defendants presumed innocent."
+  },
+  "eppo-investigation-ebb-tide-chinese-textile-vat-fraud": {
+    "refImage": "/paint-refs/eppo-investigation-ebb-tide-chinese-textile-vat-fraud.jpg",
+    "subject": "Baltic Hub Deepwater Container Terminal, Port of Gdańsk, Poland",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gdansk_Baltic_Hub_1.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.5,
+      "v": 0.48
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "envelopes",
+    "toyText": "€103M SHELL TRAIL",
+    "toySubtext": "8 REMANDED · ALLEGED",
+    "alt": "Impressionist oil painting of cobalt container gantry cranes at the Baltic Hub deepwater terminal in Gdańsk, Poland, accompanying coverage of EPPO Investigation 'Ebb Tide' arrests over an alleged Chinese textile customs and VAT fraud scheme."
   },
   "eppo-investigation-mela-electronics-vat-indictment": {
     "refImage": "/paint-refs/eppo-investigation-mela-electronics-vat-indictment.jpg",
@@ -1311,6 +1359,22 @@
     "toySubtext": "S.E.C. CIVIL COMPLAINT · D. COLO.",
     "alt": "Impressionist oil study of the neoclassical colonnade at the Byron White United States Courthouse in Denver, illustrating the S.E.C.'s civil complaint against eight Colorado entities over fake crypto platforms."
   },
+  "sec-cross-border-task-force-ramp-and-dump-sweep": {
+    "refImage": "/paint-refs/sec-cross-border-task-force-ramp-and-dump-sweep.jpg",
+    "subject": "Paul S. Atkins, Chairman of the U.S. Securities and Exchange Commission",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SEC_Paul_Atkins.jpg",
+    "sourceLicense": "Public Domain",
+    "isPortrait": true,
+    "focalPoint": {
+      "u": 0.44,
+      "v": 0.4
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "crash-line",
+    "toyText": "26 CHARGED · 8 FIRMS",
+    "toySubtext": "CROSS-BORDER TASK FORCE",
+    "alt": "Impressionist oil portrait of U.S. Securities and Exchange Commission Chairman Paul S. Atkins, accompanying coverage of the SEC Cross-Border Task Force enforcement sweep targeting 26 individuals and 8 entities."
+  },
   "sec-freedom-holding-turlov-phantom-shares": {
     "refImage": "/paint-refs/sec-freedom-holding-turlov-phantom-shares.jpg",
     "subject": "Timur Turlov, founder, C.E.O., and Chairman of Freedom Holding Corp.",
@@ -1486,6 +1550,22 @@
     "toyText": "HK$29.6M SHORTFALL",
     "toySubtext": "SFC FREEZE · ~270 CLIENTS",
     "alt": "Impressionist oil study of Hong Kong's Victoria Harbour financial skyline at night, accompanying coverage of the Securities and Futures Commission restriction notice freezing client assets at DA YUE Financial Group Limited."
+  },
+  "sfc-sir-dickson-poon-honey-insider-dealing": {
+    "refImage": "/paint-refs/sfc-sir-dickson-poon-honey-insider-dealing.jpg",
+    "subject": "Dickson Watch & Jewellery Boutique at The Landmark, Central, Hong Kong",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_Central_Landmark_mall_interior_evening_Dickson_Watch_%26_Jewellery_shop_Dec-2012.JPG",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.56,
+      "v": 0.44
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "coins",
+    "toyText": "3-YR BAN · 0 DAYS",
+    "toySubtext": "HK$5.38M ORDERS · MMT",
+    "alt": "Impressionist oil painting of a Dickson Watch & Jewellery storefront at The Landmark in Central, Hong Kong, illustrating the Hong Kong Market Misconduct Tribunal's three-year ban and HK$5.38 million disgorgement and fine orders against Sir Dickson Poon."
   },
   "sfc-victory-city-billion-undisclosed-borrowings": {
     "refImage": "/paint-refs/sfc-victory-city-billion-undisclosed-borrowings.jpg",

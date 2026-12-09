@@ -1,0 +1,69 @@
+{
+  "id": "fc-2026-106",
+  "slug": "sec-cross-border-task-force-ramp-and-dump-sweep",
+  "publish_date": "2026-12-09T06:03:00-05:00",
+  "edition_date": "2026-12-09",
+  "city": "Washington",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. Securities and Exchange Commission & Federal District Courts"
+  },
+  "category": "Market Manipulation",
+  "agencies": [
+    "SEC"
+  ],
+  "docket_number": "SEC Press Release 2026-125 · File Nos. 3-22800 & 3-22801",
+  "legal_stage": "civil_complaint",
+  "template": "news",
+  "eyebrow": "CROSS-BORDER ENFORCEMENT · SEC SWEEP",
+  "headline": "S.E.C. Cross-Border Sweep Charges 26 Individuals and 8 Entities Over $110 Million One-Day Collapse, Subpoena-Altered Audits, and NDA-Free Self-Driving Truck IP",
+  "deck": "Four days after fining Nasdaq over microcap IPO gatekeeping, the Commission’s Cross-Border Task Force targeted 17 alleged ramp-and-dump traders, two U.S. underwriters, an audit firm that backdated workpapers after receiving a subpoena, and TuSimple’s successor CreateAI.",
+  "byline": "By The Wall Street & Markets Desk",
+  "dateline": "WASHINGTON",
+  "read_time_min": 5,
+  "layout_slot": "lead-right",
+  "financials": {
+    "amount_usd": 110000000,
+    "amount_display": "$110M+ Ostin 1-Day Crash (Hundreds of Millions Across 10-Stock Sweep)",
+    "fine_usd": null,
+    "fine_display": "Pending Litigation ($3.56M in Companion Settled Orders Across 4 Cases)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Civil SEC Enforcement Sweep (Litigated Complaints & Settled Orders)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 8, 2026 (Press Release 2026-125), the SEC's Cross-Border Task Force announced civil charges against 26 individuals and 8 entities across litigated ramp-and-dump, underwriter, and fake-adviser complaints (including Ostin Technology's >$110 million single-day collapse and 17 alleged manipulators across 10 U.S.-traded stocks) plus four companion settled actions totaling $3.56 million against Pacific Century Securities ($2.44M), CreateAI/TuSimple ($500K), Sangrix/Bit Origin ($400K), and audit firm WWC, P.C. ($220K). Litigated defendants are contesting allegations; settled orders carried no admission of findings.",
+    "street_equivalent": "Running coordinated social-media ramp-and-dump schemes across ten U.S.-listed microcaps, wiping out 94 percent of an issuer's market value in a single day, backdating audit workpapers two years later after receiving an SEC subpoena, and shipping autonomous-truck IP offshore without an NDA",
+    "street_sentence": "Litigated complaints remain pending in federal court seeking injunctions, disgorgement, and penalties; companion settled administrative orders resolved audit-record alteration ($220,000 combined) and NDA-free related-party IP sharing ($500,000) without admissions or criminal charges"
+  },
+  "sources": [
+    {
+      "title": "Press Release 2026-125: SEC Charges 26 Individuals and 8 Foreign and U.S.-Based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Administrative Proceeding 34-107076 (File No. 3-22800): SEC Institutes Settled Order as to Audit Firm WWC, P.C. and Its Managing Partner for Deficient Audit and for Alteration of Audit Records",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/enforcement-litigation/administrative-proceedings/34-107076-s",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Administrative Proceeding 34-107082 (File No. 3-22801): SEC Institutes Settled Order Against TuSimple Holdings Inc. (n/k/a CreateAI Holdings Inc.) for Reporting, Disclosure Controls and Procedures, and Proxy-Related Violations",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/enforcement-litigation/administrative-proceedings/34-107082-s",
+      "date": "2026-12-08"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "S.E.C. Chairman Paul S. Atkins, who established the agency's Cross-Border Task Force in September 2025. On Dec. 8, the Commission announced coordinated enforcement actions against 26 individuals and 8 entities spanning alleged ramp-and-dump rings, IPO underwriters, auditors, and public-company disclosures.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

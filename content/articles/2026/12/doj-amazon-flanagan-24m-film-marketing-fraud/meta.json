@@ -1,0 +1,58 @@
+{
+  "id": "fc-2026-108",
+  "slug": "doj-amazon-flanagan-24m-film-marketing-fraud",
+  "publish_date": "2026-12-09T06:05:00-05:00",
+  "edition_date": "2026-12-09",
+  "city": "Los Angeles",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Central District of California"
+  },
+  "category": "Corporate Embezzlement",
+  "agencies": [
+    "DOJ",
+    "FBI"
+  ],
+  "docket_number": null,
+  "legal_stage": "guilty_plea",
+  "template": "news",
+  "eyebrow": "CORPORATE EMBEZZLEMENT · FEDERAL GUILTY PLEA",
+  "headline": "Former Amazon Manager Kept Fake Film-Marketing Invoices Just Below Approval Limits for Six Years, Embezzling $24 Million for Gambling and Options Trading",
+  "deck": "Redondo Beach resident Brian Christopher Flanagan pleaded guilty in Los Angeles to wire fraud conspiracy after routing fictitious movie-promotion bills through co-conspirator shell firms and misleading JPMorgan Chase anti-money-laundering staff.",
+  "byline": "By The Courts & Corporate Desk",
+  "dateline": "LOS ANGELES",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": 24000000,
+    "amount_display": "~$24.0M Embezzled via Bogus Amazon Film-Marketing Invoices (2018–2024)",
+    "fine_usd": null,
+    "fine_display": "Pending Sentencing (Agreed to Full Restitution to Amazon)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Sentencing (Up to 20 Years Statutory Maximum)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 7, 2026, the U.S. Attorney's Office for the Central District of California announced that former Amazon marketing-expense approver Brian Christopher Flanagan (45, Redondo Beach) pleaded guilty to one count of conspiracy to commit wire fraud for embezzling roughly $24 million between 2018 and February 2024 via fake film-marketing invoices kept just below higher-level internal approval thresholds, spending the proceeds on living expenses, gambling, and options trading. He agreed to full restitution and faces up to 20 years in federal prison at sentencing.",
+    "street_equivalent": "Approving six years of fake movie-promotion invoices from shell companies you secretly control—each calibrated just under the dollar threshold that triggers a second signature—and burning $24 million on gambling and options trades",
+    "street_sentence": "Pleaded guilty in Los Angeles federal court to one count of conspiracy to commit wire fraud carrying a statutory maximum sentence of 20 years in federal prison, plus agreed full restitution to Amazon; sentencing remains pending"
+  },
+  "sources": [
+    {
+      "title": "Former Amazon Employee Pleads Guilty to Defrauding Company Out of $24 Million Through Fake Marketing Invoices",
+      "agency": "U.S. Attorney's Office, Central District of California (DOJ)",
+      "url": "https://www.justice.gov/usao-cdca/pr/former-amazon-employee-pleads-guilty-defrauding-company-out-24-million-fake-marketing",
+      "date": "2026-12-07"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The historic Culver Studios Mansion in Culver City, Los Angeles, home to Amazon MGM Studios. On Dec. 7, former Amazon marketing-expense approver Brian Christopher Flanagan pleaded guilty in Los Angeles federal court to a $24 million fake film-marketing invoice conspiracy.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
