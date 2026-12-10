@@ -1,0 +1,70 @@
+{
+  "id": "fc-2026-111",
+  "slug": "doj-sec-shishi-trade-group-deep-learning-ponzi",
+  "publish_date": "2026-12-10T06:03:00-05:00",
+  "edition_date": "2026-12-10",
+  "city": "New York",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of New York · Southern District of Florida"
+  },
+  "category": "Corporate & Securities",
+  "agencies": [
+    "DOJ",
+    "SEC"
+  ],
+  "docket_number": "No. 1:26-cv-28786 (S.D. Fla.) · SEC LR-26713 · S.D.N.Y. Indictment",
+  "legal_stage": "indicted",
+  "template": "news",
+  "eyebrow": "AI-WASHING & PONZI · S.D.N.Y. INDICTMENT & SEC COMPLAINT",
+  "headline": "20-Year-Old Miami “Trading Whiz Kid” Indicted Over Alleged $5 Million “Deep Learning” Forex Ponzi Started at Age 15",
+  "deck": "Manhattan federal prosecutors and the SEC allege that ShiShi Trade Group founder Hector Lopez-Agudelo plastered major brokerage logos onto fabricated monthly reports, never executed the promised algorithmic currency trades, and diverted at least $2 million for himself and his parents.",
+  "byline": "By The Courts & Wall Street Desk",
+  "dateline": "NEW YORK",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "financials": {
+    "amount_usd": 5000000,
+    "amount_display": "$5M+ Alleged Retail Investor Ponzi ($2M+ Allegedly Diverted)",
+    "fine_usd": null,
+    "fine_display": "Pending Trial (Disgorgement, Civil Penalties & Forfeiture Sought)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial (Two 20-Year Max Federal Counts; Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 9, 2026, the U.S. Attorney's Office for the Southern District of New York unsealed a two-count indictment charging 20-year-old Miami resident Hector Ignacio Lopez-Agudelo, founder of ShiShi Trade Group, with securities fraud and wire fraud in an alleged $5 million+ Ponzi scheme involving more than 70 retail investors, alongside a parallel SEC civil complaint (No. 1:26-cv-28786, S.D. Fla., LR-26713) alleging at least 80 investors and naming his parents Ernesto Lopez and Melva Agudelo as relief defendants over at least $2 million allegedly misappropriated.",
+    "street_equivalent": "Registering a Florida investment LLC at age 15, pitching more than 70 retail investors on proprietary 'deep learning' foreign-exchange algorithms, pasting major brokerage logos onto fictitious monthly profit reports, and allegedly diverting $2 million for personal spending and family accounts",
+    "street_sentence": "Pending federal prosecution in the Southern District of New York on securities fraud and wire fraud counts carrying up to 20 years each, plus a parallel SEC civil enforcement action in Miami; all charges remain allegations unless proven in court"
+  },
+  "sources": [
+    {
+      "title": "Fund Manager Charged With Defrauding Over 70 Investors",
+      "agency": "U.S. Attorney's Office, Southern District of New York (DOJ)",
+      "url": "https://www.justice.gov/usao-sdny/pr/fund-manager-charged-defrauding-over-70-investors",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Litigation Release No. 26713: SEC Charges Florida Resident with Operating Fraudulent Investment Scheme (SEC v. Agudelo, No. 1:26-cv-28786, S.D. Fla.)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26713",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Complaint: SEC v. Hector Ignacio Lopez Agudelo (No. 1:26-cv-28786, S.D. Fla.)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/files/litigation/complaints/2026/complaint26713.pdf",
+      "date": "2026-12-09"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Miami’s Brickell financial district along Biscayne Bay. On Dec. 9, Manhattan federal prosecutors and the SEC charged 20-year-old Miami resident Hector Lopez-Agudelo over an alleged $5 million “deep learning” foreign-exchange Ponzi operated through ShiShi Trade Group.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

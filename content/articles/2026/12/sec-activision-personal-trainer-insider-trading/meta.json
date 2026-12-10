@@ -1,0 +1,76 @@
+{
+  "id": "fc-2026-109",
+  "slug": "sec-activision-personal-trainer-insider-trading",
+  "publish_date": "2026-12-10T06:01:00-05:00",
+  "edition_date": "2026-12-10",
+  "city": "Los Angeles",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Central District of California"
+  },
+  "category": "Insider Trading",
+  "agencies": [
+    "SEC",
+    "FINRA"
+  ],
+  "docket_number": "No. 8:26-cv-3620 (C.D. Cal.) · SEC LR-26714 · Admin. Proc. Nos. 3-22803 & 3-22804",
+  "legal_stage": "civil_complaint",
+  "template": "news",
+  "eyebrow": "INSIDER TRADING · C.D. CAL. SEC COMPLAINT & SETTLED ORDERS",
+  "headline": "Activision Insider’s Spouse Tipped His Beverly Hills Trainer Between Sets; Three Friends Allegedly Turned $65,500 Into $2.78 Million",
+  "deck": "An SEC complaint alleges that a personal trainer’s tip about Microsoft’s $68.7 billion Activision takeover rippled to a Laguna Beach luxury-goods importer, his business partner, and her brother—who texted “news like this no one should know” before netting a 5,800 percent options return.",
+  "byline": "By The Courts & Wall Street Desk",
+  "dateline": "LOS ANGELES",
+  "read_time_min": 5,
+  "layout_slot": "lead-hero",
+  "financials": {
+    "amount_usd": 2786195,
+    "amount_display": "$2.78M Alleged Options Profits (+$5,929 Settled Trainer Stock Gain)",
+    "fine_usd": null,
+    "fine_display": "Pending Litigation ($18,864 Settled Disgorgement, Interest & Penalty From Spouse & Trainer)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Civil Enforcement Action (Disgorgement & Penalties Sought)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In Litigation Release No. 26714 (Dec. 9, 2026), the SEC filed a civil insider-trading complaint (No. 8:26-cv-3620, C.D. Cal., filed Dec. 8) against Andrew Nemeth, An Tu Le, and Chan Nhan Le alleging roughly $2.78 million in illicit profits from short-term out-of-the-money Activision Blizzard call options bought hours before Microsoft's Jan. 18, 2022 $68.7 billion takeover announcement, tracing the tip to an Activision insider's spouse (David Sanford) and Beverly Hills personal trainer (Jason Muirbrook), who settled parallel SEC cease-and-desist orders without admitting the findings.",
+    "street_equivalent": "Overhearing your spouse's confidential $68.7 billion merger work, urging your Beverly Hills personal trainer between twice-weekly workouts to buy the stock quickly, and watching the tip cascade to three downstream traders who allegedly turn $65,517 in expiring call options into $2.78 million over a holiday weekend",
+    "street_sentence": "Civil SEC enforcement complaint seeking injunctions, disgorgement, and Exchange Act Section 21A penalties remains pending against Nemeth, An Le, and Nhan Le; Sanford and Muirbrook resolved parallel administrative orders without admission via an $11,858 penalty and $7,006 in disgorgement and interest (zero penalty for cooperating)"
+  },
+  "sources": [
+    {
+      "title": "Litigation Release No. 26714: SEC Charges Three Individuals with Insider Trading in Advance of Activision Blizzard, Inc. Acquisition",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26714",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Complaint: SEC v. Andrew Nemeth, An Tu Le, and Chan Nhan Le (No. 8:26-cv-3620, C.D. Cal.)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/files/litigation/complaints/2026/comp26714.pdf",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "Cease-and-Desist Order: In the Matter of David Sanford (Release No. 34-107107, File No. 3-22803)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/files/litigation/admin/2026/34-107107.pdf",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Cease-and-Desist Order: In the Matter of Jason Muirbrook (Release No. 34-107108, File No. 3-22804)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/files/litigation/admin/2026/34-107108.pdf",
+      "date": "2026-12-09"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The entrance to Blizzard Entertainment’s campus in Irvine, California, where an Activision finance officer worked late during the week of Jan. 10, 2022 before Microsoft announced its $68.7 billion acquisition. On Dec. 9, the SEC charged three California traders over an alleged $2.78 million options windfall traced to a Beverly Hills gym tip.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

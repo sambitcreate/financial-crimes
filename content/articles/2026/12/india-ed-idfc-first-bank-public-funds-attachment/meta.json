@@ -1,0 +1,69 @@
+{
+  "id": "fc-2026-110",
+  "slug": "india-ed-idfc-first-bank-public-funds-attachment",
+  "publish_date": "2026-12-10T06:02:00-05:00",
+  "edition_date": "2026-12-10",
+  "city": "Chandigarh",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Directorate of Enforcement (ED), Chandigarh Zonal Office-II · Special Court (PMLA), Panchkula"
+  },
+  "category": "India & Asia",
+  "agencies": [
+    "ED",
+    "CBI",
+    "Haryana Police"
+  ],
+  "docket_number": "ED Chandigarh PMLA s. 5(1) Provisional Attachment (Dec. 9, 2026) · PAO No. 04/2026",
+  "legal_stage": "interim_order",
+  "template": "news",
+  "eyebrow": "INDIA & SOUTH ASIA · PUBLIC BANKING EMBEZZLEMENT PROBE",
+  "headline": "₹645 Crore Missing From Haryana Government Bank Accounts, ₹422 Crore Routed Through Jewellers: India’s E.D. Attaches Another ₹184.43 Crore",
+  "deck": "Enforcement Directorate investigators in Chandigarh raised total frozen and attached assets to ₹411 crore in the IDFC FIRST Bank public-funds probe, as a parallel CBI chargesheet names six IAS officers.",
+  "byline": "By The South Asia Bureau",
+  "dateline": "CHANDIGARH",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 9, ED Chandigarh Zonal Office-II provisionally attached ₹184.43 crore (~$21.7M) in movable and immovable properties under PMLA Section 5(1).",
+      "ago": "Dec 9"
+    },
+    {
+      "text": "Cumulative assets attached, seized, or frozen in the ₹645 crore Haryana and Chandigarh public-funds probe now stand at roughly ₹411 crore (~$48.2M).",
+      "ago": "Dec 9"
+    }
+  ],
+  "financials": {
+    "amount_usd": 75700000,
+    "amount_display": "₹645 Crore (~$75.7M) Alleged Public-Funds Embezzlement",
+    "fine_usd": null,
+    "fine_display": "₹411 Crore (~$48.2M) Attached, Seized & Frozen (₹184.43 Cr New PAO)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial (5 Arrested; 14 Named in ED Complaint; 6 IAS Officers in CBI Chargesheet)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In a Dec. 9, 2026 press release, India's Directorate of Enforcement (Chandigarh Zonal Office-II) announced a PMLA Section 5(1) provisional attachment of movable and immovable properties worth approximately ₹184.43 crore (~$21.7M) in its investigation into the alleged embezzlement of ₹645 crore (~$75.7M) of Government of Haryana, Chandigarh Municipal Corporation, and other public funds held at IDFC FIRST Bank (Sector-32, Chandigarh) and AU Small Finance Bank. Total attached, seized, and frozen assets now reach roughly ₹411 crore, with five arrests, an ED prosecution complaint against 14 accused, and a CBI chargesheet naming six IAS officers.",
+    "street_equivalent": "Siphoning ₹645 crore out of state development and municipal bank accounts, allegedly washing ₹422 crore through five jewellery firms disguised as routine bullion and retail trades, and leaving investigators to chase ₹411 crore across real estate and bank freezes while six civil servants face a CBI chargesheet",
+    "street_sentence": "Provisional PMLA attachment under Section 5(1) pending Adjudicating Authority confirmation and trial before the Special Court (PMLA) in Panchkula; all allegations against the named individuals and entities remain untested in court"
+  },
+  "sources": [
+    {
+      "title": "Press Release (09.12.2026): ED Chandigarh provisionally attaches properties worth ₹184.43 Crore in ₹645 Crore IDFC FIRST Bank public funds embezzlement case",
+      "agency": "Directorate of Enforcement, Government of India (ED)",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/4db4febf-3917-44c9-aa29-4adfb0de81ed_Press%20Release-IDFC_8.pdf",
+      "date": "2026-12-09"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "Le Corbusier’s Secretariat Building at the Chandigarh Capitol Complex, administrative heart of the Government of Haryana. On Dec. 9, the Enforcement Directorate provisionally attached ₹184.43 crore in properties in a ₹645 crore embezzlement probe involving state and municipal bank accounts.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

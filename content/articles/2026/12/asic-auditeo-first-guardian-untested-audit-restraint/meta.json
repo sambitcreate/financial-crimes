@@ -1,0 +1,63 @@
+{
+  "id": "fc-2026-112",
+  "slug": "asic-auditeo-first-guardian-untested-audit-restraint",
+  "publish_date": "2026-12-10T06:04:00-05:00",
+  "edition_date": "2026-12-10",
+  "city": "Melbourne",
+  "edition": "asia-pacific",
+  "jurisdiction": {
+    "country_iso": "AU",
+    "venue": "Federal Court of Australia, Victoria Registry (Melbourne)"
+  },
+  "category": "Asia-Pacific",
+  "agencies": [
+    "ASIC"
+  ],
+  "docket_number": "No. VID840/2026 (Fed. Ct. Aust.) · Justice Moshinsky Order (Dec. 8, 2026) · ASIC 26-175MR",
+  "legal_stage": "interim_order",
+  "template": "news",
+  "eyebrow": "AUSTRALIA · FEDERAL COURT AUDIT RESTRAINT",
+  "headline": "A$170 Million Untested, FY2021 Audit Files Missing, and the Wrong Compliance Plan Checked: First Guardian Auditors Step Back Under Court Order",
+  "deck": "Auditeo Australia and two registered auditors gave Federal Court undertakings without admitting liability not to audit registered investment schemes until trial, after ASIC alleged unqualified sign-offs preceded a collapse exposing 6,000 Australians to up to A$446 million in losses.",
+  "byline": "By The Asia-Pacific Bureau",
+  "dateline": "MELBOURNE",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": 289000000,
+    "amount_display": "A$446M (~$289M) Estimated Fund Collapse Exposure (A$170M Untested in FY23)",
+    "fine_usd": null,
+    "fine_display": "Pending Civil Penalty Trial (Interim Court Audit Undertakings Entered)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Civil Penalty Proceeding (Corporations Act s. 1308(5); No Admission of Liability)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 8, 2026, Justice Moshinsky of the Federal Court of Australia in Melbourne (No. VID840/2026) entered consent orders noting formal court undertakings—given without admission of liability—by Auditeo Australia Pty Ltd and auditors Ajm Didarul Islam Khan and Brian Robert Taylor not to conduct audits of registered managed investment schemes, responsible entities, or scheme compliance plans pending trial in ASIC's civil penalty suit (26-175MR) over alleged audit failures prior to the A$446 million (~$289M) collapse of the First Guardian Master Fund.",
+    "street_equivalent": "Issuing unqualified audit sign-offs on a retirement-exposed managed fund when ASIC alleges the FY2021 audit files show no financial audit was performed, A$137 million of reported assets went untested in FY2022, A$170 million went untested in FY2023, and the compliance review checked the wrong compliance plan",
+    "street_sentence": "Interim court-accepted restraint undertakings entered without admission of liability pending trial on ASIC's civil penalty claims under Corporations Act s. 1308(5); the defendants may apply to vary or withdraw the undertakings on 14 to 28 days' written notice"
+  },
+  "sources": [
+    {
+      "title": "Federal Court of Australia Order (Justice Moshinsky, Dec. 8, 2026): ASIC v. Auditeo Australia Pty Ltd & Ors (No. VID840/2026)",
+      "agency": "Federal Court of Australia / ASIC",
+      "url": "https://download.asic.gov.au/media/vc4l3vdi/26-175-federal-court-order-asic-v-auditeo-20261208.pdf",
+      "date": "2026-12-08"
+    },
+    {
+      "title": "26-175MR: ASIC sues Auditeo and auditors over alleged First Guardian audit failures",
+      "agency": "Australian Securities and Investments Commission (ASIC)",
+      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-175mr-asic-sues-auditeo-and-auditors-over-alleged-first-guardian-audit-failures",
+      "date": "2026-12-08"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Melbourne’s William Street legal precinct, home to the Federal Court of Australia’s Owen Dixon Commonwealth Law Courts Building. On Dec. 8, Justice Moshinsky accepted interim undertakings barring Auditeo Australia and two auditors from auditing registered schemes pending trial.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

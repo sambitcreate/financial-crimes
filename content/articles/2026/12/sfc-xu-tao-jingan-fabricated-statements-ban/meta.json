@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-113",
+  "slug": "sfc-xu-tao-jingan-fabricated-statements-ban",
+  "publish_date": "2026-12-10T06:05:00-05:00",
+  "edition_date": "2026-12-10",
+  "city": "Hong Kong",
+  "edition": "asia-pacific",
+  "jurisdiction": {
+    "country_iso": "HK",
+    "venue": "Securities and Futures Commission (SFC), Hong Kong"
+  },
+  "category": "Securities & Advisory",
+  "agencies": [
+    "SFC"
+  ],
+  "docket_number": "SFC Press Release 26PR210 (Dec. 9, 2026)",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "HONG KONG · SFC DISCIPLINARY ORDER",
+  "headline": "424 Secret Personal Trades, 14 Months of Fabricated Brokerage Statements — and a 21-Month Timeout With HK$0 in Fines",
+  "deck": "Hong Kong’s Securities and Futures Commission found that former Jingan Asset Management representative Xu Tao traded restricted stocks 315 times and handed compliance forged statements showing just 10 fictitious trades, yet imposed no monetary penalty.",
+  "byline": "By The Asia-Pacific & Markets Desk",
+  "dateline": "HONG KONG",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "424 Secret Trades (315 Restricted-List) & 14 Fabricated Monthly Statements",
+    "fine_usd": 0,
+    "fine_display": "HK$0 Fine (21-Month Industry Ban Until Sept. 7, 2028)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Administrative SFC Prohibition Order)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 87,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-10T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 46,
+      "no_admission": 15,
+      "accountability_gap": 26
+    },
+    "rationale": "Despite finding 424 concealed personal trades—315 in employer-prohibited securities—plus 14 months of fabricated brokerage statements showing only 10 imaginary trades and two false interest declarations, Hong Kong's SFC imposed HK$0 in monetary penalties, zero criminal referral or custody, no formal guilt admission, and a 21-month licensing pause ending Sept. 7, 2028."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In Press Release 26PR210 (Dec. 9, 2026), Hong Kong's Securities and Futures Commission prohibited Xu Tao, a former Type 4 and Type 9 licensed representative of Jingan Asset Management (Hong Kong) Company Limited, from re-entering the industry for 21 months (Dec. 8, 2026 to Sept. 7, 2028) after finding he executed 424 unauthorized personal trades in an external account—315 in restricted securities—procured 14 months of fabricated monthly statements showing only 10 fictitious trades, and submitted two inconsistent interest declarations, imposing HK$0 in monetary fines and zero prison time.",
+    "street_equivalent": "Making 424 hidden personal trades at a licensed asset manager—315 on your own employer's prohibited list—commissioning 14 consecutive months of forged brokerage statements that replace 424 real trades with 10 imaginary ones, and closing the regulatory file with a 21-month sabbatical and a HK$0 bill",
+    "street_sentence": "Resolved administratively via a 21-month SFC prohibition order (Dec. 8, 2026 to Sept. 7, 2028) with HK$0 in monetary fines and zero custody after crediting Xu's cooperation and clean prior disciplinary record"
+  },
+  "sources": [
+    {
+      "title": "SFC bans Xu Tao for 21 months (Press Release 26PR210)",
+      "agency": "Securities and Futures Commission (Hong Kong)",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR210",
+      "date": "2026-12-09"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The Bank of China Tower rising above Central, Hong Kong’s asset-management hub. On Dec. 9, the Securities and Futures Commission banned former Jingan Asset Management representative Xu Tao for 21 months with HK$0 in fines over 424 hidden trades and 14 months of fabricated compliance statements.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

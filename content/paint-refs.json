@@ -31,6 +31,22 @@
     "toySubtext": "306-DAY WAIT · ASIC SUIT",
     "alt": "Impressionist oil study of the domed Supreme Court of Victoria in Melbourne, accompanying coverage of ASIC's civil penalty lawsuit alleging complaints-handling breaches by AIG Australia Limited."
   },
+  "asic-auditeo-first-guardian-untested-audit-restraint": {
+    "refImage": "/paint-refs/asic-auditeo-first-guardian-untested-audit-restraint.jpg",
+    "subject": "William Street Legal Precinct, Melbourne",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:William_Street_Melbourne.jpg",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.52
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "redaction",
+    "toyText": "A$170M UNTESTED",
+    "toySubtext": "INTERIM AUDIT RESTRAINT",
+    "alt": "Impressionist oil painting of Melbourne's William Street legal precinct near the Federal Court of Australia, illustrating interim court undertakings barring Auditeo Australia and two auditors from auditing registered schemes pending trial."
+  },
   "asic-berndale-stavro-damore-appeal-refused": {
     "refImage": "/paint-refs/asic-berndale-stavro-damore-appeal-refused.jpg",
     "subject": "Collins Street financial district, Melbourne",
@@ -591,6 +607,22 @@
     "toySubtext": "GUILTY PLEA · HONOLULU",
     "alt": "Impressionist oil painting of the Prince Jonah Kuhio Kalanianaole Federal Building and U.S. Courthouse in Honolulu, Hawaii, where defense contractor Robert Manning pleaded guilty to Air Force IT contract bribery and bid rigging."
   },
+  "doj-sec-shishi-trade-group-deep-learning-ponzi": {
+    "refImage": "/paint-refs/doj-sec-shishi-trade-group-deep-learning-ponzi.jpg",
+    "subject": "Brickell Financial Skyline, Miami",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brickell_skyline_2012.jpg",
+    "sourceLicense": "Public Domain",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.49,
+      "v": 0.46
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "crash-line",
+    "toyText": "$5M ALGO ALLEGED",
+    "toySubtext": "INDICTED · PENDING TRIAL",
+    "alt": "Impressionist oil painting of Miami's Brickell financial district skyline across Biscayne Bay, illustrating parallel S.D.N.Y. indictment and SEC civil charges over the alleged $5 million ShiShi Trade Group scheme."
+  },
   "doj-sec-uncle-nearest-whiskey-fraud-indictment": {
     "refImage": "/paint-refs/doj-sec-uncle-nearest-whiskey-fraud-indictment.jpg",
     "subject": "Copper Whiskey Pot Still at Nearest Green Distillery, Shelbyville, Tennessee",
@@ -1007,6 +1039,22 @@
     "toySubtext": "1,198 KG PROBE · ALLEGED",
     "alt": "Impressionist oil still life of gold bangles, illustrating India’s Directorate of Enforcement PMLA investigation into an alleged 1,198-kilogram duty-free gold diversion in Chennai, Rajkot, and Kolkata."
   },
+  "india-ed-idfc-first-bank-public-funds-attachment": {
+    "refImage": "/paint-refs/india-ed-idfc-first-bank-public-funds-attachment.jpg",
+    "subject": "Secretariat Building, Chandigarh Capitol Complex",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chandigarh_Capitol_Complex_-_Le_Corbusier_-_Secretariat_front_elevation.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.56,
+      "v": 0.48
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "coins",
+    "toyText": "₹411 CR ATTACHED",
+    "toySubtext": "PMLA INTERIM ORDER",
+    "alt": "Impressionist oil painting of Le Corbusier's Secretariat Building in Chandigarh, illustrating the Enforcement Directorate's ₹184.43 crore provisional PMLA attachment in the ₹645 crore Haryana public-funds probe."
+  },
   "india-ed-karaikal-hotel-france-hawala-attachment": {
     "refImage": "/paint-refs/india-ed-karaikal-hotel-france-hawala-attachment.jpg",
     "subject": "High Court of Judicature at Madras, Chennai",
@@ -1311,6 +1359,22 @@
     "toySubtext": "NO ADMISSION · 0 PRISON",
     "alt": "Impressionist oil painting of a 1923 German Weimar Republic 10-billion-mark Reichsbanknote, illustrating S.E.C. final consent judgments in a $3.85 million historical bond case settled without admission."
   },
+  "sec-activision-personal-trainer-insider-trading": {
+    "refImage": "/paint-refs/sec-activision-personal-trainer-insider-trading.jpg",
+    "subject": "Blizzard Entertainment Campus, Irvine, California",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BlizzardIrvine.jpg",
+    "sourceLicense": "Public Domain",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.49,
+      "v": 0.46
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "envelopes",
+    "toyText": "$2.78M GYM TIP",
+    "toySubtext": "SEC CIVIL COMPLAINT",
+    "alt": "Impressionist oil painting of Blizzard Entertainment's campus entrance in Irvine, California, illustrating an SEC civil insider-trading complaint over $2.78 million in alleged pre-merger Activision options profits."
+  },
   "sec-alex-mashinsky-celsius-final-judgment": {
     "refImage": "/paint-refs/sec-alex-mashinsky-celsius-final-judgment.jpg",
     "subject": "Alexander “Alex” Mashinsky, former C.E.O. and founder of Celsius Network Limited",
@@ -1582,6 +1646,22 @@
     "toyText": "HK$1B+ OFF BOOKS",
     "toySubtext": "SFC CIVIL SUIT · PENDING",
     "alt": "Impressionist oil painting of Exchange Square in Central, Hong Kong, illustrating the SFC's civil proceedings against former directors and officers of Victory City International Holdings Limited over alleged undisclosed borrowings."
+  },
+  "sfc-xu-tao-jingan-fabricated-statements-ban": {
+    "refImage": "/paint-refs/sfc-xu-tao-jingan-fabricated-statements-ban.jpg",
+    "subject": "Bank of China Tower, Central, Hong Kong",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bank_of_China_Tower_(Hong_Kong).jpg",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.52,
+      "v": 0.46
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "stamp",
+    "toyText": "HK$0 FINE · 21 MOS",
+    "toySubtext": "424 TRADES · 0 PRISON",
+    "alt": "Impressionist oil painting of the Bank of China Tower in Central, Hong Kong, illustrating the SFC's 21-month prohibition order and HK$0 fine against former Jingan Asset Management representative Xu Tao."
   },
   "sfo-guralp-systems-bribery-dpa-enforcement": {
     "refImage": "/paint-refs/sfo-guralp-systems-bribery-dpa-enforcement.jpg",
