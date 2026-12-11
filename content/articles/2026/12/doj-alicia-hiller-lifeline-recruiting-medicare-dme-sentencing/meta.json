@@ -1,0 +1,75 @@
+{
+  "id": "fc-2026-117",
+  "slug": "doj-alicia-hiller-lifeline-recruiting-medicare-dme-sentencing",
+  "publish_date": "2026-12-11T06:04:00-05:00",
+  "edition_date": "2026-12-11",
+  "city": "West Palm Beach",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of Florida, West Palm Beach"
+  },
+  "category": "Healthcare & Pharma",
+  "agencies": [
+    "DOJ National Fraud Enforcement Division",
+    "HHS-OIG"
+  ],
+  "docket_number": "No. 9:24-cr-80079-RLR (S.D. Fla.) · DOJ Press Release 26-1471",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "HEALTH CARE FRAUD · S.D. FLA. SENTENCING",
+  "headline": "Medical Staffing Owner Supplied Replacement Doctors After Others Resigned Over Fake Medicare Orders — and Got Six Months for an $11.5 Million Scheme",
+  "deck": "Alicia Hiller, owner of Boca Raton locum tenens firm Lifeline Recruiting, pleaded guilty to facilitating roughly 14,000 medically unnecessary durable medical equipment orders that cost Medicare $11.47 million, drawing 6 months in prison and $603,692 in forfeiture.",
+  "byline": "By The Courts & Healthcare Desk",
+  "dateline": "WEST PALM BEACH",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": 11470148,
+    "amount_display": "$11.47M Improper Medicare Payouts (~14,000 Fraudulent DME Orders)",
+    "fine_usd": 12073840,
+    "fine_display": "$11.47M Medicare Restitution + $603,692 Forfeiture",
+    "fine_ratio_pct": 105.3,
+    "prison_months": 6,
+    "prison_display": "6 Months Federal Prison ($1.91M Billed Per Month of Custody)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 29,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-11T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 6,
+      "no_admission": 0,
+      "accountability_gap": 23
+    },
+    "rationale": "Despite ordering $11,470,148 in Medicare restitution and $603,692 in forfeiture (105.3% of improper payouts) following Alicia Hiller's guilty plea, the court imposed just 6 months in prison for facilitating roughly 14,000 fraudulent durable medical equipment orders after clinicians resigned warning her—roughly $1.91 million in Medicare losses per month of custody."
+  },
+  "street_crime_compare": {
+    "exec_summary": "Announced Dec. 10, 2026 (sentenced Dec. 9), Florida medical staffing owner Alicia Hiller, 48, of Pompano Beach (president of Boca Raton-based Lifeline Recruiting, Inc.) was sentenced to 6 months in prison, $603,692 in forfeiture, and $11,470,148 in restitution to the Medicare trust fund after pleading guilty in March 2025 to health care fraud conspiracy. Even after contracted medical practitioners resigned and warned Hiller that California marketer Consults Direct's pre-prepared durable medical equipment (DME) orders did not match patient recordings and lacked medical necessity, she kept supplying compliant practitioners who signed roughly 14,000 fraudulent orders.",
+    "street_equivalent": "Running a staffing agency that replaces every ethical clinician who quits in protest with fresh signers willing to rubber-stamp 14,000 bogus Medicare equipment prescriptions worth $11.47 million, and drawing 180 days in custody—about 1.3 days behind bars per $100,000 billed",
+    "street_sentence": "6 months in federal prison plus $603,692 in forfeiture and $11,470,148 in Medicare restitution; two DME supply company owners in the broader scheme received 30 and 42 months in the Middle District of Florida"
+  },
+  "sources": [
+    {
+      "title": "Owner of Medical Staffing Company Sentenced to 6 Months in Prison for Facilitating an $11M Health Care Fraud Scheme (Press Release 26-1471)",
+      "agency": "U.S. Department of Justice (Office of Public Affairs)",
+      "url": "https://www.justice.gov/opa/pr/owner-medical-staffing-company-sentenced-6-months-prison-facilitating-11m-health-care-fraud",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Indictment: United States v. Alicia Hiller (No. 9:24-cr-80079-RLR, S.D. Fla.)",
+      "agency": "U.S. Department of Justice (Criminal Division, Fraud Section)",
+      "url": "https://www.justice.gov/fraud/media/1359826/dl?inline",
+      "date": "2024-07-10"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "The Intracoastal Waterway and skyline of Boca Raton, Florida, where Alicia Hiller operated medical staffing firm Lifeline Recruiting, Inc. On Dec. 10, the Justice Department announced her six-month prison sentence over an $11.47 million Medicare durable medical equipment fraud scheme.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

@@ -367,6 +367,22 @@
     "toySubtext": "15 YRS · $7.3M/DAY",
     "alt": "Impressionist oil portrait of Terraform Labs co-founder Do Kwon, who was sentenced to 15 years in federal prison following the $40 billion TerraUSD and LUNA collapse."
   },
+  "doj-alicia-hiller-lifeline-recruiting-medicare-dme-sentencing": {
+    "refImage": "/paint-refs/doj-alicia-hiller-lifeline-recruiting-medicare-dme-sentencing.jpg",
+    "subject": "Intracoastal Waterway and skyline of Boca Raton, Florida",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DowntownBocaRaton.JPG",
+    "sourceLicense": "Public Domain",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.54,
+      "v": 0.52
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "stamp",
+    "toyText": "6 MOS FOR $11.5M",
+    "toySubtext": "14,000 FALSE DME ORDERS",
+    "alt": "Impressionist oil painting of the Intracoastal Waterway and skyline in Boca Raton, Florida, where Lifeline Recruiting owner Alicia Hiller operated prior to her six-month Medicare fraud sentence."
+  },
   "doj-amazon-flanagan-24m-film-marketing-fraud": {
     "refImage": "/paint-refs/doj-amazon-flanagan-24m-film-marketing-fraud.jpg",
     "subject": "The Culver Studios Mansion in Culver City, Home of Amazon MGM Studios",
@@ -446,6 +462,22 @@
     "toyText": "14 INDICTED",
     "toySubtext": "$370M ALLEGED · N.D. TEX.",
     "alt": "Impressionist oil painting of the carved limestone entrance of the historic 1920 Federal Reserve Bank building in Dallas, accompanying coverage of a 14-defendant federal bank-account-takeover indictment."
+  },
+  "doj-dana-williamson-california-chief-of-staff-sentenced": {
+    "refImage": "/paint-refs/doj-dana-williamson-california-chief-of-staff-sentenced.jpg",
+    "subject": "California State Capitol in Sacramento",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sacramento,-California---State-Capitol.jpg",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.5,
+      "v": 0.46
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "gavel-ripple",
+    "toyText": "24 MONTHS PRISON",
+    "toySubtext": "$729.5K RESTITUTION",
+    "alt": "Impressionist oil painting of the California State Capitol in Sacramento, illustrating the federal sentencing of former statehouse chief of staff Dana Williamson to two years in prison."
   },
   "doj-emylee-thai-apollo-mdx-medicare-fugitive": {
     "refImage": "/paint-refs/doj-emylee-thai-apollo-mdx-medicare-fugitive.jpg",
@@ -558,6 +590,22 @@
     "toyText": "$53M NO ADMISSION",
     "toySubtext": "0 EXECS CHARGED · 0 DAYS",
     "alt": "Impressionist oil painting of the Karl Storz headquarters in Tuttlingen, Germany, illustrating the U.S. subsidiary's $53 million False Claims Act civil settlement reached without a determination of liability."
+  },
+  "doj-kodiak-gas-services-cartel-payments-declination": {
+    "refImage": "/paint-refs/doj-kodiak-gas-services-cartel-payments-declination.jpg",
+    "subject": "Downtown Houston energy-corridor skyline at night",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Houston_Skyline_Night.JPG",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.48
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "stamp",
+    "toyText": "DECLINED BY D.O.J.",
+    "toySubtext": "$2.4M FORFEIT · $0 FINE",
+    "alt": "Impressionist oil painting of the downtown Houston skyline at night, illustrating the Justice Department's corporate enforcement declination and $2.4 million forfeiture agreement with Houston-based Kodiak Gas Services."
   },
   "doj-profit-connect-kovar-ai-crypto-ponzi": {
     "refImage": "/paint-refs/doj-profit-connect-kovar-ai-crypto-ponzi.jpg",
@@ -1119,6 +1167,22 @@
     "toySubtext": "PMLA PROBE · ALLEGED",
     "alt": "Impressionist oil study of historic Bahu Fort in Jammu, accompanying coverage of India's Directorate of Enforcement PMLA raids into an alleged ₹70 crore-plus investment scheme."
   },
+  "india-ed-suraksha-arc-yes-bank-circular-margin-attachment": {
+    "refImage": "/paint-refs/india-ed-suraksha-arc-yes-bank-circular-margin-attachment.jpg",
+    "subject": "Rana Kapoor, former Managing Director & CEO of YES Bank",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rana_Kapoor,_CEO_of_Yes_bank,_at_the_World_Economic_Forum_on_India_2012.jpg",
+    "sourceLicense": "CC BY-SA 2.0",
+    "isPortrait": true,
+    "focalPoint": {
+      "u": 0.5,
+      "v": 0.22
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "coins",
+    "toyText": "₹1,414 CR ATTACHED",
+    "toySubtext": "PMLA PROBE · ALLEGED",
+    "alt": "Impressionist oil portrait of former YES Bank chief executive Rana Kapoor, illustrating India's Enforcement Directorate provisional attachment of ₹1,413.94 crore in the Suraksha ARC stressed-loan investigation."
+  },
   "india-ed-vatika-group-double-sold-plots-attachment": {
     "refImage": "/paint-refs/india-ed-vatika-group-double-sold-plots-attachment.jpg",
     "subject": "Gurugram commercial and residential skyline, Haryana",
@@ -1518,6 +1582,22 @@
     "toyText": "100% IN 21 DAYS",
     "toySubtext": "$13.88M DEFAULT · 0 DAYS",
     "alt": "Impressionist oil painting of the Bob Casey United States Courthouse in Houston, Texas, where a federal judge entered a $13.88 million civil default judgment in SEC v. Nathan Fuller."
+  },
+  "sec-off-channel-communications-safe-harbor-proposal": {
+    "refImage": "/paint-refs/sec-off-channel-communications-safe-harbor-proposal.jpg",
+    "subject": "Paul S. Atkins, Chairman of the U.S. Securities and Exchange Commission",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SEC_Paul_Atkins.jpg",
+    "sourceLicense": "Public Domain",
+    "isPortrait": true,
+    "focalPoint": {
+      "u": 0.46,
+      "v": 0.39
+    },
+    "paletteMood": "monochrome-noir",
+    "toyKind": "redaction",
+    "toyText": "TEXT SAFE HARBOR",
+    "toySubtext": "SEC PROPOSAL · 60-DAY RULE",
+    "alt": "Monochrome chiaroscuro oil portrait of U.S. Securities and Exchange Commission Chairman Paul S. Atkins, illustrating the agency's Dec. 10 proposed recordkeeping safe harbor for off-channel communications."
   },
   "sec-par-funding-vagnozzi-tierney-final-judgments": {
     "refImage": "/paint-refs/sec-par-funding-vagnozzi-tierney-final-judgments.jpg",

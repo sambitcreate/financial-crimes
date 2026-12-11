@@ -1,0 +1,77 @@
+{
+  "id": "fc-2026-114",
+  "slug": "doj-kodiak-gas-services-cartel-payments-declination",
+  "publish_date": "2026-12-11T06:01:00-05:00",
+  "edition_date": "2026-12-11",
+  "city": "Houston",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. Department of Justice (National Security Division & Criminal Division)"
+  },
+  "category": "Corporate & Sanctions",
+  "agencies": [
+    "DOJ NSD",
+    "DOJ Criminal Division",
+    "HSI",
+    "OFAC"
+  ],
+  "docket_number": "DOJ Press Release 26-1470 · CEP Part I Declination Letter (Dec. 6, 2026)",
+  "legal_stage": "settlement",
+  "template": "news",
+  "eyebrow": "CORPORATE ENFORCEMENT · DOJ CEP DECLINATION",
+  "headline": "Kodiak Gas Services Paid a Terrorist Cartel, Kept Doing Its Buyer’s Accounting for More Cartel Payments, and Got a D.O.J. Declination",
+  "deck": "Justice Department prosecutors found that a Houston gas-compression firm violated anti-terrorism, sanctions, and FCPA accounting laws in Mexico — then declined to prosecute in exchange for a $2.4 million revenue forfeiture and zero criminal fine.",
+  "byline": "By The Washington & Corporate Desk",
+  "dateline": "HOUSTON",
+  "read_time_min": 5,
+  "layout_slot": "lead-hero",
+  "financials": {
+    "amount_usd": 2400016,
+    "amount_display": "$2.40M Tamaulipas Revenue (~$50K Cartel & ~$21K Police Payments)",
+    "fine_usd": 2400016,
+    "fine_display": "$2.40M Forfeiture ($0 Criminal Fine; Parallel OFAC Penalty Pending)",
+    "fine_ratio_pct": 100.0,
+    "prison_months": 0,
+    "prison_display": "0 Days (Corporate Declination; 0 Individuals Charged to Date)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 46,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-11T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 16,
+      "no_admission": 0,
+      "accountability_gap": 30
+    },
+    "rationale": "Although Kodiak Gas Services consented to DOJ factual findings of Antiterrorism Act, IEEPA sanctions, and FCPA books-and-records violations—including three months of post-sale accounting services for its successor's continued cartel payments—prosecutors declined criminal charges in exchange for a 100% forfeiture of $2,400,016 in Tamaulipas revenue, $0 criminal fine, and zero individual charges to date."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In a Dec. 10, 2026 announcement and Dec. 6 Corporate Enforcement Policy (CEP) Part I declination letter signed Dec. 7 by CEO Robert McKee, the DOJ National Security Division and Criminal Division declined to prosecute Houston-based publicly traded Kodiak Gas Services, Inc. over ~$50,000 in monthly payments to a Designated Terrorist Cartel in Tamaulipas, Mexico, ~$21,000 in bribes to Mexican police and transit officials, false FCPA entries in SEC-filed financial statements, and three months of post-sale accounting services for the buyer's continued cartel payments, resolving the matter via a $2,400,016 revenue forfeiture ($0 criminal fine) and zero individual prosecutions announced.",
+    "street_equivalent": "Buying a cross-border business without due diligence, continuing monthly cash payoffs disguised as union dues after the recipient is designated a Foreign Terrorist Organization, selling the unit to buyers you know will keep paying, staying on to do their bookkeeping for three more months, and closing the criminal file by handing back eight months of regional revenue",
+    "street_sentence": "Resolved via a DOJ CEP Part I declination letter requiring $2,400,016 in revenue forfeiture ($0 criminal fine), ongoing cooperation, and an anticipated parallel OFAC civil monetary penalty, with no corporate prosecution and no individual charges announced"
+  },
+  "sources": [
+    {
+      "title": "Justice Department Announces Resolution of Investigation into Houston-Based Kodiak Gas Services Following Voluntary Self-Disclosure of Payments to Designated Terrorist Cartel and Local Officials",
+      "agency": "U.S. Department of Justice (Office of Public Affairs)",
+      "url": "https://www.justice.gov/opa/pr/justice-department-announces-resolution-investigation-houston-based-kodiak-gas-services",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "CEP Part I Declination Letter Agreement: Re: Kodiak Gas Services, Inc. (Signed Dec. 6–7, 2026)",
+      "agency": "U.S. Department of Justice (National Security Division & Criminal Division)",
+      "url": "https://www.justice.gov/criminal/media/1476766/dl?inline",
+      "date": "2026-12-06"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "Downtown Houston’s energy-corridor skyline at dusk. On Dec. 10, the Justice Department announced a Corporate Enforcement Policy declination for Houston-based Kodiak Gas Services requiring $2,400,016 in revenue forfeiture and zero criminal fine over Mexican cartel and police payments.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

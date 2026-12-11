@@ -1,0 +1,69 @@
+{
+  "id": "fc-2026-118",
+  "slug": "sec-off-channel-communications-safe-harbor-proposal",
+  "publish_date": "2026-12-11T06:05:00-05:00",
+  "edition_date": "2026-12-11",
+  "city": "Washington",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. Securities and Exchange Commission (SEC), Washington, D.C."
+  },
+  "category": "Opinion",
+  "agencies": [
+    "SEC"
+  ],
+  "docket_number": "SEC Release No. 2026-127 · Proposed Rule 34-107098 (Dec. 10, 2026)",
+  "legal_stage": "interim_order",
+  "template": "opinion",
+  "eyebrow": "OPINION",
+  "headline": "Wall Street Paid Billions Over Secret WhatsApp Chats. Now the S.E.C. Proposes a Safe Harbor — Provided Firms Keep Good Records of Their Policy",
+  "deck": "Under Chairman Paul S. Atkins’s proposed recordkeeping overhaul, broker-dealers and investment advisers would be shielded from off-channel texting violations so long as they write a policy against it, review it once a year, and keep tidy records of the policy.",
+  "byline": "By The Editorial Board",
+  "dateline": "WASHINGTON",
+  "read_time_min": 4,
+  "layout_slot": "rail-opinion",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "6 Covered Registrant Classes (Advisers, Broker-Dealers, Swap Dealers & Ratings Firms)",
+    "fine_usd": null,
+    "fine_display": "$0 (60-Day Public Comment Proposed Safe Harbor Rule)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "None (SEC Proposed Rulemaking 34-107098)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In Press Release 2026-127 and Proposed Rule 34-107098 (Dec. 10, 2026), the SEC proposed modernizing the 1961 Investment Adviser recordkeeping rule (Rule 204-2) and creating a targeted 'safe harbor' deeming investment advisers, broker-dealers, security-based swap entities, municipal advisors, and rating agencies not to have violated recordkeeping rules over unapproved 'off-channel' text and messaging apps if they maintain written detection policies, review them annually, and retain records documenting those policies and reviews.",
+    "street_equivalent": "Solving the problem of traders discussing deals on disappearing personal text apps by declaring that the firm broke no recordkeeping rule so long as it keeps spotless annual records of its written memo asking traders not to use disappearing text apps",
+    "street_sentence": "No penalties attached; proposed rulemaking opens a 60-day Federal Register comment period expressly designed to replace 'regulation by enforcement' with a compliance safe harbor"
+  },
+  "sources": [
+    {
+      "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants (Press Release 2026-127)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Fact Sheet: Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications (Release No. 34-107098)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/files/34-107098-fact-sheet.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Statement on Proposed Amendments to Modernize the Investment Adviser Recordkeeping Rule and Address Off-Channel Communications (Chairman Paul S. Atkins)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-channel-121026-statement-proposed-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+      "date": "2026-12-10"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "monochrome",
+    "caption": "Securities and Exchange Commission Chairman Paul S. Atkins in an official agency portrait. On Dec. 10, the Commission proposed a recordkeeping safe harbor for off-channel communications across six classes of Wall Street registrants.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

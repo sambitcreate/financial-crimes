@@ -1,0 +1,77 @@
+{
+  "id": "fc-2026-116",
+  "slug": "doj-dana-williamson-california-chief-of-staff-sentenced",
+  "publish_date": "2026-12-11T06:03:00-05:00",
+  "edition_date": "2026-12-11",
+  "city": "Sacramento",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Eastern District of California, Sacramento"
+  },
+  "category": "Politics",
+  "agencies": [
+    "DOJ Public Integrity Section",
+    "USAO-EDCA",
+    "FBI",
+    "IRS-CI"
+  ],
+  "docket_number": "No. 2:25-cr-00258-TLN (E.D. Cal.) · DOJ Press Release 26-1470",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "PUBLIC CORRUPTION · SACRAMENTO SENTENCING",
+  "headline": "Former California Chief of Staff Sentenced to Two Years After Deducting Private Jets and Mexico Vacations and Siphoning $225,000 From Dormant Campaign Accounts",
+  "deck": "Chief U.S. District Judge Troy L. Nunley ordered political consultant Dana Williamson to serve 24 months in prison and pay $729,523 in restitution after she pleaded guilty to conduit campaign theft, $1.72 million in bogus personal tax write-offs, and lying to FBI agents.",
+  "byline": "By The Courts & Politics Desk",
+  "dateline": "SACRAMENTO",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "financials": {
+    "amount_usd": 729523,
+    "amount_display": "$729,523 ($225K Campaign Theft + $504.5K Tax Loss on $1.72M Deductions)",
+    "fine_usd": 729523,
+    "fine_display": "$729,523 Restitution ($504,523 to IRS + $225,000 Campaign Restitution)",
+    "fine_ratio_pct": 100.0,
+    "prison_months": 24,
+    "prison_display": "24 Months (2 Years) Federal Prison + 3 Yrs Sup. Release",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 23,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-11T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 8,
+      "no_admission": 0,
+      "accountability_gap": 15
+    },
+    "rationale": "After pleading guilty to bank and wire fraud conspiracy, subscribing to a false tax return over $1,718,277 in personal deductions, and lying to FBI agents, former California chief of staff Dana Williamson received 24 months in federal prison and 100% restitution ($729,523) with no separate punitive fine."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 10, 2026, Chief U.S. District Judge Troy L. Nunley (E.D. Cal.) sentenced political consultant and former California gubernatorial chief of staff Dana Williamson, 53, to 24 months in federal prison, three years of supervised release, and $729,523 in restitution following her May 14, 2026 guilty plea to bank and wire fraud conspiracy ($225,000 siphoned from dormant campaign accounts via conduit companies as fake spousal income), subscribing to a false tax return ($504,523 tax loss from $1,718,277 in personal luxury deductions), and lying to FBI agents—with backdated PPP-loan sham contracts counted as relevant obstruction conduct.",
+    "street_equivalent": "Routing $225,000 out of a dormant political account through shell firms as a no-show paycheck for a colleague's spouse, writing off private jets, Mexico vacations, and vet bills as $1.72 million in business expenses, asking a partner on an FBI tape to backdate PPP contracts, and denying all of it to federal agents",
+    "street_sentence": "24 months in federal prison (surrender Jan. 21, 2027) and $729,523 in full restitution following felony guilty plea; co-conspirators Greg Campbell and Sean McCluskie have pleaded guilty and await sentencing"
+  },
+  "sources": [
+    {
+      "title": "California Political Consultant and Former Public Official Sentenced for Conspiracy to Commit Fraud, Filing a False Tax Return, and Making False Statements",
+      "agency": "U.S. Department of Justice (Office of Public Affairs)",
+      "url": "https://www.justice.gov/opa/pr/california-political-consultant-and-former-public-official-sentenced-conspiracy-commit-fraud",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "California Political Consultant and Former Public Official Sentenced to 2 Years in Prison",
+      "agency": "U.S. Attorney’s Office, Eastern District of California",
+      "url": "https://www.justice.gov/usao-edca/pr/california-political-consultant-and-former-public-official-sentenced-2-years-prison",
+      "date": "2026-12-10"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The California State Capitol in Sacramento, near which FBI agents recorded Dana Williamson meeting co-conspirators in July 2024 to wind down a $225,000 campaign-account conduit scheme. On Dec. 10, a federal judge sentenced Williamson to two years in prison.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

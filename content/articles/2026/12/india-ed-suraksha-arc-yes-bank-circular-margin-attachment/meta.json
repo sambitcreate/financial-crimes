@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-115",
+  "slug": "india-ed-suraksha-arc-yes-bank-circular-margin-attachment",
+  "publish_date": "2026-12-11T06:02:00-05:00",
+  "edition_date": "2026-12-11",
+  "city": "Mumbai",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Directorate of Enforcement (ED), Mumbai Zonal Office-I · Economic Offences Wing (EOW), Mumbai"
+  },
+  "category": "India & Asia",
+  "agencies": [
+    "ED",
+    "Mumbai EOW"
+  ],
+  "docket_number": "ED Mumbai Zonal Office-I PMLA Provisional Attachment Press Release (Dec. 10, 2026)",
+  "legal_stage": "interim_order",
+  "template": "news",
+  "eyebrow": "INDIA & SOUTH ASIA · PMLA PROVISIONAL ATTACHMENT",
+  "headline": "YES Bank Allegedly Lent ₹208.8 Crore to Finance the Down Payment on Buying Its Own ₹2,820 Crore in Bad Loans — E.D. Attaches ₹1,414 Crore",
+  "deck": "India’s Enforcement Directorate provisionally attached Vasai land and trust receivables tied to Suraksha ARC, promoter Sudhir Valia, and former YES Bank chief Rana Kapoor, alleging the asset reconstructor recovered 84 percent while the bank recovered 18 percent.",
+  "byline": "By The South Asia Bureau",
+  "dateline": "MUMBAI",
+  "read_time_min": 5,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 10, ED Mumbai Zonal Office-I provisionally attached ₹1,413.94 crore (~$165.9M) in Vasai land and Suraksha ARC trust receivables under the PMLA.",
+      "ago": "Dec 10"
+    },
+    {
+      "text": "Investigators traced ₹208.80 crore of the ₹213.50 crore mandatory 15% cash margin across four trusts directly back to YES Bank’s own credit facilities to Valia Group entities.",
+      "ago": "Dec 10"
+    }
+  ],
+  "financials": {
+    "amount_usd": 330985915,
+    "amount_display": "₹2,820 Crore (~$331.0M) Alleged Stressed-Loan Assignments (₹1,413.94 Cr Attached)",
+    "fine_usd": null,
+    "fine_display": "₹1,413.94 Crore (~$165.9M) Provisional PMLA Attachment (Pending Adjudication)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Ongoing PMLA & Mumbai EOW Investigation (Provisional Attachment Order)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In a Dec. 10, 2026 press release, India's Directorate of Enforcement (Mumbai Zonal Office-I) provisionally attached movable and immovable properties valued at ₹1,413.94 crore (~$165.9M) under the PMLA in its probe of Suraksha Asset Reconstruction Ltd., promoter Sudhir Valia, and former YES Bank MD & CEO Rana Kapoor. ED alleges that YES Bank bilaterally assigned ~₹2,820 crore (~$331.0M) in stressed loans without competitive bidding—nearly 89% of all its ARC assignments in FY 2016-17 and FY 2017-18—while financing ₹208.80 crore of the ₹213.50 crore mandatory 15% cash margin in four trusts out of its own loans to Valia Group entities, leaving Suraksha ARC with ~84% recovery (₹392 crore, including ₹134 crore in fees paid by YES Bank) versus ~18% for YES Bank on ₹1,964 crore of Security Receipts.",
+    "street_equivalent": "Handing a buyer a ₹208.8 crore loan so they can pay you the mandatory cash down payment on ₹2,820 crore of your own troubled mortgages the very same day, paying them ₹134 crore in management fees while they collect 84% of their stake, and collecting 18% back yourself",
+    "street_sentence": "Provisional PMLA attachment of ₹1,413.94 crore in land and trust receivables pending Adjudicating Authority confirmation and further EOW/ED investigation; all allegations remain contested unless proven in court"
+  },
+  "sources": [
+    {
+      "title": "Press Release (10.12.2026): ED Mumbai provisionally attaches movable and immovable properties worth Rs. 1,413.94 crores in M/s Suraksha ARC, Sudhir Valia, Rana Kapoor and others PMLA case",
+      "agency": "Directorate of Enforcement, Government of India (ED)",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/f171872f-ad33-4b73-a1f3-c99c64ad7df0_Press_Release_PAO_Suraksha_ARC_7.pdf",
+      "date": "2026-12-10"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "Former YES Bank managing director and chief executive Rana Kapoor at the World Economic Forum on India in 2012. On Dec. 10, India’s Enforcement Directorate provisionally attached ₹1,413.94 crore in assets tied to alleged bilateral stressed-loan assignments between YES Bank and Suraksha ARC.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

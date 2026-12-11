@@ -24,6 +24,13 @@
   "dateline": "BERLIN",
   "read_time_min": 3,
   "layout_slot": "lead-grid",
+  "corrections": [
+    {
+      "date": "2026-12-11",
+      "note": "Updated with the Dec. 10, 2026 Regional Court of Berlin verdict in the wider Water into Wine investigation: one fuel trader was sentenced to four years in prison on 11 counts of VAT evasion and approximately €16.4 million in proceeds was ordered confiscated from his family-owned company (subject to appeal on points of law before Germany's Federal Court of Justice).",
+      "type": "update"
+    }
+  ],
   "financials": {
     "amount_usd": 63072000,
     "amount_display": "€58.4M+ Estimated Tax Loss (~$63.1M Across Germany, Latvia & Lithuania)",
@@ -46,6 +53,12 @@
       "agency": "European Public Prosecutor’s Office (EPPO)",
       "url": "https://www.eppo.europa.eu/media/news/investigation-water-wine-eppo-strikes-against-criminal-organisation-participating-large-scale-vat-2026-12-04_en",
       "date": "2026-12-04"
+    },
+    {
+      "title": "Germany: Fuel trader sentenced to four years for VAT evasion in Water into Wine investigation",
+      "agency": "European Public Prosecutor’s Office (EPPO)",
+      "url": "https://www.eppo.europa.eu/media/news/germany-fuel-trader-sentenced-four-years-vat-evasion-water-wine-investigation-2026-12-10_en",
+      "date": "2026-12-10"
     }
   ],
   "interactive_art_spec": {
@@ -54,5 +67,6 @@
     "caption": "Fuel storage tanks at the Seefeld tank farm in Brandenburg near Berlin. On Dec. 4, EPPO announced over 180 searches and seven arrests across Germany, Latvia, Lithuania, and Poland in Investigation ‘Water into Wine,’ probing at least €58.4 million in suspected fuel VAT and excise-duty losses.",
     "credit": "Oil Study · The Financial Crimes"
   },
-  "status": "published"
+  "status": "published",
+  "updated_at": "2026-12-11T06:06:00-05:00"
 }
