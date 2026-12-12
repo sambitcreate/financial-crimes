@@ -1,0 +1,60 @@
+{
+  "id": "fc-2026-120",
+  "slug": "doj-creaghan-harry-784m-medicare-braces-conviction",
+  "publish_date": "2026-12-12T06:02:00-05:00",
+  "edition_date": "2026-12-12",
+  "city": "Newark",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the District of New Jersey"
+  },
+  "category": "Healthcare & Medicare Fraud",
+  "agencies": [
+    "DOJ Fraud Division",
+    "FBI",
+    "HHS-OIG",
+    "IRS-CI"
+  ],
+  "docket_number": "DOJ Press Release 26-1461 · D.N.J. Jury Verdict (Dec. 9, 2026)",
+  "legal_stage": "convicted",
+  "template": "news",
+  "eyebrow": "MEDICARE FRAUD · $784M FEDERAL JURY VERDICT",
+  "headline": "Telemedicine Owner Convicted in $784 Million Medicare Brace Scheme That Shipped a Knee Brace for an Amputated Leg",
+  "deck": "A New Jersey federal jury convicted Florida executive Creaghan Harry after prosecutors proved overseas call centers steered seniors into up to a dozen unwanted orthotic braces apiece — netting $247 million in Medicare payouts, a 55-foot yacht, and a red Ferrari California.",
+  "byline": "By The Northeast & Healthcare Fraud Desk",
+  "dateline": "NEWARK, N.J.",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "financials": {
+    "amount_usd": 784000000,
+    "amount_display": "$784M+ Billed to Medicare ($247M+ Paid Out)",
+    "fine_usd": null,
+    "fine_display": "Pending Sentencing (April 22, 2027 in Newark)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Sentencing (Up to 20 Yrs on Laundering Count)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 9, 2026 (announced Dec. 10 via DOJ PR 26-1461), a federal jury in the District of New Jersey convicted Florida telemedicine company owner Creaghan Harry (AffordADoc) of conspiracy to commit health care fraud, conspiracy to defraud the United States and receive kickbacks, four counts of soliciting and receiving kickbacks, and money laundering conspiracy over a scheme that billed Medicare over $784 million (with over $247 million paid) for medically unnecessary orthotic braces and medications ordered via foreign call centers and straw-owner shell companies, funding a 55-foot 2016 Prestige 550 yacht, a red Ferrari California, a high-end RV, and multiple homes. Sentencing is scheduled for April 22, 2027.",
+    "street_equivalent": "Running overseas boiler rooms to mail elderly Medicare recipients up to a dozen unsolicited joint braces each—including a knee brace for an amputated leg—routing kickbacks through Dominican Republic shell companies, and converting the federal payouts into a 55-foot yacht and a red Ferrari California",
+    "street_sentence": "Convicted by a federal jury on seven counts carrying up to 20 years on the money laundering conspiracy count alone; sentencing scheduled for April 22, 2027 in Newark"
+  },
+  "sources": [
+    {
+      "title": "Telemedicine Company Owner Convicted of $784M Medicare Fraud for Durable Medicine Equipment Scheme",
+      "agency": "U.S. Department of Justice (Office of Public Affairs)",
+      "url": "https://www.justice.gov/opa/pr/telemedicine-company-owner-convicted-784m-medicare-fraud-durable-medicine-equipment-scheme",
+      "date": "2026-12-10"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "A Rosso Corsa red Ferrari California, the model cited in Justice Department filings as purchased with proceeds from Creaghan Harry’s $784 million Medicare orthotic-brace kickback scheme alongside a 55-foot Prestige 550 yacht. A Newark federal jury convicted Harry on Dec. 9.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

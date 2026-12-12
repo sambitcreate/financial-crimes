@@ -1,0 +1,63 @@
+{
+  "id": "fc-2026-123",
+  "slug": "fca-hunter-jones-osborne-baldwin-asset-freeze",
+  "publish_date": "2026-12-12T06:05:00-05:00",
+  "edition_date": "2026-12-12",
+  "city": "London",
+  "edition": "uk",
+  "jurisdiction": {
+    "country_iso": "UK",
+    "venue": "High Court of Justice of England and Wales (London)"
+  },
+  "category": "Markets & Unauthorised Securities",
+  "agencies": [
+    "FCA"
+  ],
+  "docket_number": "FCA High Court Interim Asset Freeze & Injunction (11 Dec 2026)",
+  "legal_stage": "interim_order",
+  "template": "news",
+  "eyebrow": "UNITED KINGDOM · HIGH COURT ASSET FREEZE",
+  "headline": "U.K. High Court Freezes Assets of Loan-Note Promoter Hunter Jones After Unrepresented Firm Faces F.C.A. Injunction",
+  "deck": "Following an urgent Financial Conduct Authority application on Dec. 11, a London High Court judge froze the assets of Osborne Baldwin Limited and barred retail promotions while reserving his ruling on director Reece Mennie pending trial.",
+  "byline": "By The London & Markets Desk",
+  "dateline": "LONDON",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Undisclosed Retail Loan-Note Exposure (High Court Claim)",
+    "fine_usd": null,
+    "fine_display": "Interim Asset Freeze & Injunction (Trial Date Pending)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Civil High Court Action (Decision Reserved on Director)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 11, 2026, following an urgent Financial Conduct Authority (FCA) application, the High Court of Justice in London froze the assets of Osborne Baldwin Limited (trading as Hunter Jones and Hunter Jones Group) and issued an interim injunction barring the firm—which was unrepresented at the hearing—from carrying out regulated activity without authorisation or promoting loan notes to ordinary retail investors. The Judge reserved his decision regarding director Reece Mennie, who was represented at the hearing. The underlying FCA High Court claim, initiated on Sept. 21, 2026, seeks a permanent injunction and investor restitution; no trial date has been set and allegations remain contested.",
+    "street_equivalent": "Promoting high-risk retail loan notes outside the Financial Conduct Authority’s authorisation perimeter until the regulator obtains an emergency High Court asset freeze and retail-marketing ban",
+    "street_sentence": "Temporary civil asset freeze and interim injunction granted against Osborne Baldwin Limited on Dec. 11, 2026; decision reserved as to director Reece Mennie and underlying FCA claims await trial"
+  },
+  "sources": [
+    {
+      "title": "High Court freezes assets of Hunter Jones",
+      "agency": "Financial Conduct Authority (UK)",
+      "url": "https://www.fca.org.uk/news/press-releases/high-court-freezes-assets-hunter-jones",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "FCA takes Hunter Jones to High Court over alleged unauthorised activity",
+      "agency": "Financial Conduct Authority (UK)",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-takes-hunter-jones-high-court-over-alleged-unauthorised-activity",
+      "date": "2026-09-21"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "The Royal Courts of Justice on the Strand in London. On Dec. 11, the High Court froze the assets of Osborne Baldwin Limited (trading as Hunter Jones) and barred unauthorised retail loan-note promotions pending trial of the FCA’s civil claim.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

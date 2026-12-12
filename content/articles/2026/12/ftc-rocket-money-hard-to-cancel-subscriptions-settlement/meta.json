@@ -1,0 +1,85 @@
+{
+  "id": "fc-2026-119",
+  "slug": "ftc-rocket-money-hard-to-cancel-subscriptions-settlement",
+  "publish_date": "2026-12-12T06:01:00-05:00",
+  "edition_date": "2026-12-12",
+  "city": "Silver Spring",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the District of Maryland (Southern Division)"
+  },
+  "category": "Consumer FinTech & Enforcement",
+  "agencies": [
+    "FTC",
+    "Maryland AG",
+    "Florida AG",
+    "North Carolina AG",
+    "Pennsylvania AG",
+    "Utah DCP"
+  ],
+  "docket_number": "FTC Matter No. 232 3024 · D. Md. Stipulated Final Order (Dec. 10, 2026)",
+  "legal_stage": "settlement",
+  "template": "news",
+  "eyebrow": "CONSUMER FINTECH · FTC & 5-STATE SETTLEMENT",
+  "headline": "Rocket Money, the App Built to Cancel Unwanted Subscriptions, Pays $27.5 Million Over Its Own 15-Screen Cancellation Maze",
+  "deck": "The F.T.C. and five state regulators alleged that the budgeting app advertised $700-a-year savings while its own data showed most users saved nothing — and accidentally enrolled so many paying subscribers that ‘I accidentally signed up’ became a built-in cancel option.",
+  "byline": "By The Washington & Consumer Finance Desk",
+  "dateline": "SILVER SPRING, MD.",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Undisclosed Subscription Billings ($700+/Yr Advertised Avg. Savings)",
+    "fine_usd": 27500000,
+    "fine_display": "$27.5M Total ($25M Consumer Refunds + $2.5M to States)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Civil Stipulated Order; 0 Executives Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 80,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-12T06:06:00-05:00",
+    "components": {
+      "fine_ratio": 30,
+      "no_admission": 15,
+      "accountability_gap": 35
+    },
+    "rationale": "Rocket Money resolved FTC and five-state dark-pattern and deceptive-savings allegations with a $27.5 million civil settlement ($25 million in consumer refunds and $2.5 million to the states) against undisclosed total subscription billings, with no admission of liability and zero individual executives charged."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 10, 2026, the FTC (2-0 Commission vote) joined attorneys general from Florida, Maryland, North Carolina, and Pennsylvania plus the Utah Division of Consumer Protection in filing a complaint and $27.5 million stipulated final order in the U.S. District Court for the District of Maryland against Rocket Money, Inc. (formerly Truebill, Inc.), alleging the app advertised $700+ average annual savings despite internal data showing most users saved nothing, deceptively enrolled users in paid Premium and Auto Negotiations subscriptions, and forced Premium subscribers through up to 15 screens to cancel — resolving the civil suit for $25 million in refunds, $2.5 million to states, behavioral injunctions, no admission of liability, and zero individual charges.",
+    "street_equivalent": "Charging commuters to rescue them from recurring toll-road traps while quietly signing them up for your own recurring monthly fee, adding an 'I accidentally signed up' button to the complaint desk, and placing the exit door behind fifteen locked turnstiles",
+    "street_sentence": "Resolved via a $27.5 million civil stipulated order ($25M consumer refunds + $2.5M to five states) and prospective cancellation-flow injunctions, with no admission of liability and zero executives charged"
+  },
+  "sources": [
+    {
+      "title": "FTC, States Take Action Against Rocket Money Over Deceptive Savings Claims and Hard-to-Cancel Subscriptions",
+      "agency": "Federal Trade Commission",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "FTC Matter 232 3024: Rocket Money, Inc. — Case Summary & Federal Court Filings (D. Md.)",
+      "agency": "Federal Trade Commission",
+      "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/232-3024-rocket-money-inc",
+      "date": "2026-12-10"
+    },
+    {
+      "title": "Attorney General Brown Announces $27.5 Million Multistate Settlement with Rocket Money Over Deceptive Savings Claims and Hard-to-Cancel Subscriptions",
+      "agency": "Maryland Office of the Attorney General",
+      "url": "https://oag.maryland.gov/News/pages/attorney-general-brown-announces-$27.5-million-multistate-settlement-with-rocket-money-over-deceptive-savings-claims-and-ha.aspx",
+      "date": "2026-12-10"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The Apex Building, headquarters of the Federal Trade Commission on Constitution Avenue in Washington. On Dec. 10, the FTC and five states announced a $27.5 million stipulated order with Rocket Money over alleged deceptive savings claims and up to 15-screen cancellation hurdles.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

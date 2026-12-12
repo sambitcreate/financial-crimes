@@ -1,0 +1,59 @@
+{
+  "id": "fc-2026-122",
+  "slug": "doj-jason-pallante-fake-presidential-pac-conviction",
+  "publish_date": "2026-12-12T06:04:00-05:00",
+  "edition_date": "2026-12-12",
+  "city": "Washington",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the District of Columbia"
+  },
+  "category": "Political & Election Finance",
+  "agencies": [
+    "DOJ Criminal Division",
+    "USAO D.C.",
+    "FBI"
+  ],
+  "docket_number": "DOJ Press Release 26-1476 · U.S.D.C. D.C. Jury Verdict (Dec. 11, 2026)",
+  "legal_stage": "convicted",
+  "template": "news",
+  "eyebrow": "CAMPAIGN FINANCE FRAUD · FEDERAL JURY VERDICT",
+  "headline": "Florida Domain Speculator Convicted After Running Fake 2024 Presidential Websites That Sent $700,000 to Himself and $0 to Candidates",
+  "deck": "A Washington federal jury deliberated for two hours before convicting Jason Pallante on seven mail and wire fraud counts for operating dozens of lookalike Trump, Haley, DeSantis, Ramaswamy, and Scott donation sites under ‘America Great PAC.’",
+  "byline": "By The Washington & Public Integrity Desk",
+  "dateline": "WASHINGTON",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": 700000,
+    "amount_display": "~$700,000 in Diverted Presidential Campaign Contributions",
+    "fine_usd": null,
+    "fine_display": "Pending Sentencing (April 20, 2027)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Sentencing (Up to 20 Yrs per Count, 7 Counts)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 11, 2026 (DOJ PR 26-1476), following a four-day trial and two-hour deliberation in U.S. District Court for the District of Columbia before Judge Trevor McFadden, a federal jury convicted Orlando, Florida resident Jason Pallante, 54, on three counts of mail fraud and four counts of wire fraud for operating dozens of lookalike 2024 presidential campaign fundraising websites (including Americagreatpac.com / America Great PAC) impersonating Donald Trump, Nikki Haley, Ron DeSantis, Vivek Ramaswamy, and Tim Scott, collecting roughly $700,000—including checks made out directly to candidates mailed to D.C. mail-forwarding services—and spending zero dollars supporting any candidate while paying himself and buying more domains. Sentencing is set for April 20, 2027.",
+    "street_equivalent": "Setting up dozens of cloned donation websites across an entire presidential primary field, cashing checks written directly to the candidates through Washington mail drops, and routing 100% of the ~$700,000 haul into your own pocket and domain-name budget",
+    "street_sentence": "Convicted by a federal jury on seven mail and wire fraud counts carrying up to 20 years imprisonment per count; sentencing scheduled for April 20, 2027"
+  },
+  "sources": [
+    {
+      "title": "Florida Resident Convicted in Fundraising Scam Targeting Donors to 2024 Presidential Candidates",
+      "agency": "U.S. Department of Justice (Office of Public Affairs)",
+      "url": "https://www.justice.gov/opa/pr/florida-resident-convicted-fundraising-scam-targeting-donors-2024-presidential-candidates-0",
+      "date": "2026-12-11"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "The E. Barrett Prettyman U.S. Courthouse in Washington, D.C., where a federal jury deliberated for two hours on Dec. 11 before convicting Jason Pallante on seven mail and wire fraud counts over ~$700,000 in diverted 2024 presidential donations.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

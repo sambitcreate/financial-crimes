@@ -431,6 +431,22 @@
     "toySubtext": "NO ADMISSION · CHINA RAILS",
     "alt": "Impressionist oil painting of a cobalt-blue BMW X7 sport-utility vehicle, illustrating BMW's $23.72 million False Claims Act settlement over alleged customs-duty evasion on Chinese-made roof rails."
   },
+  "doj-creaghan-harry-784m-medicare-braces-conviction": {
+    "refImage": "/paint-refs/doj-creaghan-harry-784m-medicare-braces-conviction.jpg",
+    "subject": "Red Ferrari California (Rosso Corsa), luxury sports car model cited in DOJ filing",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferrari_California_Type_F149_Rosso_Corsa_(1).jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.54
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "coins",
+    "toyText": "$784M BILLED",
+    "toySubtext": "CONVICTED · SENTENCING APR",
+    "alt": "Impressionist oil painting of a red Ferrari California, illustrating the luxury vehicle purchased with proceeds of Creaghan Harry’s $784 million Medicare orthotic-brace kickback scheme."
+  },
   "doj-credit-reset-600m-covid-tax-fraud": {
     "refImage": "/paint-refs/doj-credit-reset-600m-covid-tax-fraud.jpg",
     "subject": "Alfonse M. D'Amato U.S. Courthouse, Central Islip, New York",
@@ -542,6 +558,22 @@
     "toyText": "$36M · NO ADMISSION",
     "toySubtext": "FIRST PACE SETTLEMENT · 0 PRISON",
     "alt": "Impressionist oil study of the Robert F. Kennedy Department of Justice Building in Washington, accompanying coverage of InnovAge Holding Corporation's $36 million False Claims Act settlement."
+  },
+  "doj-jason-pallante-fake-presidential-pac-conviction": {
+    "refImage": "/paint-refs/doj-jason-pallante-fake-presidential-pac-conviction.jpg",
+    "subject": "E. Barrett Prettyman U.S. Courthouse, Washington, D.C.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:E._Barrett_Prettyman_Courthouse_from_NGA_East_Building.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.5,
+      "v": 0.44
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "envelopes",
+    "toyText": "$0 TO CANDIDATES",
+    "toySubtext": "CONVICTED · ~$700K PAC",
+    "alt": "Impressionist oil painting of the E. Barrett Prettyman U.S. Courthouse in Washington, D.C., where a federal jury convicted Jason Pallante over roughly $700,000 in diverted 2024 presidential campaign donations."
   },
   "doj-jingbin-jiang-elder-fraud-gold-bars": {
     "refImage": "/paint-refs/doj-jingbin-jiang-elder-fraud-gold-bars.jpg",
@@ -959,6 +991,22 @@
     "toySubtext": "7 ARRESTED · ALLEGED",
     "alt": "Impressionist aerial oil painting of the Seefeld fuel storage tank farm in Brandenburg near Berlin, illustrating EPPO Investigation Water into Wine into an alleged four-country designer-fuel VAT and excise-duty evasion scheme."
   },
+  "fca-hunter-jones-osborne-baldwin-asset-freeze": {
+    "refImage": "/paint-refs/fca-hunter-jones-osborne-baldwin-asset-freeze.jpg",
+    "subject": "Royal Courts of Justice, Strand, London",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Courts_of_Justice_2019.jpg",
+    "sourceLicense": "CC0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.5,
+      "v": 0.56
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "redaction",
+    "toyText": "ASSETS FROZEN",
+    "toySubtext": "INTERIM ORDER · UNPROVEN",
+    "alt": "Impressionist oil painting of the Royal Courts of Justice on the Strand in London, where the High Court granted an interim asset freeze against Osborne Baldwin Limited trading as Hunter Jones pending trial."
+  },
   "fincen-ofac-united-bank-limited-uae-iran-shadow-banking": {
     "refImage": "/paint-refs/fincen-ofac-united-bank-limited-uae-iran-shadow-banking.jpg",
     "subject": "Scott Bessent, U.S. Secretary of the Treasury",
@@ -990,6 +1038,22 @@
     "toyText": "42-DAY SAR PAUSE",
     "toySubtext": "SDTM OUTAGE · DEC. 30 DUE",
     "alt": "Monochrome impressionist oil study of the United States Treasury Building in Washington at dusk, accompanying an Opinion column on FinCEN Order FIN-2026-R002 and interagency supervisory waivers during the SDTM outage."
+  },
+  "ftc-rocket-money-hard-to-cancel-subscriptions-settlement": {
+    "refImage": "/paint-refs/ftc-rocket-money-hard-to-cancel-subscriptions-settlement.jpg",
+    "subject": "Federal Trade Commission Headquarters (Apex Building), Washington, D.C.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Apex_Building,_headquarters_of_the_Federal_Trade_Commission,_on_Constitution_Avenue_and_7th_Streets_in_Washington,_D.C.jpg",
+    "sourceLicense": "CC BY 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.45,
+      "v": 0.46
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "stamp",
+    "toyText": "15-SCREEN CANCEL",
+    "toySubtext": "$27.5M · 0 EXECS CHARGED",
+    "alt": "Impressionist oil painting of the Federal Trade Commission headquarters in Washington, D.C., illustrating the $27.5 million multistate civil settlement with Rocket Money over subscription-cancellation hurdles."
   },
   "gensol-blusmart-ev-loan-camellias-condo": {
     "refImage": "/paint-refs/gensol-blusmart-ev-loan-camellias-condo.jpg",
@@ -1870,6 +1934,22 @@
     "toyText": "£1.1M · NO BOOKS",
     "toySubtext": "6 MOS SUSPENDED · £0 FINE",
     "alt": "Impressionist oil study of the Corinthian portico of the Royal Exchange in the City of London, accompanying coverage of former Hope & Pride Limited director Jenna Lennon's suspended sentence at Southwark Crown Court."
+  },
+  "uk-insolvency-terence-kelly-six-identities-pub-fraud-sentenced": {
+    "refImage": "/paint-refs/uk-insolvency-terence-kelly-six-identities-pub-fraud-sentenced.jpg",
+    "subject": "Queen Elizabeth II Law Courts (Birmingham Crown Court), Dalton Street, Birmingham",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crown_Court,_Dalton_Street,_Birmingham_(geograph_6964917).jpg",
+    "sourceLicense": "CC BY-SA 2.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.31,
+      "v": 0.42
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "gavel-ripple",
+    "toyText": "6 FAKE IDENTITIES",
+    "toySubtext": "10 YRS 9 MOS · £2.5M PUBS",
+    "alt": "Impressionist oil painting of Birmingham Crown Court on Dalton Street, where pub operator Terence Kelly was sentenced to 10 years and nine months in prison over a £2.5 million phoenix-company insolvency fraud."
   },
   "uk-mhra-faisal-shoukat-rt-diagnostics-sentenced": {
     "refImage": "/paint-refs/uk-mhra-faisal-shoukat-rt-diagnostics-sentenced.jpg",

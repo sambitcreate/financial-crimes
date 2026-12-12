@@ -1,0 +1,69 @@
+{
+  "id": "fc-2026-121",
+  "slug": "uk-insolvency-terence-kelly-six-identities-pub-fraud-sentenced",
+  "publish_date": "2026-12-12T06:03:00-05:00",
+  "edition_date": "2026-12-12",
+  "city": "Birmingham",
+  "edition": "uk",
+  "jurisdiction": {
+    "country_iso": "UK",
+    "venue": "Birmingham Crown Court"
+  },
+  "category": "Insolvency & Corporate Fraud",
+  "agencies": [
+    "UK Insolvency Service",
+    "HMRC"
+  ],
+  "docket_number": "Birmingham Crown Court · Brookvale / JP Taverns / Monk Moor / Highlander Pubs (11 Dec 2026)",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "UNITED KINGDOM · CROWN COURT SENTENCING",
+  "headline": "Pub Operator Who Invented Six Fake Identities, Faked Cancer, and Claimed His Family Died in a Fire Gets 10 Years and Nine Months",
+  "deck": "Terence Kelly cycled through four phoenix companies running nearly 50 Midlands pubs to dodge £2.5 million in taxes, rates, and utility bills — even appearing in court as fictional aliases ‘Jonathan Hunt’ and ‘Martin Taylor’ before Birmingham Crown Court called time.",
+  "byline": "By The London & Insolvency Desk",
+  "dateline": "BIRMINGHAM",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "financials": {
+    "amount_usd": 3250000,
+    "amount_display": "£2.5M+ Evaded Debts (~$3.25M Across Nearly 50 Pubs)",
+    "fine_usd": null,
+    "fine_display": "POCA 2002 Confiscation Pending (Prior £326,340 Sky Fines Unpaid)",
+    "fine_ratio_pct": null,
+    "prison_months": 129,
+    "prison_display": "10 Yrs 9 Mos (129 Mos) + 15-Yr Max Director Ban",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 22,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-12T06:06:30-05:00",
+    "components": {
+      "fine_ratio": 20,
+      "no_admission": 0,
+      "accountability_gap": 2
+    },
+    "rationale": "Birmingham Crown Court handed Terence Kelly a genuine deterrent sentence of 129 months (10 years, 9 months) plus the maximum 15-year director ban—and jailed accomplice Robert Stevens for 42 months—following guilty pleas over £2.5 million+ (~$3.25 million) in phoenix-pub debts, though POCA confiscation recovery remains pending."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 11, 2026, Birmingham Crown Court (Judge Peter Cooke) sentenced Sutton Coldfield pub operator Terence Kelly, 42, to 10 years and nine months (129 months) in prison and a maximum 15-year director disqualification—and jailed accomplice Robert Stevens, 62, for three-and-a-half years with a five-year ban—after an Insolvency Service investigation proved Kelly ran four successive phoenix companies operating nearly 50 pubs between 2012 and 2019 to evade over £2.5 million (~$3.25 million) in HMRC taxes, council business rates, utility bills, and brewery debts using six false identities, forged passports, fabricated cancer hospital letters, and a fake house-fire letter. POCA 2002 confiscation proceedings are to follow.",
+    "street_equivalent": "Pouring beer across fifty leased pubs through four disposable shell companies while stiffing local councils, utilities, and the taxman for £2.5 million, showing up to bankruptcy court under fake passports, and blaming a fictional cousin with fake cancer",
+    "street_sentence": "Sentenced at Birmingham Crown Court to 10 years and nine months in custody plus a maximum 15-year director ban (accomplice jailed for 3.5 years); Proceeds of Crime Act confiscation pending"
+  },
+  "sources": [
+    {
+      "title": "‘Shameless liar’ who created six false identities and faked cancer jailed for more than 10 years in £2.5 million pub fraud",
+      "agency": "UK Insolvency Service (GOV.UK)",
+      "url": "https://www.gov.uk/government/news/shameless-liar-who-created-six-false-identities-and-faked-cancer-jailed-for-more-than-10-years-in-25-million-pub-fraud",
+      "date": "2026-12-11"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Queen Elizabeth II Law Courts (Birmingham Crown Court) on Dalton Street. On Dec. 11, Judge Peter Cooke sentenced pub operator Terence Kelly to 10 years and nine months in prison over a £2.5 million phoenix-company fraud sustained by six false identities.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
