@@ -591,6 +591,22 @@
     "toySubtext": "GUILTY PLEA · S.D.N.Y.",
     "alt": "Impressionist oil still life of gold bullion bars on dark slate, accompanying coverage of Jingbin Jiang's 240-month federal prison sentence and $148.18 million restitution order in Manhattan."
   },
+  "doj-jose-frausto-multitaskr-adu-fraud-indictment": {
+    "refImage": "/paint-refs/doj-jose-frausto-multitaskr-adu-fraud-indictment.jpg",
+    "subject": "James M. Carter and Judith N. Keep United States Courthouse, San Diego",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Diego,_2016_-_302_(cropped).jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.45,
+      "v": 0.48
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "envelopes",
+    "toyText": "$17M · <50 BUILT",
+    "toySubtext": "INDICTED · PENDING TRIAL",
+    "alt": "Impressionist oil painting of the James M. Carter and Judith N. Keep United States Courthouse in downtown San Diego, illustrating the federal wire fraud and money laundering indictment of Multitaskr founder Jose Frausto."
+  },
   "doj-joshua-mandel-film-accountant-fun-fun-fun": {
     "refImage": "/paint-refs/doj-joshua-mandel-film-accountant-fun-fun-fun.jpg",
     "subject": "First Street U.S. Courthouse, Downtown Los Angeles",
@@ -606,6 +622,22 @@
     "toyText": "“FUN FUN FUN” ACCT",
     "toySubtext": "41 MOS PRISON · $1.75M",
     "alt": "Impressionist oil study of the pleated glass facade of the First Street United States Courthouse in Downtown Los Angeles, where film production accountant Joshua Mandel was sentenced to 41 months in federal prison."
+  },
+  "doj-kambiz-eghbali-bel-air-iran-gift-cards-sentenced": {
+    "refImage": "/paint-refs/doj-kambiz-eghbali-bel-air-iran-gift-cards-sentenced.jpg",
+    "subject": "Moraga Gate entrance to Bel-Air, Los Angeles",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bel-Air_Moraga_Gate_2023_September.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.51,
+      "v": 0.41
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "coins",
+    "toyText": "12 MOS · 17.4%",
+    "toySubtext": "GUILTY PLEA · IEEPA",
+    "alt": "Impressionist oil painting of the Moraga Gate entrance to Bel-Air in Los Angeles, illustrating the federal sentencing of Kambiz Eghbali for exporting $2.3 million in gift cards to Iran in violation of U.S. sanctions."
   },
   "doj-karl-storz-endoscopy-kickbacks-settlement": {
     "refImage": "/paint-refs/doj-karl-storz-endoscopy-kickbacks-settlement.jpg",
@@ -638,6 +670,22 @@
     "toyText": "DECLINED BY D.O.J.",
     "toySubtext": "$2.4M FORFEIT · $0 FINE",
     "alt": "Impressionist oil painting of the downtown Houston skyline at night, illustrating the Justice Department's corporate enforcement declination and $2.4 million forfeiture agreement with Houston-based Kodiak Gas Services."
+  },
+  "doj-michelle-bisnoff-smart-rings-ponzi-sentenced": {
+    "refImage": "/paint-refs/doj-michelle-bisnoff-smart-rings-ponzi-sentenced.jpg",
+    "subject": "Contactless payment smart ring",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bezahlring.jpg",
+    "sourceLicense": "CC0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.54,
+      "v": 0.48
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "crash-line",
+    "toyText": "84 MOS · $1.42M",
+    "toySubtext": "JURY VERDICT · 7 YRS",
+    "alt": "Impressionist oil study of a glossy black contactless payment smart ring on a finger, illustrating the seven-year federal prison sentence of ESOS Rings chief executive Michelle Bisnoff."
   },
   "doj-profit-connect-kovar-ai-crypto-ponzi": {
     "refImage": "/paint-refs/doj-profit-connect-kovar-ai-crypto-ponzi.jpg",
@@ -1199,6 +1247,22 @@
     "toySubtext": "₹1,305CR PROBE · PMLA PAO",
     "alt": "Impressionist oil study of Attara Kacheri, the terracotta neoclassical High Court of Karnataka in Bengaluru, accompanying coverage of the Enforcement Directorate's ₹702.70 crore provisional attachment in the Ozone Urbana investigation."
   },
+  "india-ed-pacl-barinder-kaur-pmla-arrest": {
+    "refImage": "/paint-refs/india-ed-pacl-barinder-kaur-pmla-arrest.jpg",
+    "subject": "Supreme Court of India, New Delhi",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India,_inside_buildings_01.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.72,
+      "v": 0.28
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "gavel-ripple",
+    "toyText": "₹48,000 CR PROBE",
+    "toySubtext": "ARRESTED · 14-DAY REMAND",
+    "alt": "Impressionist oil painting of the Supreme Court of India in New Delhi, illustrating the Enforcement Directorate PMLA arrest of Barinder Kaur in the PACL collective investment scheme investigation."
+  },
   "india-ed-royal-twinkle-citrus-ponzi-attachment": {
     "refImage": "/paint-refs/india-ed-royal-twinkle-citrus-ponzi-attachment.jpg",
     "subject": "Supreme Court of India, New Delhi",
@@ -1374,6 +1438,22 @@
     "toyText": "$1.37B DEFAULT",
     "toySubtext": "0 PRISON · FOUNDERS FLED",
     "alt": "Impressionist oil study of the neoclassical colonnade of the New York County Courthouse at 60 Centre Street in Lower Manhattan, accompanying coverage of the $1.367 billion civil default judgment against NovaTechFx founders Cynthia and Eddy Petion."
+  },
+  "nyag-sax-llp-cpa-data-breach-settlement": {
+    "refImage": "/paint-refs/nyag-sax-llp-cpa-data-breach-settlement.jpg",
+    "subject": "28 Liberty Street, Lower Manhattan (New York Attorney General Headquarters)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:One_Chase_Manhattan_Plaza_1.jpg",
+    "sourceLicense": "Public Domain",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.46,
+      "v": 0.45
+    },
+    "paletteMood": "banknote-emerald",
+    "toyKind": "stamp",
+    "toyText": "$5 PER VICTIM",
+    "toySubtext": "16-MO DELAY · 0 CHARGED",
+    "alt": "Impressionist oil painting of 28 Liberty Street in Lower Manhattan, headquarters of the New York Office of the Attorney General, illustrating the $550,000 data-breach settlement with accounting firm Sax LLP."
   },
   "pwc-hong-kong-evergrande-audit-sanctions": {
     "refImage": "/paint-refs/pwc-hong-kong-evergrande-audit-sanctions.jpg",

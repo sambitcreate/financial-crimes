@@ -1,0 +1,85 @@
+{
+  "id": "fc-2026-125",
+  "slug": "doj-michelle-bisnoff-smart-rings-ponzi-sentenced",
+  "publish_date": "2026-12-13T06:02:00-05:00",
+  "edition_date": "2026-12-13",
+  "city": "Los Angeles",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Central District of California, Los Angeles"
+  },
+  "category": "Tech & Startup Fraud",
+  "agencies": [
+    "USAO-CDCA",
+    "SEC"
+  ],
+  "docket_number": "USAO-CDCA Sentencing Release (Dec. 11, 2026) · SEC LR-25826 (No. 2:23-cv-07553)",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "WEARABLE TECH FRAUD · C.D. CAL. SENTENCING",
+  "headline": "‘Smart Rings’ C.E.O. Sentenced to 7 Years After Pitching Her Ex-Employer’s Patents, Invoking a Fake Apple Buyout, and Claiming Terminal Cancer to Stall Investors",
+  "deck": "U.S. District Judge Mónica Ramírez Almadani sentenced ESOS Rings chief Michelle Bisnoff to 84 months in prison and $1,419,525 in restitution after a federal jury convicted her of running a $1.95 million Ponzi scheme and grabbing a $150,000 COVID-19 relief loan.",
+  "byline": "By The West Coast & Courts Desk",
+  "dateline": "LOS ANGELES",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 11, U.S. District Judge Mónica Ramírez Almadani sentenced ESOS Rings CEO Michelle Bisnoff to 84 months in federal prison and $1,419,525 in victim restitution.",
+      "ago": "Dec 11"
+    },
+    {
+      "text": "A federal jury previously convicted Bisnoff after a seven-day trial on securities fraud, wire fraud, money laundering, and aggravated identity theft charges, plus a $150,000 COVID loan fraud.",
+      "ago": "Dec 11"
+    }
+  ],
+  "financials": {
+    "amount_usd": 1950000,
+    "amount_display": "$1.95M Raised in Smart-Ring Ponzi (+ $150K COVID Relief Loan)",
+    "fine_usd": 1419525,
+    "fine_display": "$1,419,525 Criminal Restitution (+ Prior $846.5K SEC Civil Judgment)",
+    "fine_ratio_pct": 72.8,
+    "prison_months": 84,
+    "prison_display": "84 Months (7 Years) Federal Prison",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 16,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-13T06:07:00-05:00",
+    "components": {
+      "fine_ratio": 12,
+      "no_admission": 0,
+      "accountability_gap": 4
+    },
+    "rationale": "Following a seven-day federal jury conviction on securities fraud, wire fraud, money laundering, and aggravated identity theft, ESOS Rings CEO Michelle Bisnoff received a genuine deterrent of 84 months in prison and $1,419,525 in criminal restitution (72.8% of the $1.95 million raised from investors), on top of a prior $846,548 SEC civil judgment."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 11, 2026, the U.S. Attorney's Office for the Central District of California announced that U.S. District Judge Mónica Ramírez Almadani sentenced Michelle Bisnoff (also known as Michelle Angeline Silverstein and Shelly Silverstein), CEO of wearable-tech firm ESOS Rings, Inc., to 84 months (7 years) in federal prison and $1,419,525 in restitution. Following a seven-day trial, a federal jury convicted Bisnoff of securities fraud, wire fraud, money laundering, and aggravated identity theft for running a nearly $2 million ($1.95M per SEC Litigation Release No. 25826) Ponzi scheme in which she claimed ESOS owned contactless-payment smart-ring patents actually belonging to her former UK employer McLear Ltd., claimed Apple was acquiring the company, faked a terminal cancer diagnosis to lull complaining investors, and fraudulently obtained a $150,000 COVID-19 business-relief loan.",
+    "street_equivalent": "Selling shares in a wearable payment ring whose patents belonged to your former boss, telling buyers Apple is about to buy the company, recycling new investors' checks to pay earlier ones, feigning terminal cancer when investors ask for refunds, and pocketing a $150,000 pandemic relief loan on the side",
+    "street_sentence": "84 months (7 years) in federal prison and $1,419,525 in criminal restitution following a seven-day jury trial conviction, alongside an earlier SEC officer-and-director bar and $846,548 civil judgment"
+  },
+  "sources": [
+    {
+      "title": "‘Smart Rings’ CEO Sentenced to 7 Years in Federal Prison for Ponzi Scheme That Duped Investors, Lulled Victims by Falsely Claiming She Had Terminal Cancer",
+      "agency": "U.S. Attorney’s Office, Central District of California",
+      "url": "https://www.justice.gov/usao-cdca/pr/smart-rings-ceo-sentenced-7-years-federal-prison-ponzi-scheme-duped-investors-lulled",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "Litigation Release No. 25826: SEC Files Settled Fraud Charges Against Los Angeles-Based ‘Smart Ring’ Company and Its Principal (No. 2:23-cv-07553)",
+      "agency": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-25826",
+      "date": "2023-09-12"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "A contactless payment smart ring, the wearable hardware category at the center of ESOS Rings Inc.’s investor pitch. On Dec. 11, a federal judge in Los Angeles sentenced ESOS chief executive Michelle Bisnoff to 84 months in prison and $1,419,525 in restitution.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

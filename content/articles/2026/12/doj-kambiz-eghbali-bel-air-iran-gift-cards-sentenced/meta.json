@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-127",
+  "slug": "doj-kambiz-eghbali-bel-air-iran-gift-cards-sentenced",
+  "publish_date": "2026-12-13T06:04:00-05:00",
+  "edition_date": "2026-12-13",
+  "city": "Los Angeles",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Central District of California, Los Angeles"
+  },
+  "category": "Sanctions & Export Controls",
+  "agencies": [
+    "USAO-CDCA"
+  ],
+  "docket_number": "USAO-CDCA Sentencing Release (Dec. 11, 2026) · IEEPA Conspiracy",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "SANCTIONS EVASION · C.D. CAL. SENTENCING",
+  "headline": "Bel Air Man Used a Valley Video-Game Wholesaler to Funnel $2.3 Million in Gift Cards to Iran — and Drew One Year in Prison",
+  "deck": "U.S. District Judge Hernán D. Vera sentenced Kambiz Eghbali to 12 months in custody, a $100,000 fine, and $300,000 in forfeiture after he pleaded guilty to a five-and-a-half-year IEEPA sanctions conspiracy routed through third-country payment intermediaries.",
+  "byline": "By The National Security & Sanctions Desk",
+  "dateline": "LOS ANGELES",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": 2300000,
+    "amount_display": "$2.3M+ in U.S. Gift Cards Illegally Sent to Iran (2014–2019)",
+    "fine_usd": 400000,
+    "fine_display": "$400K Total ($100K Criminal Fine + $300K Forfeiture)",
+    "fine_ratio_pct": 17.4,
+    "prison_months": 12,
+    "prison_display": "12 Months (1 Year) Federal Prison",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 55,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-13T06:07:00-05:00",
+    "components": {
+      "fine_ratio": 36,
+      "no_admission": 0,
+      "accountability_gap": 19
+    },
+    "rationale": "After pleading guilty to a 5.5-year IEEPA sanctions conspiracy that exported over $2.3 million in U.S.-dollar gift cards to Iran, Kambiz Eghbali received 12 months in federal prison and $400,000 in combined fine ($100,000) and forfeiture ($300,000)—17.4% of the illicit export volume."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 11, 2026, the U.S. Attorney's Office for the Central District of California announced that U.S. District Judge Hernán D. Vera sentenced Kambiz Eghbali (also known as Cameron Eghbali), 52, a dual U.S.-Iran citizen residing in Bel Air, Los Angeles, to 12 months in federal prison, a $100,000 fine, and $300,000 in forfeiture. Eghbali pleaded guilty to one count of conspiracy to violate the International Emergency Economic Powers Act (IEEPA), admitting that from March 2014 to September 2019 he used a purported North Hills video-game wholesaler and gift-card business to illegally export more than $2.3 million in digital and physical U.S.-dollar gift cards to Iran-based co-conspirators Babak Bahizad and Hamid Hajipour, routing payments back to his U.S. bank accounts through third-party intermediaries abroad to conceal the Iranian nexus.",
+    "street_equivalent": "Running a San Fernando Valley video-game wholesaler as a five-and-a-half-year pipeline to ship $2.3 million in dollar-denominated gift cards into a comprehensively sanctioned country while laundering the settlements back through third-country cutouts—and drawing a 12-month sentence and $400,000 bill",
+    "street_sentence": "12 months in federal prison, a $100,000 fine, and $300,000 in forfeiture following a felony guilty plea to conspiracy to violate the International Emergency Economic Powers Act"
+  },
+  "sources": [
+    {
+      "title": "Bel Air Man Sentenced to 1 Year in Prison for Violating U.S. Sanctions on Iran by Sending Millions of Dollars’ Worth of Digital and Gift Cards",
+      "agency": "U.S. Attorney’s Office, Central District of California",
+      "url": "https://www.justice.gov/usao-cdca/pr/bel-air-man-sentenced-1-year-prison-violating-us-sanctions-iran-sending-millions",
+      "date": "2026-12-11"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The Moraga Gate entrance to Bel-Air in Los Angeles. On Dec. 11, federal prosecutors announced that Bel Air resident Kambiz Eghbali was sentenced to 12 months in prison, a $100,000 fine, and $300,000 in forfeiture for funneling over $2.3 million in gift cards to Iran.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

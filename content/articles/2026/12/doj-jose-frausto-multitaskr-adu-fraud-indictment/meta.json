@@ -1,0 +1,57 @@
+{
+  "id": "fc-2026-126",
+  "slug": "doj-jose-frausto-multitaskr-adu-fraud-indictment",
+  "publish_date": "2026-12-13T06:03:00-05:00",
+  "edition_date": "2026-12-13",
+  "city": "San Diego",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of California, San Diego"
+  },
+  "category": "Real Estate & Construction Fraud",
+  "agencies": [
+    "USAO-SDCA"
+  ],
+  "docket_number": "USAO-SDCA Grand Jury Indictment Press Release (Dec. 11, 2026)",
+  "legal_stage": "indicted",
+  "template": "news",
+  "eyebrow": "REAL ESTATE FRAUD · S.D. CAL. INDICTMENT",
+  "headline": "San Diego Backyard-Home C.E.O. Indicted After Allegedly Taking $17 Million From 150 Homeowners and Finishing Fewer Than 50 Units",
+  "deck": "Federal prosecutors charged Multitaskr founder Jose Frausto with wire fraud and money laundering, alleging he told clients unlawful upfront deposits sat safely in escrow while directing premature ‘completion’ certifications to construction lenders and pocketing at least $1.2 million.",
+  "byline": "By The West Coast & Courts Desk",
+  "dateline": "SAN DIEGO",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "financials": {
+    "amount_usd": 17000000,
+    "amount_display": "$17M+ Collected From ~150 Clients ($1.2M+ Allegedly Diverted)",
+    "fine_usd": null,
+    "fine_display": "Pending Trial (Indicted on Wire Fraud & Laundering Counts)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial (Up to 20 Yrs Max Per Count; Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 11, 2026, the U.S. Attorney's Office for the Southern District of California announced the federal grand jury indictment and arrest of Jose Frausto, 44, of San Diego, founder and CEO of defunct Chula Vista-based accessory dwelling unit (ADU) design-build firm Multitaskr, on wire fraud (18 U.S.C. § 1343) and money laundering (18 U.S.C. § 1956(a)(1)(B)(i)) charges. Prosecutors allege that over several years Multitaskr collected more than $17 million from roughly 150 homeowner clients while completing fewer than 50 ADUs, falsely assured customers that upfront payments violating California contracting law would be safely held in escrow while spending them immediately, encouraged false completion certifications to construction lenders to trigger premature fund releases, and diverted at least $1.2 million to Frausto personally.",
+    "street_equivalent": "Allegedly collecting $17 million from 150 Southern California homeowners to build backyard granny flats, finishing fewer than a third of them, telling clients upfront checks are parked in escrow while spending them at once, and coaching borrowers to certify unfinished backyards as complete so lenders wire the balance",
+    "street_sentence": "Indicted on federal wire fraud and money laundering counts carrying up to 20 years in prison per count if proven at trial; Frausto is presumed innocent unless and until proven otherwise in court"
+  },
+  "sources": [
+    {
+      "title": "Former Head of ADU Company Charged with Fraud",
+      "agency": "U.S. Attorney’s Office, Southern District of California",
+      "url": "https://www.justice.gov/usao-sdca/pr/former-head-adu-company-charged-fraud",
+      "date": "2026-12-11"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "The James M. Carter and Judith N. Keep United States Courthouse in downtown San Diego. On Dec. 11, the U.S. Attorney’s Office for the Southern District of California announced the indictment and arrest of Multitaskr founder Jose Frausto on wire fraud and money laundering charges.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

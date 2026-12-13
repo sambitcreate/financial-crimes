@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-128",
+  "slug": "nyag-sax-llp-cpa-data-breach-settlement",
+  "publish_date": "2026-12-13T06:05:00-05:00",
+  "edition_date": "2026-12-13",
+  "city": "New York",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "New York Office of the Attorney General (Bureau of Internet and Technology)"
+  },
+  "category": "Audit & Data Security",
+  "agencies": [
+    "NY AG"
+  ],
+  "docket_number": "NY OAG Assurance of Discontinuance · Sax LLP (Dec. 11, 2026)",
+  "legal_stage": "settlement",
+  "template": "news",
+  "eyebrow": "AUDIT & DATA SECURITY · NY AG SETTLEMENT",
+  "headline": "Accounting Firm Sax LLP Exposed 110,000 New Yorkers’ Social Security Numbers, Waited 16 Months to Say So — and Pays $5 a Head",
+  "deck": "New York Attorney General Letitia James announced a $550,000 civil settlement with the New Jersey CPA and advisory firm after investigators found it lacked universal multifactor authentication, network segmentation, and basic breach-detection logging.",
+  "byline": "By The New York & Regulation Desk",
+  "dateline": "NEW YORK",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "110,000+ New Yorkers Exposed (16-Month Notification Delay)",
+    "fine_usd": 550000,
+    "fine_display": "$550,000 Civil Penalty ($5.00 Per Exposed New Yorker)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Civil Settlement; 0 Partners Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 78,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-13T06:07:00-05:00",
+    "components": {
+      "fine_ratio": 38,
+      "no_admission": 15,
+      "accountability_gap": 25
+    },
+    "rationale": "CPA and audit firm Sax LLP settled New York Attorney General data-security and 16-month breach-delay findings for $550,000—roughly $5.00 per exposed New Yorker across more than 110,000 affected individuals—with cybersecurity injunctions, no admission of liability, and zero individual partners charged."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 11, 2026, New York Attorney General Letitia James announced a $550,000 civil settlement and cybersecurity mandate with New Jersey-based CPA, auditing, and advisory firm Sax LLP. An OAG Bureau of Internet and Technology investigation found that an August 2024 cyberattack exposed Social Security numbers, driver's license numbers, financial account data, and health insurance information belonging to more than 110,000 New Yorkers transferred to Sax by its corporate, nonprofit, and family-business clients. Investigators determined Sax failed to require multifactor authentication on all accounts, lacked network segmentation and account restrictions, lacked adequate logging and monitoring to detect the intrusion, and waited more than 16 months—until December 2025—to notify OAG or affected consumers. Sax agreed to pay $550,000 (~$5 per exposed New Yorker) and upgrade security controls, with zero individual charges.",
+    "street_equivalent": "Charging corporate and high-net-worth audit clients to inspect 110,000 customers' Social Security numbers and bank accounts without locking every office door with two-factor authentication, missing the burglary on your own security cameras, waiting sixteen months to tell the victims, and writing a $5-per-person civil check",
+    "street_sentence": "Resolved for a $550,000 civil penalty paid to New York State and mandatory cybersecurity program upgrades, with no admission of liability and zero partners or executives charged"
+  },
+  "sources": [
+    {
+      "title": "Attorney General James Secures $550,000 from CPA Advisory Firm for Failing to Protect Clients’ Customer Data",
+      "agency": "New York Office of the Attorney General",
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-550000-cpa-advisory-firm-failing-protect-clients",
+      "date": "2026-12-11"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "sage",
+    "theme": "newsprint",
+    "caption": "28 Liberty Street in Lower Manhattan, headquarters of the New York Office of the Attorney General. On Dec. 11, Attorney General Letitia James announced a $550,000 settlement with accounting firm Sax LLP over an August 2024 data breach affecting more than 110,000 New Yorkers.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

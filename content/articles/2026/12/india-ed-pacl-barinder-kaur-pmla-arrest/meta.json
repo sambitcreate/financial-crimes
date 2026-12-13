@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-124",
+  "slug": "india-ed-pacl-barinder-kaur-pmla-arrest",
+  "publish_date": "2026-12-13T06:01:00-05:00",
+  "edition_date": "2026-12-13",
+  "city": "New Delhi",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Special Court (PMLA), New Delhi · Directorate of Enforcement (Delhi Zonal Office)"
+  },
+  "category": "India & Asia",
+  "agencies": [
+    "ED",
+    "CBI"
+  ],
+  "docket_number": "ED Delhi Zonal Office Press Release (11.12.2026) · PACL & Others PMLA Case",
+  "legal_stage": "arrested",
+  "template": "news",
+  "eyebrow": "INDIA & SOUTH ASIA · ₹48,000 CRORE PMLA ARREST",
+  "headline": "India’s E.D. Arrests Daughter of Late PACL Founder in ₹48,000 Crore Ponzi Case After a 17-Month Warrant and Supreme Court Surrender Chase",
+  "deck": "Barinder Kaur was remanded to 14 days of Enforcement Directorate custody after losing anticipatory bail in the Delhi High Court and missing an initial Supreme Court surrender window, as investigators report ₹25,001 crore in attached assets already restituted to the Justice Lodha Committee.",
+  "byline": "By The South Asia Bureau",
+  "dateline": "NEW DELHI",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "live_updates": [
+    {
+      "text": "On Dec. 11, India’s Enforcement Directorate (Delhi Zonal Office) announced the Dec. 9 PMLA arrest of Barinder Kaur, daughter of late PACL founder Nirmal Singh Bhangoo, and her 14-day custodial remand.",
+      "ago": "Dec 11"
+    },
+    {
+      "text": "ED reported total domestic and overseas property attachments of ₹30,235.21 crore (~$3.55B) in the PACL probe, with ₹25,001 crore (~$2.93B) restituted to the Supreme Court-constituted Justice R.M. Lodha Committee.",
+      "ago": "Dec 11"
+    }
+  ],
+  "financials": {
+    "amount_usd": 5633802817,
+    "amount_display": "₹48,000 Crore (~$5.63B) Alleged Collective Investment Scheme",
+    "fine_usd": null,
+    "fine_display": "₹30,235.21 Cr Attached (₹25,001 Cr Restituted to Lodha Committee)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "14-Day ED PMLA Remand (Arrested Dec. 9; Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In a Dec. 11, 2026 press release, India's Directorate of Enforcement (Delhi Zonal Office) announced the Dec. 9 arrest of Barinder Kaur—daughter of late PACL founder Nirmal Singh Bhangoo—under the Prevention of Money Laundering Act (PMLA), 2002, and her 14-day custodial remand by the Special Court (PMLA). The probe stems from a CBI (BSFC, New Delhi) FIR under IPC Sections 120-B and 420 against M/s PACL India Limited, M/s PGF Limited, Bhangoo, and others over alleged fraudulent collective investment schemes totaling approximately ₹48,000 crore (~$5.63 billion). Kaur had faced an open-ended Non-Bailable Warrant since July 16, 2025, was declared a Proclaimed Person on April 15, 2026, lost anticipatory bail before the Delhi High Court on March 30, 2026, and was ordered by the Supreme Court on Sept. 25, 2026 to surrender. ED has attached ₹30,235.21 crore (~$3.55B) in Indian and overseas properties, restituting ₹25,001 crore (~$2.93B) to the Justice R.M. Lodha Committee for investor refunds.",
+    "street_equivalent": "Standing accused in a ₹48,000 crore collective investment scheme, accumulating a Non-Bailable Warrant, a Proclaimed Person notice, a High Court bail rejection, and a Supreme Court surrender order plus a one-week grace extension before entering a 14-day custodial remand",
+    "street_sentence": "Remanded to 14 days of ED custody under the PMLA pending further investigation and trial on main and supplementary Prosecution Complaints; all allegations remain contested unless proven in court"
+  },
+  "sources": [
+    {
+      "title": "Press Release (11.12.2026): ED Delhi Zonal Office arrests Barinder Kaur in PACL & Others PMLA case",
+      "agency": "Directorate of Enforcement, Government of India (ED)",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/d2ff3db6-4a54-44dc-a701-2bbced486a8f_Barinder%20Kaur%20arrest%20press%20release.pdf",
+      "date": "2026-12-11"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The Supreme Court of India in New Delhi, which constituted the Justice R.M. Lodha Committee to liquidate PACL assets for investors and on Sept. 25, 2026 ordered Barinder Kaur to surrender before the Special PMLA Court. On Dec. 11, India’s Enforcement Directorate announced her arrest and 14-day remand.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
