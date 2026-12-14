@@ -1,0 +1,79 @@
+{
+  "id": "fc-2026-130",
+  "slug": "doj-feeding-our-future-four-defendants-sentenced",
+  "publish_date": "2026-12-14T06:02:00-05:00",
+  "edition_date": "2026-12-14",
+  "city": "Minneapolis",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the District of Minnesota, Minneapolis"
+  },
+  "category": "Pandemic Relief Fraud",
+  "agencies": [
+    "USAO-MN",
+    "DOJ"
+  ],
+  "docket_number": "USAO-MN Sentencing Release (Dec. 11, 2026) · Feeding Our Future Docket",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "FEDERAL NUTRITION FRAUD · D. MINN. SENTENCINGS",
+  "headline": "Four ‘Feeding Our Future’ Defendants Sentenced to 143 Combined Months and $10.24 Million in Restitution Over Sham Pandemic Meal Sites",
+  "deck": "U.S. District Judge Nancy E. Brasel imposed federal prison terms ranging from 24 to 65 months on Suleman Yusuf Mohamed, Sahra Sharif Osman, Shakur Abdinur Abdisalam, and Aisha Hassan Hussein after guilty pleas to wire fraud in Minnesota’s $250 million child-nutrition fraud.",
+  "byline": "By The Midwest & Courts Desk",
+  "dateline": "MINNEAPOLIS",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 11, the U.S. Attorney's Office for the District of Minnesota announced that four more Feeding Our Future defendants were sentenced to a combined 143 months in federal prison and $10,241,773 in restitution.",
+      "ago": "Dec 11"
+    },
+    {
+      "text": "Suleman Yusuf Mohamed received 65 months in prison and $8,662,287 in restitution for his Star Distribution LLC role, marking the 33rd, 35th, 36th, and 37th defendants sentenced in the $250 million pandemic-aid fraud.",
+      "ago": "Dec 11"
+    }
+  ],
+  "financials": {
+    "amount_usd": 10241773,
+    "amount_display": "$10.24M Attributed Fraud Loss ($250M Overall Scheme)",
+    "fine_usd": 10241773,
+    "fine_display": "$10,241,773 Combined Criminal Restitution ($8.66M for Suleman Mohamed)",
+    "fine_ratio_pct": 100,
+    "prison_months": 143,
+    "prison_display": "143 Months Combined Federal Prison (65, 27, 27 & 24 Months)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 15,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-14T06:05:00-05:00",
+    "components": {
+      "fine_ratio": 4,
+      "no_admission": 0,
+      "accountability_gap": 11
+    },
+    "rationale": "Following wire-fraud guilty pleas in the $250 million Feeding Our Future scheme, all four defendants received custodial federal prison terms totaling 143 months (24 to 65 months each) and $10,241,773 in full restitution (100% of their attributed losses), leaving only modest leniency in the two-year-range sentences for six-figure pandemic-aid thefts and the absence of additional punitive criminal fines."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 11, 2026, the U.S. Attorney's Office for the District of Minnesota announced that U.S. District Judge Nancy E. Brasel sentenced four additional defendants who pleaded guilty to wire fraud in the $250 million Feeding Our Future federal child-nutrition fraud scheme: Suleman Yusuf Mohamed (65 months in prison, $8,662,287 restitution via Star Distribution LLC), Sahra Sharif Osman (24 months, $714,755 restitution via Youth International Club LLC), Shakur Abdinur Abdisalam (27 months, $456,681 restitution), and Aisha Hassan Hussein (27 months, $408,050 restitution via United Youth of MPLS)—totaling 143 months in federal prison and $10,241,773 in restitution.",
+    "street_equivalent": "Filing reimbursement claims for nonexistent pandemic meals for low-income schoolchildren through shell distribution and nonprofit entities, collecting $10.24 million in federal nutrition funds, and pleading guilty to wire fraud",
+    "street_sentence": "143 months combined federal prison (65, 27, 27, and 24 months) and $10,241,773 in restitution ordered by U.S. District Judge Nancy E. Brasel across four defendants, bringing the wider case to 37 defendants sentenced"
+  },
+  "sources": [
+    {
+      "title": "Four Defendants Sentenced to Total of 143 Months in Prison and $10.2 Million in Restitution for Roles in Feeding Our Future Fraud Scheme",
+      "agency": "U.S. Attorney’s Office, District of Minnesota",
+      "url": "https://www.justice.gov/usao-mn/pr/four-defendants-sentenced-total-143-months-prison-and-102-million-restitution-roles",
+      "date": "2026-12-11"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "U.S. District Judge Nancy E. Brasel of the District of Minnesota, who presided over the sentencings in Minneapolis. On Dec. 11, prosecutors announced four additional Feeding Our Future defendants received a combined 143 months in federal prison and $10.24 million in restitution.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

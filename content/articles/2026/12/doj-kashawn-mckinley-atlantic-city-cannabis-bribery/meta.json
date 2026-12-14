@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-131",
+  "slug": "doj-kashawn-mckinley-atlantic-city-cannabis-bribery",
+  "publish_date": "2026-12-14T06:03:00-05:00",
+  "edition_date": "2026-12-14",
+  "city": "Atlantic City",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the District of New Jersey, Camden"
+  },
+  "category": "Public Corruption",
+  "agencies": [
+    "USAO-DNJ",
+    "DOJ"
+  ],
+  "docket_number": "USAO-DNJ Indictment Release (Dec. 11, 2026; Indicted Dec. 9, 2026)",
+  "legal_stage": "indicted",
+  "template": "news",
+  "eyebrow": "PUBLIC CORRUPTION · D.N.J. INDICTMENT",
+  "headline": "Atlantic City Official Indicted Over $20,000 in Alleged Cash-and-Cannabis Bribes That Slashed a Dispensary’s Annual City Fee by 90 Percent",
+  "deck": "Federal prosecutors allege Constituent Services Director and School Board member Kashawn McKinley solicited cash and cannabis to reclassify a local dispensary as a ‘micro’ business—cutting its renewal fee from $25,000 to $2,500—and demanded an assault to resolve municipal fee disputes.",
+  "byline": "By The Public Corruption & Courts Desk",
+  "dateline": "CAMDEN, N.J.",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "live_updates": [
+    {
+      "text": "On Dec. 11, federal prosecutors in New Jersey announced a Dec. 9 grand jury indictment charging Atlantic City Constituent Services Director Kashawn McKinley with honest services fraud and soliciting bribes.",
+      "ago": "Dec 11"
+    },
+    {
+      "text": "McKinley is scheduled to be arraigned in Camden federal court on Dec. 16; he is presumed innocent unless and until proven otherwise.",
+      "ago": "Dec 11"
+    }
+  ],
+  "financials": {
+    "amount_usd": 20000,
+    "amount_display": "$20,000+ Alleged Cash & Cannabis Bribes (Annual Fee Cut $25K to $2.5K)",
+    "fine_usd": null,
+    "fine_display": "Pending Arraignment (Dec. 16 in Camden Federal Court)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial (Presumed Innocent; Up to 20 Yrs Statutory Max)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 11, 2026, the U.S. Attorney's Office for the District of New Jersey announced that a federal grand jury returned an indictment on Dec. 9 charging Kashawn McKinley (42), Atlantic City's Director of Constituent Services, an Atlantic City School Board member, and a member of the city's Cannabis Review Board, with honest services fraud and soliciting bribes. Prosecutors allege McKinley solicited more than $20,000 in cash and cannabis from a local cannabis business owner in exchange for official assistance—including helping secure a 'micro' cannabis classification that cut the business's annual municipal mercantile license renewal fee from $25,000 to $2,500—and allegedly demanded in October 2025 that the business owner physically assault another individual in exchange for resolving municipal fee disputes. McKinley is scheduled for arraignment on Dec. 16 in Camden federal court and is presumed innocent.",
+    "street_equivalent": "Allegedly using a municipal constituent-services office and cannabis board seat to solicit over $20,000 in cash and marijuana in exchange for a 90 percent licensing fee discount ($25,000 down to $2,500)—plus allegedly demanding a physical assault as payment in kind to clear city fee disputes",
+    "street_sentence": "Indicted on federal honest services fraud (up to 20 years maximum) and bribery counts (up to 10 years each); arraignment is scheduled for Dec. 16 in Camden federal court and the defendant is presumed innocent"
+  },
+  "sources": [
+    {
+      "title": "Atlantic City Director of Constituent Services Charged with Accepting Bribes Related to Cannabis Business",
+      "agency": "U.S. Attorney’s Office, District of New Jersey",
+      "url": "https://www.justice.gov/usao-nj/pr/atlantic-city-director-constituent-services-charged-accepting-bribes-related-cannabis-0",
+      "date": "2026-12-11"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Historic Boardwalk Hall in Atlantic City, New Jersey. On Dec. 11, federal prosecutors announced an indictment charging Atlantic City Constituent Services Director Kashawn McKinley with honest services fraud and soliciting bribes linked to local cannabis licensing.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

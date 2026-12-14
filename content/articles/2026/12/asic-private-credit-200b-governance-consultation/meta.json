@@ -1,0 +1,63 @@
+{
+  "id": "fc-2026-133",
+  "slug": "asic-private-credit-200b-governance-consultation",
+  "publish_date": "2026-12-14T06:05:00-05:00",
+  "edition_date": "2026-12-14",
+  "city": "Sydney",
+  "edition": "apac",
+  "jurisdiction": {
+    "country_iso": "AU",
+    "venue": "Australian Securities and Investments Commission (ASIC), Sydney"
+  },
+  "category": "Opinion",
+  "agencies": [
+    "ASIC"
+  ],
+  "docket_number": "ASIC 26-314MR · Consultation Paper CS 77 (14 Dec 2026)",
+  "legal_stage": "interim_order",
+  "template": "opinion",
+  "eyebrow": "OPINION",
+  "headline": "‘Time Is Up’ for Australia’s Opaque Private Credit Funds — Right After One More Three-Month Consultation",
+  "deck": "Twelve months after publishing ten principles for private credit and two surveillance reports documenting weak valuations and hidden conflicts, A.S.I.C. proposes rewriting seven regulatory guides—with industry feedback welcome until March 16, 2027.",
+  "byline": "By The Editorial Board",
+  "dateline": "SYDNEY",
+  "read_time_min": 4,
+  "layout_slot": "rail-opinion",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "7 Regulatory Guides Under Review (Retail & Wholesale Private Credit)",
+    "fine_usd": null,
+    "fine_display": "$0 (Consultation Paper CS 77 Open Until March 16, 2027)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "None (Proposed Regulatory Guidance Overhaul)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 14, 2026, the Australian Securities and Investments Commission (ASIC) issued Media Release 26-314MR and Consultation Paper CS 77 proposing updates to seven regulatory guides—including expanding Regulatory Guide 45 beyond mortgage schemes to cover private credit funds, formally defining 'private credit' and 'private credit fund,' removing roughly 40 pages of legacy text, withdrawing RG 144, and clarifying governance, valuation, liquidity, conflict, and related-party expectations for retail and wholesale fund operators. Although ASIC Commissioner Simone Constant declared 'Time is up' more than twelve months after ASIC's ten private-credit principles and surveillance reports, the consultation remains open for industry feedback until 5 p.m. AEDT on March 16, 2027.",
+    "street_equivalent": "Warning opaque non-bank lenders that 'time is up' on weak valuations, liquidity mismatches, and related-party conflicts—after a year of ten voluntary principles and two surveillance reports—by opening a fresh three-month industry feedback window on rewritten guidance",
+    "street_sentence": "No fines or binding penalties attached; Consultation Paper CS 77 remains open for submissions until March 16, 2027, while ASIC designates poor private-credit practices a 2027 enforcement priority"
+  },
+  "sources": [
+    {
+      "title": "26-314MR: ASIC consults on refreshed managed fund guidance to tackle private credit weaknesses",
+      "agency": "Australian Securities and Investments Commission (ASIC)",
+      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-314mr-asic-consults-on-refreshed-managed-fund-guidance-to-tackle-private-credit-weaknesses",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Consultation Paper CS 77: Strengthening guidance following private credit fund surveillances",
+      "agency": "Australian Securities and Investments Commission (ASIC)",
+      "url": "https://www.asic.gov.au/regulatory-resources/find-a-document/consultations/cs-77-strengthening-guidance-following-private-credit-fund-surveillances/",
+      "date": "2026-12-14"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "monochrome",
+    "caption": "Martin Place in Sydney’s central financial district. On Dec. 14, the Australian Securities and Investments Commission released Consultation Paper CS 77 proposing updates to seven regulatory guides governing retail and wholesale private credit funds.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

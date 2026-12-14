@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-132",
+  "slug": "doj-janet-theus-covid-unemployment-inmate-identities",
+  "publish_date": "2026-12-14T06:04:00-05:00",
+  "edition_date": "2026-12-14",
+  "city": "Los Angeles",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Central District of California, Los Angeles"
+  },
+  "category": "Pandemic Relief Fraud",
+  "agencies": [
+    "USAO-CDCA",
+    "DOJ"
+  ],
+  "docket_number": "USAO-CDCA Jury Verdict Release (Dec. 11, 2026)",
+  "legal_stage": "convicted",
+  "template": "news",
+  "eyebrow": "PANDEMIC BENEFITS FRAUD · C.D. CAL. VERDICT",
+  "headline": "Federal Jury Convicts Lancaster Woman in $3.3 Million Jobless-Benefits Scheme Built on Stolen Identities of 169 Children and State Prison Inmates",
+  "deck": "Jurors found Janet Theus guilty of bank fraud, conspiracy, and access-device fraud over at least 308 bogus pandemic unemployment claims—including more than 100 filed for children under age 10—aided by a California Highway Patrol dispatcher and an incarcerated co-conspirator.",
+  "byline": "By The West Coast & Courts Desk",
+  "dateline": "LOS ANGELES",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "live_updates": [
+    {
+      "text": "On Dec. 11, the U.S. Attorney's Office for the Central District of California announced that a federal jury convicted Janet Theus of conspiracy to commit bank fraud, four counts of bank fraud, and unauthorized use of an access device.",
+      "ago": "Dec 11"
+    },
+    {
+      "text": "U.S. District Judge Otis D. Wright II will sentence Theus, who faces a statutory maximum of up to 30 years in federal prison.",
+      "ago": "Dec 11"
+    }
+  ],
+  "financials": {
+    "amount_usd": 3300000,
+    "amount_display": "$3.3M in Fraudulent COVID-19 Unemployment Claims (308+ Filings)",
+    "fine_usd": null,
+    "fine_display": "Pending Sentencing Before U.S. District Judge Otis D. Wright II",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Sentencing (Up to 30 Years Statutory Max)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 11, 2026, the U.S. Attorney's Office for the Central District of California announced that a federal jury convicted Lancaster, California resident Janet Theus (46) of one count of conspiracy to commit bank fraud, four counts of bank fraud, and one count of unauthorized use of an access device. Between April 2020 and July 2022, Theus and co-conspirators—including California Highway Patrol dispatcher Erica Abson Robins and her incarcerated husband, state prison inmate Ronald Lee Robins—submitted at least 308 fraudulent COVID-19 pandemic unemployment benefit applications totaling approximately $3.3 million using stolen personal identifying information of roughly 169 children under age 18 (including over 100 children under age 10) and state prison inmates, withdrawing the payouts via ATMs. U.S. District Judge Otis D. Wright II will impose sentencing.",
+    "street_equivalent": "Filing at least 308 bogus pandemic unemployment claims—including more than 100 in the names of children under age 10 and ineligible state prison inmates—using personal data sourced through a California Highway Patrol dispatcher and a prison inmate to drain $3.3 million from ATMs",
+    "street_sentence": "Convicted by a federal jury on six felony counts carrying up to 30 years in federal prison; sentencing before U.S. District Judge Otis D. Wright II is pending"
+  },
+  "sources": [
+    {
+      "title": "Lancaster Woman Found Guilty of Fraudulently Obtaining $3.3 Million in COVID Jobless Benefits Using Stolen Identities of Prison Inmates and Children",
+      "agency": "U.S. Attorney’s Office, Central District of California",
+      "url": "https://www.justice.gov/usao-cdca/pr/lancaster-woman-found-guilty-fraudulently-obtaining-33-million-covid-jobless-benefits",
+      "date": "2026-12-11"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The Edward R. Roybal Federal Building and United States Courthouse in downtown Los Angeles. On Dec. 11, federal prosecutors announced a jury conviction against Lancaster resident Janet Theus in a $3.3 million pandemic unemployment fraud scheme.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

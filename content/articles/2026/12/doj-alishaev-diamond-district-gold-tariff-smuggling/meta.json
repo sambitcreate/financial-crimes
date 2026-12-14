@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-129",
+  "slug": "doj-alishaev-diamond-district-gold-tariff-smuggling",
+  "publish_date": "2026-12-14T06:01:00-05:00",
+  "edition_date": "2026-12-14",
+  "city": "Newark",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the District of New Jersey, Newark"
+  },
+  "category": "Tax & Customs",
+  "agencies": [
+    "USAO-DNJ",
+    "DOJ"
+  ],
+  "docket_number": "USAO-DNJ Criminal Complaint Release (Dec. 11, 2026)",
+  "legal_stage": "arrested",
+  "template": "news",
+  "eyebrow": "CUSTOMS & TRADE FRAUD · D.N.J. COMPLAINT",
+  "headline": "Diamond District Jewelers Charged With Evading $6.58 Million in Tariffs on $119.6 Million of Gold Jewelry Routed Through Jordan and JFK Carry-Ons",
+  "deck": "Federal prosecutors in New Jersey charged Alishaev Brothers principals Yuri Alishaev and his sons Natanielle and Eliyahu Elishaev with allegedly relabeling Indonesian gold jewelry as duty-free Jordanian imports, later misdeclaring gold as silver via Hong Kong and hand-carrying shipments through airports.",
+  "byline": "By The Customs & Markets Desk",
+  "dateline": "NEWARK",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "live_updates": [
+    {
+      "text": "On Dec. 11, the U.S. Attorney's Office for the District of New Jersey announced a three-count federal complaint charging Yuri Alishaev, Natanielle S. Elishaev, and Eliyahu Elishaev with trade fraud, smuggling, and international promotional money laundering conspiracies.",
+      "ago": "Dec 11"
+    },
+    {
+      "text": "Following initial appearances before U.S. Magistrate Judge Jessica S. Allen in Newark, Yuri Alishaev was ordered detained while Natanielle and Eliyahu Elishaev were released on bail; all three defendants are presumed innocent.",
+      "ago": "Dec 11"
+    }
+  ],
+  "financials": {
+    "amount_usd": 6580384,
+    "amount_display": "$6.58M Allegedly Evaded Duties (on $119.6M Jewelry Imports)",
+    "fine_usd": null,
+    "fine_display": "Pending Prosecution (Yuri Alishaev Detained; Two Sons on Bail)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial (Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 11, 2026, the U.S. Attorney's Office for the District of New Jersey announced a three-count federal complaint charging Queens residents Yuri Alishaev (55), Natanielle S. Elishaev (30), and Eliyahu Elishaev (22)—principals of the Manhattan Diamond District jewelry business Alishaev Brothers—with conspiring to evade $6,580,383.76 in U.S. customs duties on $119,643,341.16 of imported jewelry. Prosecutors allege the defendants conspired with Indonesian manufacturer PT Untung Bersama Sejahtera (UBS Gold) and a Jordanian intermediary from 2021 through mid-2025 to transship Indonesian gold jewelry through Jordan under false 'Made in Jordan' origin claims, then shifted after 2025 tariff changes to Hong Kong routing, misdeclaring gold as silver, replacement invoices, and carrying gold jewelry in carry-on luggage through JFK Airport. All three defendants are presumed innocent.",
+    "street_equivalent": "Allegedly giving Indonesian gold jewelry a brief sightseeing layover in Jordan to claim a duty-free passport, then switching to Hong Kong replacement invoices, calling gold 'silver,' and walking shipments through JFK Airport in carry-on bags to dodge $6.58 million in customs duties",
+    "street_sentence": "Pending federal prosecution in Newark on wire-fraud, smuggling, and international promotional money laundering conspiracy charges; Yuri Alishaev was ordered detained and his sons released on bail, and all defendants are presumed innocent"
+  },
+  "sources": [
+    {
+      "title": "Three New York City Diamond District Jewelers Charged in Large-Scale Trade Fraud, Smuggling, and Money Laundering Scheme",
+      "agency": "U.S. Attorney’s Office, District of New Jersey",
+      "url": "https://www.justice.gov/usao-nj/pr/three-new-york-city-diamond-district-jewelers-charged-large-scale-trade-fraud-smuggling",
+      "date": "2026-12-11"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "Manhattan’s Diamond District along West 47th Street, where prosecutors say the Alishaev Brothers jewelry enterprise operated. On Dec. 11, federal prosecutors in New Jersey announced trade-fraud, smuggling, and money-laundering conspiracy charges alleging $6.58 million in evaded customs duties.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

@@ -1,34 +1,39 @@
 {
-  "edition_date": "2026-12-13",
-  "volume": "Vol. I, No. 23",
-  "display_date": "Sunday, December 13, 2026",
+  "edition_date": "2026-12-14",
+  "volume": "Vol. I, No. 24",
+  "display_date": "Monday, December 14, 2026",
   "tagline": "All the Crimes Fit to Fine.",
-  "published_at": "2026-12-13T06:08:00-05:00",
+  "published_at": "2026-12-14T06:08:00-05:00",
   "slots": {
-    "lead_hero": "india-ed-pacl-barinder-kaur-pmla-arrest",
-    "lead_live": "doj-michelle-bisnoff-smart-rings-ponzi-sentenced",
-    "lead_right": "doj-jose-frausto-multitaskr-adu-fraud-indictment",
+    "lead_hero": "doj-alishaev-diamond-district-gold-tariff-smuggling",
+    "lead_live": "doj-feeding-our-future-four-defendants-sentenced",
+    "lead_right": "doj-kashawn-mckinley-atlantic-city-cannabis-bribery",
     "lead_grid": [
-      "doj-kambiz-eghbali-bel-air-iran-gift-cards-sentenced",
-      "nyag-sax-llp-cpa-data-breach-settlement",
-      "ftc-rocket-money-hard-to-cancel-subscriptions-settlement",
-      "doj-creaghan-harry-784m-medicare-braces-conviction"
+      "doj-janet-theus-covid-unemployment-inmate-identities",
+      "india-ed-pacl-barinder-kaur-pmla-arrest",
+      "doj-michelle-bisnoff-smart-rings-ponzi-sentenced",
+      "doj-jose-frausto-multitaskr-adu-fraud-indictment"
     ],
-    "secondary_1": "uk-insolvency-terence-kelly-six-identities-pub-fraud-sentenced",
-    "secondary_2": "fca-hunter-jones-osborne-baldwin-asset-freeze",
+    "secondary_1": "doj-kambiz-eghbali-bel-air-iran-gift-cards-sentenced",
+    "secondary_2": "nyag-sax-llp-cpa-data-breach-settlement",
     "rail_feature": "sebi-jane-street-mumbai-options-manipulation",
     "rail_mini": [
+      "ftc-rocket-money-hard-to-cancel-subscriptions-settlement",
+      "doj-creaghan-harry-784m-medicare-braces-conviction",
+      "uk-insolvency-terence-kelly-six-identities-pub-fraud-sentenced",
+      "fca-hunter-jones-osborne-baldwin-asset-freeze"
+    ],
+    "rail_opinion": [
+      "asic-private-credit-200b-governance-consultation",
+      "sec-off-channel-communications-safe-harbor-proposal",
+      "rbi-money-mule-account-freeze-sop"
+    ],
+    "ledger": [
+      "fincen-sdtm-outage-bsa-sar-filing-holiday",
       "doj-jason-pallante-fake-presidential-pac-conviction",
       "doj-kodiak-gas-services-cartel-payments-declination",
       "doj-dana-williamson-california-chief-of-staff-sentenced",
-      "india-ed-suraksha-arc-yes-bank-circular-margin-attachment"
-    ],
-    "rail_opinion": [
-      "sec-off-channel-communications-safe-harbor-proposal",
-      "rbi-money-mule-account-freeze-sop",
-      "fincen-sdtm-outage-bsa-sar-filing-holiday"
-    ],
-    "ledger": [
+      "india-ed-suraksha-arc-yes-bank-circular-margin-attachment",
       "doj-alicia-hiller-lifeline-recruiting-medicare-dme-sentencing",
       "sec-activision-personal-trainer-insider-trading",
       "india-ed-idfc-first-bank-public-funds-attachment",
@@ -142,23 +147,28 @@
     ]
   },
   "article_slugs": [
+    "doj-alishaev-diamond-district-gold-tariff-smuggling",
+    "doj-feeding-our-future-four-defendants-sentenced",
+    "doj-kashawn-mckinley-atlantic-city-cannabis-bribery",
+    "doj-janet-theus-covid-unemployment-inmate-identities",
     "india-ed-pacl-barinder-kaur-pmla-arrest",
     "doj-michelle-bisnoff-smart-rings-ponzi-sentenced",
     "doj-jose-frausto-multitaskr-adu-fraud-indictment",
     "doj-kambiz-eghbali-bel-air-iran-gift-cards-sentenced",
     "nyag-sax-llp-cpa-data-breach-settlement",
+    "sebi-jane-street-mumbai-options-manipulation",
     "ftc-rocket-money-hard-to-cancel-subscriptions-settlement",
     "doj-creaghan-harry-784m-medicare-braces-conviction",
     "uk-insolvency-terence-kelly-six-identities-pub-fraud-sentenced",
     "fca-hunter-jones-osborne-baldwin-asset-freeze",
-    "sebi-jane-street-mumbai-options-manipulation",
+    "asic-private-credit-200b-governance-consultation",
+    "sec-off-channel-communications-safe-harbor-proposal",
+    "rbi-money-mule-account-freeze-sop",
+    "fincen-sdtm-outage-bsa-sar-filing-holiday",
     "doj-jason-pallante-fake-presidential-pac-conviction",
     "doj-kodiak-gas-services-cartel-payments-declination",
     "doj-dana-williamson-california-chief-of-staff-sentenced",
     "india-ed-suraksha-arc-yes-bank-circular-margin-attachment",
-    "sec-off-channel-communications-safe-harbor-proposal",
-    "rbi-money-mule-account-freeze-sop",
-    "fincen-sdtm-outage-bsa-sar-filing-holiday",
     "doj-alicia-hiller-lifeline-recruiting-medicare-dme-sentencing",
     "sec-activision-personal-trainer-insider-trading",
     "india-ed-idfc-first-bank-public-funds-attachment",

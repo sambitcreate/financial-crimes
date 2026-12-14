@@ -111,6 +111,22 @@
     "toySubtext": "A$300K · OWN COSTS PAID",
     "alt": "Impressionist oil study of the sunlit foyer of the Law Courts Building at Queens Square in Sydney, accompanying coverage of the Federal Court civil penalty order against former Noumi chief executive Rory Macleod."
   },
+  "asic-private-credit-200b-governance-consultation": {
+    "refImage": "/paint-refs/asic-private-credit-200b-governance-consultation.jpg",
+    "subject": "Martin Place, Sydney central financial district",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Martin_Place,_Feb_2023.jpg",
+    "sourceLicense": "CC BY 2.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.53,
+      "v": 0.47
+    },
+    "paletteMood": "monochrome-noir",
+    "toyKind": "redaction",
+    "toyText": "TIME IS UP · 2027",
+    "toySubtext": "7 GUIDES · CONSULTATION",
+    "alt": "Monochrome oil painting of Martin Place in Sydney, illustrating ASIC's December 2026 consultation on private credit fund governance and valuation disclosures."
+  },
   "asic-shane-allan-rose-director-disqualification": {
     "refImage": "/paint-refs/asic-shane-allan-rose-director-disqualification.jpg",
     "subject": "Gold Coast skyline in Surfers Paradise, Queensland, Australia",
@@ -383,6 +399,22 @@
     "toySubtext": "14,000 FALSE DME ORDERS",
     "alt": "Impressionist oil painting of the Intracoastal Waterway and skyline in Boca Raton, Florida, where Lifeline Recruiting owner Alicia Hiller operated prior to her six-month Medicare fraud sentence."
   },
+  "doj-alishaev-diamond-district-gold-tariff-smuggling": {
+    "refImage": "/paint-refs/doj-alishaev-diamond-district-gold-tariff-smuggling.jpg",
+    "subject": "West 47th Street Diamond District, Manhattan",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NYC_diamond_district.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.45,
+      "v": 0.36
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "coins",
+    "toyText": "$6.58M ALLEGED",
+    "toySubtext": "3 CHARGED · PENDING TRIAL",
+    "alt": "Impressionist oil painting of Manhattan's West 47th Street Diamond District, illustrating federal trade-fraud, smuggling, and money-laundering conspiracy allegations against three Alishaev Brothers jewelers."
+  },
   "doj-amazon-flanagan-24m-film-marketing-fraud": {
     "refImage": "/paint-refs/doj-amazon-flanagan-24m-film-marketing-fraud.jpg",
     "subject": "The Culver Studios Mansion in Culver City, Home of Amazon MGM Studios",
@@ -511,6 +543,22 @@
     "toySubtext": "INDICTED · PENDING TRIAL",
     "alt": "Impressionist oil painting of the Bob Casey United States Courthouse in Houston, Texas, where former laboratory owner Emylee Thai made her initial federal appearance on pending Medicare billing and obstruction charges."
   },
+  "doj-feeding-our-future-four-defendants-sentenced": {
+    "refImage": "/paint-refs/doj-feeding-our-future-four-defendants-sentenced.jpg",
+    "subject": "U.S. District Judge Nancy E. Brasel, District of Minnesota",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nancy_E._Brasel_(cropped).jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": true,
+    "focalPoint": {
+      "u": 0.47,
+      "v": 0.29
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "gavel-ripple",
+    "toyText": "143 MOS · $10.2M",
+    "toySubtext": "4 SENTENCED · MINN. COURT",
+    "alt": "Impressionist oil portrait of U.S. District Judge Nancy E. Brasel of the District of Minnesota, who sentenced four Feeding Our Future wire-fraud defendants to a combined 143 months in federal prison and $10.24 million in restitution."
+  },
   "doj-giampaolo-guarino-main-street-lending-hamptons": {
     "refImage": "/paint-refs/doj-giampaolo-guarino-main-street-lending-hamptons.jpg",
     "subject": "Federal Reserve Bank of Boston tower at 600 Atlantic Avenue",
@@ -558,6 +606,22 @@
     "toyText": "$36M · NO ADMISSION",
     "toySubtext": "FIRST PACE SETTLEMENT · 0 PRISON",
     "alt": "Impressionist oil study of the Robert F. Kennedy Department of Justice Building in Washington, accompanying coverage of InnovAge Holding Corporation's $36 million False Claims Act settlement."
+  },
+  "doj-janet-theus-covid-unemployment-inmate-identities": {
+    "refImage": "/paint-refs/doj-janet-theus-covid-unemployment-inmate-identities.jpg",
+    "subject": "Edward R. Roybal Federal Building and U.S. Courthouse, Los Angeles",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roybal_Building.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.45,
+      "v": 0.44
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "envelopes",
+    "toyText": "308 BOGUS CLAIMS",
+    "toySubtext": "CONVICTED · $3.3M VERDICT",
+    "alt": "Impressionist oil painting of the Edward R. Roybal Federal Building and U.S. Courthouse in Los Angeles, illustrating the federal jury conviction of Janet Theus in a $3.3 million COVID-19 unemployment benefits fraud."
   },
   "doj-jason-pallante-fake-presidential-pac-conviction": {
     "refImage": "/paint-refs/doj-jason-pallante-fake-presidential-pac-conviction.jpg",
@@ -654,6 +718,22 @@
     "toyText": "$53M NO ADMISSION",
     "toySubtext": "0 EXECS CHARGED · 0 DAYS",
     "alt": "Impressionist oil painting of the Karl Storz headquarters in Tuttlingen, Germany, illustrating the U.S. subsidiary's $53 million False Claims Act civil settlement reached without a determination of liability."
+  },
+  "doj-kashawn-mckinley-atlantic-city-cannabis-bribery": {
+    "refImage": "/paint-refs/doj-kashawn-mckinley-atlantic-city-cannabis-bribery.jpg",
+    "subject": "Boardwalk Hall, Atlantic City, New Jersey",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Boardwalk_Hall_01_(cropped).JPG",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.4,
+      "v": 0.48
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "stamp",
+    "toyText": "$25K → $2.5K FEE",
+    "toySubtext": "INDICTED · PENDING TRIAL",
+    "alt": "Impressionist oil painting of Boardwalk Hall in Atlantic City, New Jersey, illustrating a federal grand jury indictment alleging municipal cannabis-licensing bribery against Constituent Services Director Kashawn McKinley."
   },
   "doj-kodiak-gas-services-cartel-payments-declination": {
     "refImage": "/paint-refs/doj-kodiak-gas-services-cartel-payments-declination.jpg",
