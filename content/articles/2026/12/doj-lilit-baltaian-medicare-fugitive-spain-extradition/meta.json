@@ -1,0 +1,80 @@
+{
+  "id": "fc-2026-136",
+  "slug": "doj-lilit-baltaian-medicare-fugitive-spain-extradition",
+  "publish_date": "2026-12-15T06:03:00-05:00",
+  "edition_date": "2026-12-15",
+  "city": "Los Angeles",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Central District of California, Los Angeles"
+  },
+  "category": "Healthcare Fraud",
+  "agencies": [
+    "DOJ",
+    "HHS-OIG",
+    "FBI"
+  ],
+  "docket_number": "DOJ OPA Press Release No. 26-1478 (Dec. 14, 2026)",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "MEDICARE FRAUD · EXTRADITION & 54-MONTH SENTENCE",
+  "headline": "Physician Who Sold Her House, Faked a Lost Passport, and Fled to Spain After a $1.45 Million Medicare Guilty Plea Is Returned to Serve 54 Months",
+  "deck": "Extradited from Spain and detained in Los Angeles federal court, California doctor Lilit Gagikovna Baltaian faces a 54-month prison term and $1.5 million in restitution imposed in absentia after pre-signing blank Medicare home-health forms and skipping bail on a secret second passport.",
+  "byline": "By The Health & Courts Desk",
+  "dateline": "LOS ANGELES",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "live_updates": [
+    {
+      "text": "On Dec. 14, the Justice Department announced that 61-year-old California physician Lilit Gagikovna Baltaian was extradited from Spain and ordered detained in Los Angeles federal court to serve her 54-month Medicare fraud sentence.",
+      "ago": "Dec 14"
+    },
+    {
+      "text": "Prosecutors said Baltaian sold her California house for $1.58 million without notifying Pretrial Services and obtained a secret replacement passport while her original passport was in court custody before fleeing to Spain in 2024.",
+      "ago": "Dec 14"
+    }
+  ],
+  "financials": {
+    "amount_usd": 1449050,
+    "amount_display": "$1,449,050 Confirmed Medicare Loss (Part B & Home-Health Scheme)",
+    "fine_usd": 1497160,
+    "fine_display": "$1,497,159.64 Criminal Restitution (Ordered in Absentia June 12, 2025)",
+    "fine_ratio_pct": 103.3,
+    "prison_months": 54,
+    "prison_display": "54 Months Federal Prison (Extradited From Spain Dec. 2026)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 13,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-15T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 3,
+      "no_admission": 0,
+      "accountability_gap": 10
+    },
+    "rationale": "Baltaian pleaded guilty to health care fraud causing $1,449,050 in Medicare losses and was sentenced in absentia to 54 months in federal prison plus $1,497,159.64 in restitution (103.3% of the confirmed loss), with international extradition from Spain enforcing custodial accountability and leaving only modest leniency in the absence of an additional punitive fine."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In Press Release 26-1478 (Dec. 14, 2026), the Justice Department announced the extradition from Spain of California physician Lilit Gagikovna Baltaian (61), who pleaded guilty in November 2024 to health care fraud after pre-signing blank, undated Medicare home-health certification forms for four Los Angeles agencies between 2012 and 2018, causing at least $1,449,050 in Medicare losses. Ten days before signing her plea agreement, she secretly sold her California home for $1,584,000, obtained an expedited replacement passport by falsely reporting her court-held passport lost at home, returned the original passport after a brief Mexico trip, and fled to Spain. Sentenced in absentia on June 12, 2025 to 54 months in prison and $1,497,159.64 in restitution, she was arrested in Spain in August 2025 and detained in Los Angeles federal court on Dec. 11, 2026.",
+    "street_equivalent": "Pre-signing blank Medicare home-health forms for $1.45 million in fraudulent billings, quietly selling your house for $1.58 million ten days before signing a guilty plea, telling the State Department your court-held passport was lost at home to get a spare, and vanishing to Spain before being marched back up a Los Angeles jetbridge",
+    "street_sentence": "54 months in federal prison and $1,497,159.64 in criminal restitution (103.3% of confirmed Medicare loss), imposed in absentia on June 12, 2025 and now enforced following extradition from Spain"
+  },
+  "sources": [
+    {
+      "title": "Fugitive Physician Extradited from Spain to Serve Sentence for Medicare Fraud Scheme (Press Release No. 26-1478)",
+      "agency": "U.S. Department of Justice, Office of Public Affairs",
+      "url": "https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
+      "date": "2026-12-14"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "Federal agents from the F.B.I. and H.H.S.-O.I.G. escorting California physician Lilit Gagikovna Baltaian along an airport jetbridge following her extradition from Spain. On Dec. 14, the Justice Department announced her return to Los Angeles to serve a 54-month prison sentence.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

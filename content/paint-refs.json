@@ -431,6 +431,22 @@
     "toySubtext": "GUILTY PLEA · UP TO 20 YRS",
     "alt": "Impressionist oil study of the colonnaded Culver Studios Mansion in Culver City, illustrating former Amazon employee Brian Christopher Flanagan's guilty plea in a $24 million fake film-marketing invoice conspiracy."
   },
+  "doj-anton-zalesov-veb-russian-bank-sanctions-indictment": {
+    "refImage": "/paint-refs/doj-anton-zalesov-veb-russian-bank-sanctions-indictment.jpg",
+    "subject": "Vnesheconombank (VEB.RF) headquarters, Moscow",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Building_of_Vnesheconombank.jpg",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.56,
+      "v": 0.48
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "envelopes",
+    "toyText": "$1B DEBT ALLEGED",
+    "toySubtext": "INDICTED · PENDING TRIAL",
+    "alt": "Impressionist oil painting of the Vnesheconombank headquarters in Moscow, illustrating the federal sanctions-evasion and criminal contempt indictment of dual U.S.-Russian citizen Anton Zalesov."
+  },
   "doj-binance-north-korea-crypto-forfeiture": {
     "refImage": "/paint-refs/doj-binance-north-korea-crypto-forfeiture.jpg",
     "subject": "E. Barrett Prettyman U.S. Courthouse, Washington",
@@ -750,6 +766,38 @@
     "toyText": "DECLINED BY D.O.J.",
     "toySubtext": "$2.4M FORFEIT · $0 FINE",
     "alt": "Impressionist oil painting of the downtown Houston skyline at night, illustrating the Justice Department's corporate enforcement declination and $2.4 million forfeiture agreement with Houston-based Kodiak Gas Services."
+  },
+  "doj-lilit-baltaian-medicare-fugitive-spain-extradition": {
+    "refImage": "/paint-refs/doj-lilit-baltaian-medicare-fugitive-spain-extradition.jpg",
+    "subject": "Lilit Gagikovna Baltaian, California physician, escorted by federal agents",
+    "sourceUrl": "https://www.justice.gov/opa/pr/fugitive-physician-extradited-spain-serve-sentence-medicare-fraud-scheme",
+    "sourceLicense": "Public Domain",
+    "isPortrait": true,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.34
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "gavel-ripple",
+    "toyText": "54 MOS · $1.5M DUE",
+    "toySubtext": "SENTENCED · 2ND PASSPORT",
+    "alt": "Impressionist oil portrait of California physician Lilit Gagikovna Baltaian escorted along an airport jetbridge by F.B.I. and H.H.S.-O.I.G. agents after her extradition from Spain to serve a 54-month Medicare fraud sentence."
+  },
+  "doj-macdonald-weickgenant-200m-sham-trust-tax-shelter": {
+    "refImage": "/paint-refs/doj-macdonald-weickgenant-200m-sham-trust-tax-shelter.jpg",
+    "subject": "Motor yacht Always Somewhere, Justice Department exhibit",
+    "sourceUrl": "https://www.justice.gov/opa/pr/texas-promoter-and-texas-return-preparer-plead-guilty-operating-illegal-tax-shelter",
+    "sourceLicense": "Public Domain",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.54,
+      "v": 0.42
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "coins",
+    "toyText": "$200M TAX LOSS",
+    "toySubtext": "GUILTY PLEA · $1.5B TRUSTS",
+    "alt": "Impressionist oil painting of the motor yacht Always Somewhere from a Justice Department exhibit in the $200 million sham-trust tax shelter guilty pleas of Duncan John MacDonald and Thomas Weickgenant."
   },
   "doj-michelle-bisnoff-smart-rings-ponzi-sentenced": {
     "refImage": "/paint-refs/doj-michelle-bisnoff-smart-rings-ponzi-sentenced.jpg",
@@ -1118,6 +1166,22 @@
     "toyText": "€58.4M FUEL PROBE",
     "toySubtext": "7 ARRESTED · ALLEGED",
     "alt": "Impressionist aerial oil painting of the Seefeld fuel storage tank farm in Brandenburg near Berlin, illustrating EPPO Investigation Water into Wine into an alleged four-country designer-fuel VAT and excise-duty evasion scheme."
+  },
+  "fca-abandons-motor-finance-compensation-scheme": {
+    "refImage": "/paint-refs/fca-abandons-motor-finance-compensation-scheme.jpg",
+    "subject": "Supreme Court of the United Kingdom portal, Middlesex Guildhall, London",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:London,_The_Supreme_Court_--_2016_--_4812.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.5,
+      "v": 0.46
+    },
+    "paletteMood": "monochrome-noir",
+    "toyKind": "redaction",
+    "toyText": "SCHEME ABANDONED",
+    "toySubtext": "£7.5B PROVISIONED · STAY",
+    "alt": "Monochrome impressionist oil study of the carved entrance to the Supreme Court of the United Kingdom in London, illustrating the F.C.A. decision to stop defending its motor finance compensation scheme."
   },
   "fca-hunter-jones-osborne-baldwin-asset-freeze": {
     "refImage": "/paint-refs/fca-hunter-jones-osborne-baldwin-asset-freeze.jpg",
@@ -1918,6 +1982,22 @@
     "toyText": "HK$29.6M SHORTFALL",
     "toySubtext": "SFC FREEZE · ~270 CLIENTS",
     "alt": "Impressionist oil study of Hong Kong's Victoria Harbour financial skyline at night, accompanying coverage of the Securities and Futures Commission restriction notice freezing client assets at DA YUE Financial Group Limited."
+  },
+  "sfc-pun-ko-fung-csc-securities-lifetime-ban": {
+    "refImage": "/paint-refs/sfc-pun-ko-fung-csc-securities-lifetime-ban.jpg",
+    "subject": "Exchange Square twin towers, Central, Hong Kong",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exchange_Square_(%E4%BA%A4%E6%98%93%E5%BB%A3%E5%A1%B2),_Hong_Kong_Stock_Exchange,_Hong_Kong_SAR,_China_(Ank_Kumar,_Infosys_Limited)_02.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.52,
+      "v": 0.42
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "stamp",
+    "toyText": "LIFE BAN · $0 FINE",
+    "toySubtext": "5.7M SHARES · 0 PRISON",
+    "alt": "Impressionist oil painting of the twin towers of Exchange Square in Hong Kong, illustrating the Securities and Futures Commission lifetime industry ban of former CSC Securities brokerage head Pun Ko Fung."
   },
   "sfc-sir-dickson-poon-honey-insider-dealing": {
     "refImage": "/paint-refs/sfc-sir-dickson-poon-honey-insider-dealing.jpg",

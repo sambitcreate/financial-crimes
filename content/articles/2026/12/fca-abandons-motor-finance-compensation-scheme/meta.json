@@ -1,0 +1,57 @@
+{
+  "id": "fc-2026-138",
+  "slug": "fca-abandons-motor-finance-compensation-scheme",
+  "publish_date": "2026-12-15T06:05:00-05:00",
+  "edition_date": "2026-12-15",
+  "city": "London",
+  "edition": "uk",
+  "jurisdiction": {
+    "country_iso": "GB",
+    "venue": "Financial Conduct Authority (FCA), London"
+  },
+  "category": "Opinion",
+  "agencies": [
+    "FCA"
+  ],
+  "docket_number": "FCA Motor Finance Statement (Dec. 15, 2026)",
+  "legal_stage": "interim_order",
+  "template": "opinion",
+  "eyebrow": "OPINION",
+  "headline": "Britain’s Financial Watchdog Analyzed 30 Million Car Loans, Built a Redress Scheme, Miscategorized Its Own Data Twice—and Walked Out of Court",
+  "deck": "After lenders provisioned more than £7.5 billion and mailed over 2 million ‘no redress’ letters, the F.C.A. announced it will no longer defend its motor finance compensation scheme in court, sending millions of borrowers back to individual lender queues and 36-percent claims middlemen.",
+  "byline": "By The Editorial Board",
+  "dateline": "LONDON",
+  "read_time_min": 4,
+  "layout_slot": "rail-opinion",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "£7.5B+ Lender Provisions Across 111 Lenders & 30M+ Analyzed Car Loans",
+    "fine_usd": null,
+    "fine_display": "£0 (Industry-Wide Compensation Scheme Abandoned Pending Litigation Stay)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "None (FCA Administrative Policy Statement)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In a Dec. 15, 2026 policy statement, the UK Financial Conduct Authority announced it is 'no longer in the public interest' to defend legal challenges to the motor finance compensation scheme it established in March 2026 covering an estimated 111 lenders and over 30 million analyzed agreements—after uncovering a further 'data categorisation inconsistency' on top of previously disclosed data errors. Asking courts to stay litigation until Feb. 16, 2027, the FCA said it is 'very unlikely' to build a replacement scheme and will return millions of complaints to individual lender handling (8-week windows and Financial Ombudsman escalation) and voluntary lender-by-lender agreements, even as lenders have already provisioned over £7.5 billion and sent more than 2 million 'no redress' letters.",
+    "street_equivalent": "Spending years designing a nationwide refund system for 30 million car loans after lenders set aside £7.5 billion, discovering a second spreadsheet categorization mistake while writing your legal defense, forfeiting the courtroom fight, and telling borrowers to line up one by one at the dealership lender's complaints desk",
+    "street_sentence": "No penalties or binding nationwide redress scheme; FCA seeks a litigation stay until Feb. 16, 2027 and pledges individual supervisory talks with lenders while warning consumers that claims firms may take up to 36% of any payout"
+  },
+  "sources": [
+    {
+      "title": "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
+      "agency": "Financial Conduct Authority (UK)",
+      "url": "https://www.fca.org.uk/news/statements/fca-not-defend-motor-finance-scheme-legal-challenges-sets-out-no-scheme-plans",
+      "date": "2026-12-15"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "monochrome",
+    "caption": "Carved stonework above the entrance to the Supreme Court of the United Kingdom at Middlesex Guildhall in London, whose motor finance judgment framed the redress battle. On Dec. 15, the F.C.A. announced it would stop defending its industry-wide compensation scheme in court.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "fc-2026-135",
+  "slug": "doj-anton-zalesov-veb-russian-bank-sanctions-indictment",
+  "publish_date": "2026-12-15T06:02:00-05:00",
+  "edition_date": "2026-12-15",
+  "city": "Newark",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the District of New Jersey, Newark"
+  },
+  "category": "Sanctions & Banking",
+  "agencies": [
+    "DOJ",
+    "USAO-DNJ",
+    "FDIC-OIG",
+    "USPIS",
+    "HSI"
+  ],
+  "docket_number": "DOJ OPA Press Release No. 26-1482 (Dec. 14, 2026)",
+  "legal_stage": "indicted",
+  "template": "news",
+  "eyebrow": "SANCTIONS EVASION · D.N.J. INDICTMENT",
+  "headline": "Dual U.S.-Russian Citizen Indicted Over $1 Billion in Allegedly Prohibited Debt for Secret VEB-Owned Czech Steelmaker—and Dodging a Newark Subpoena",
+  "deck": "Federal prosecutors in New Jersey charged Anton Zalesov with conspiring to violate U.S. sanctions on Russian state bank VEB.RF through shell-company ownership layers, and with criminal contempt after allegedly refusing a grand jury subpoena handed to him at Newark Airport.",
+  "byline": "By The Sanctions & Courts Desk",
+  "dateline": "NEWARK",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 14, a federal grand jury in the District of New Jersey indicted dual U.S. and Russian citizen Anton Zalesov on one count of conspiring to violate IEEPA sanctions and one count of criminal contempt of court.",
+      "ago": "Dec 14"
+    },
+    {
+      "text": "Prosecutors allege Zalesov helped conceal VEB.RF's ownership of a Czech steelmaker that received over $1 billion in prohibited long-term financing between 2016 and May 2022, then refused to comply with a 2025 grand jury subpoena served at Newark Liberty International Airport; Zalesov is presumed innocent.",
+      "ago": "Dec 14"
+    }
+  ],
+  "financials": {
+    "amount_usd": 1000000000,
+    "amount_display": "$1B+ Allegedly Prohibited Debt Financing (2016–2022)",
+    "fine_usd": null,
+    "fine_display": "Pending Prosecution (Indicted in D.N.J.)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial (Presumed Innocent; Up to 20 Yrs Max on IEEPA Count)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In Press Release 26-1482 (Dec. 14, 2026), the Justice Department announced a two-count District of New Jersey grand jury indictment charging dual U.S.-Russian citizen Anton Zalesov (43), who had been living and working in Vancouver, Canada, with conspiring to violate the International Emergency Economic Powers Act (IEEPA) and criminal contempt of court. Prosecutors allege Zalesov helped Russian state development bank VEB.RF (formerly Vnesheconombank) acquire a Czech steelmaker in April 2014 through shell companies and nominee owners, chaired its supervisory board until 2018, and approved over $1 billion in prohibited long-term debt financing from a U.S. bank's European subsidiary between 2016 and May 2022 after OFAC placed VEB on the Sectoral Sanctions Identifications List—before refusing a 2025 grand jury subpoena served at Newark Liberty International Airport. Zalesov is presumed innocent.",
+    "street_equivalent": "Allegedly camouflaging a sanctioned Russian state bank's ownership of a Czech steel company behind nominee layers so a U.S. bank's European arm extended over $1 billion in prohibited long-term debt, then getting handed a federal grand jury subpoena at Newark Airport and deciding not to come back to the United States",
+    "street_sentence": "Pending federal prosecution in Newark on one IEEPA sanctions-conspiracy count and one criminal contempt count; defendant is presumed innocent"
+  },
+  "sources": [
+    {
+      "title": "Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions (Press Release No. 26-1482)",
+      "agency": "U.S. Department of Justice, Office of Public Affairs",
+      "url": "https://www.justice.gov/opa/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Dual U.S. and Russian Citizen Indicted for Conspiring to Violate Sanctions (District of New Jersey Mirror)",
+      "agency": "U.S. Attorney’s Office, District of New Jersey",
+      "url": "https://www.justice.gov/usao-nj/pr/dual-us-and-russian-citizen-indicted-conspiring-violate-sanctions",
+      "date": "2026-12-14"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Headquarters of Russian state development bank Vnesheconombank (VEB.RF) in Moscow. On Dec. 14, a federal grand jury in New Jersey indicted dual U.S.-Russian citizen Anton Zalesov over more than $1 billion in allegedly prohibited debt financing tied to a VEB-controlled Czech steelmaker.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

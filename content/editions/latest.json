@@ -1,34 +1,39 @@
 {
-  "edition_date": "2026-12-14",
-  "volume": "Vol. I, No. 24",
-  "display_date": "Monday, December 14, 2026",
+  "edition_date": "2026-12-15",
+  "volume": "Vol. I, No. 25",
+  "display_date": "Tuesday, December 15, 2026",
   "tagline": "All the Crimes Fit to Fine.",
-  "published_at": "2026-12-14T06:08:00-05:00",
+  "published_at": "2026-12-15T06:08:00-05:00",
   "slots": {
-    "lead_hero": "doj-alishaev-diamond-district-gold-tariff-smuggling",
-    "lead_live": "doj-feeding-our-future-four-defendants-sentenced",
-    "lead_right": "doj-kashawn-mckinley-atlantic-city-cannabis-bribery",
+    "lead_hero": "doj-macdonald-weickgenant-200m-sham-trust-tax-shelter",
+    "lead_live": "doj-anton-zalesov-veb-russian-bank-sanctions-indictment",
+    "lead_right": "doj-lilit-baltaian-medicare-fugitive-spain-extradition",
     "lead_grid": [
-      "doj-janet-theus-covid-unemployment-inmate-identities",
-      "india-ed-pacl-barinder-kaur-pmla-arrest",
-      "doj-michelle-bisnoff-smart-rings-ponzi-sentenced",
-      "doj-jose-frausto-multitaskr-adu-fraud-indictment"
+      "doj-alishaev-diamond-district-gold-tariff-smuggling",
+      "doj-feeding-our-future-four-defendants-sentenced",
+      "doj-kashawn-mckinley-atlantic-city-cannabis-bribery",
+      "doj-janet-theus-covid-unemployment-inmate-identities"
     ],
-    "secondary_1": "doj-kambiz-eghbali-bel-air-iran-gift-cards-sentenced",
-    "secondary_2": "nyag-sax-llp-cpa-data-breach-settlement",
+    "secondary_1": "sfc-pun-ko-fung-csc-securities-lifetime-ban",
+    "secondary_2": "india-ed-pacl-barinder-kaur-pmla-arrest",
     "rail_feature": "sebi-jane-street-mumbai-options-manipulation",
     "rail_mini": [
+      "doj-michelle-bisnoff-smart-rings-ponzi-sentenced",
+      "doj-jose-frausto-multitaskr-adu-fraud-indictment",
+      "doj-kambiz-eghbali-bel-air-iran-gift-cards-sentenced",
+      "nyag-sax-llp-cpa-data-breach-settlement"
+    ],
+    "rail_opinion": [
+      "fca-abandons-motor-finance-compensation-scheme",
+      "asic-private-credit-200b-governance-consultation",
+      "sec-off-channel-communications-safe-harbor-proposal"
+    ],
+    "ledger": [
       "ftc-rocket-money-hard-to-cancel-subscriptions-settlement",
       "doj-creaghan-harry-784m-medicare-braces-conviction",
       "uk-insolvency-terence-kelly-six-identities-pub-fraud-sentenced",
-      "fca-hunter-jones-osborne-baldwin-asset-freeze"
-    ],
-    "rail_opinion": [
-      "asic-private-credit-200b-governance-consultation",
-      "sec-off-channel-communications-safe-harbor-proposal",
-      "rbi-money-mule-account-freeze-sop"
-    ],
-    "ledger": [
+      "fca-hunter-jones-osborne-baldwin-asset-freeze",
+      "rbi-money-mule-account-freeze-sop",
       "fincen-sdtm-outage-bsa-sar-filing-holiday",
       "doj-jason-pallante-fake-presidential-pac-conviction",
       "doj-kodiak-gas-services-cartel-payments-declination",
@@ -147,22 +152,27 @@
     ]
   },
   "article_slugs": [
+    "doj-macdonald-weickgenant-200m-sham-trust-tax-shelter",
+    "doj-anton-zalesov-veb-russian-bank-sanctions-indictment",
+    "doj-lilit-baltaian-medicare-fugitive-spain-extradition",
     "doj-alishaev-diamond-district-gold-tariff-smuggling",
     "doj-feeding-our-future-four-defendants-sentenced",
     "doj-kashawn-mckinley-atlantic-city-cannabis-bribery",
     "doj-janet-theus-covid-unemployment-inmate-identities",
+    "sfc-pun-ko-fung-csc-securities-lifetime-ban",
     "india-ed-pacl-barinder-kaur-pmla-arrest",
+    "sebi-jane-street-mumbai-options-manipulation",
     "doj-michelle-bisnoff-smart-rings-ponzi-sentenced",
     "doj-jose-frausto-multitaskr-adu-fraud-indictment",
     "doj-kambiz-eghbali-bel-air-iran-gift-cards-sentenced",
     "nyag-sax-llp-cpa-data-breach-settlement",
-    "sebi-jane-street-mumbai-options-manipulation",
+    "fca-abandons-motor-finance-compensation-scheme",
+    "asic-private-credit-200b-governance-consultation",
+    "sec-off-channel-communications-safe-harbor-proposal",
     "ftc-rocket-money-hard-to-cancel-subscriptions-settlement",
     "doj-creaghan-harry-784m-medicare-braces-conviction",
     "uk-insolvency-terence-kelly-six-identities-pub-fraud-sentenced",
     "fca-hunter-jones-osborne-baldwin-asset-freeze",
-    "asic-private-credit-200b-governance-consultation",
-    "sec-off-channel-communications-safe-harbor-proposal",
     "rbi-money-mule-account-freeze-sop",
     "fincen-sdtm-outage-bsa-sar-filing-holiday",
     "doj-jason-pallante-fake-presidential-pac-conviction",

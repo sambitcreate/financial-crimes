@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-137",
+  "slug": "sfc-pun-ko-fung-csc-securities-lifetime-ban",
+  "publish_date": "2026-12-15T06:04:00-05:00",
+  "edition_date": "2026-12-15",
+  "city": "Hong Kong",
+  "edition": "asia-pacific",
+  "jurisdiction": {
+    "country_iso": "HK",
+    "venue": "Securities and Futures Commission (SFC), Hong Kong"
+  },
+  "category": "Securities & Advisory",
+  "agencies": [
+    "SFC"
+  ],
+  "docket_number": "SFC Press Release 26PR213 (Dec. 15, 2026)",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "HONG KONG · SFC LIFETIME BAN",
+  "headline": "Hong Kong Brokerage Chief Moved 5.7 Million Client Shares, Pocketed HK$1 Million, Left Town—and Collected a Lifetime Ban With HK$0 in Regulatory Fines",
+  "deck": "The Securities and Futures Commission banned former CSC Securities brokerage head Pun Ko Fung for life after finding he altered a client’s account records, approved an unauthorized transfer of 5.7 million listed shares, and took HK$1 million in sale proceeds before leaving Hong Kong.",
+  "byline": "By The Asia-Pacific & Markets Desk",
+  "dateline": "HONG KONG",
+  "read_time_min": 3,
+  "layout_slot": "secondary-1",
+  "financials": {
+    "amount_usd": 128535,
+    "amount_display": "HK$1M Personal Proceeds (~$128.5K USD; From 5.7M Unauthorized Shares Transferred)",
+    "fine_usd": 0,
+    "fine_display": "HK$0 Regulatory Fine (Lifetime Industry Prohibition Order)",
+    "fine_ratio_pct": 0,
+    "prison_months": 0,
+    "prison_display": "0 Days (Administrative SFC Ban; Civil Default Judgment by Employer)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 93,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-15T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 50,
+      "no_admission": 15,
+      "accountability_gap": 28
+    },
+    "rationale": "Despite finding that CSC Securities' former brokerage head procured altered client-account records, approved the unauthorized transfer of 5.7 million listed shares, pocketed HK$1 million (~$128,535) in sale proceeds, refused to cooperate, and left Hong Kong, the SFC imposed HK$0 in monetary fines (0% fine ratio), zero criminal custody, and no admission alongside a lifetime regulatory ban."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In Press Release 26PR213 (Dec. 15, 2026), Hong Kong's Securities and Futures Commission banned Pun Ko Fung—former Responsible Officer, Manager-in-Charge of Key Business Line, and Head of the Brokerage Department of CSC Securities (HK) Limited—from re-entering the regulated industry for life. The SFC found that between April and May 2025, Pun procured CSC to rely on purported client documents to alter Client A's authorized signatory and contact records, then used his authority as Responsible Officer to approve an unauthorized transfer of 5.7 million listed shares from Client A to Client B; 984,000 shares were sold and HK$1 million (~$128,535) was wired to Pun's personal bank account. Pun left Hong Kong shortly after discovery and refused to cooperate; CSC compensated Client A and won a civil default judgment, while the SFC imposed HK$0 in regulatory fines and zero custody.",
+    "street_equivalent": "Running a Hong Kong brokerage desk, swapping a client's signatory records with purported paperwork, signing off on moving 5.7 million shares into another account, pocketing HK$1 million from selling 984,000 of them, leaving town before investigators arrive, and receiving a lifetime license ban with a HK$0 regulatory bill",
+    "street_sentence": "Resolved administratively via an SFC lifetime industry prohibition order with HK$0 in regulatory fines and 0 prison months; former employer CSC Securities compensated the client and obtained a civil default judgment"
+  },
+  "sources": [
+    {
+      "title": "SFC bans Pun Ko Fung for life for serious misconduct (Press Release 26PR213)",
+      "agency": "Securities and Futures Commission (Hong Kong)",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR213",
+      "date": "2026-12-15"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The twin glass towers of Exchange Square in Central, Hong Kong’s securities-trading hub. On Dec. 15, the Securities and Futures Commission banned former CSC Securities brokerage head Pun Ko Fung for life over the unauthorized transfer of 5.7 million listed shares.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

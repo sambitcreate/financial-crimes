@@ -1,0 +1,69 @@
+{
+  "id": "fc-2026-134",
+  "slug": "doj-macdonald-weickgenant-200m-sham-trust-tax-shelter",
+  "publish_date": "2026-12-15T06:01:00-05:00",
+  "edition_date": "2026-12-15",
+  "city": "Dallas",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Northern District of Texas"
+  },
+  "category": "Tax & Customs",
+  "agencies": [
+    "DOJ",
+    "USAO-NDTX",
+    "IRS-CI"
+  ],
+  "docket_number": "DOJ OPA Press Release No. 26-1480 (Dec. 14, 2026)",
+  "legal_stage": "guilty_plea",
+  "template": "news",
+  "eyebrow": "TAX SHELTER FRAUD · N.D. TEX. GUILTY PLEAS",
+  "headline": "Texas Promoters Plead Guilty to $200 Million Sham-Trust Tax Shelter That Funded a Rolls-Royce Ghost and a Yacht Named ‘Always Somewhere’",
+  "deck": "Rockwall promoter Duncan John MacDonald and Tyler tax preparer Thomas Weickgenant pleaded guilty after sheltering more than $1.5 billion in income through bogus trusts, with MacDonald diverting $2 million in investor money toward luxury toys while under an S.E.C. injunction.",
+  "byline": "By The Tax & Courts Desk",
+  "dateline": "DALLAS",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "live_updates": [
+    {
+      "text": "On Dec. 14, the Justice Department announced that Duncan John MacDonald and Thomas Weickgenant pleaded guilty in federal court in Texas to conspiring to defraud the United States over an illegal trust tax shelter causing more than $200 million in estimated tax losses.",
+      "ago": "Dec 14"
+    },
+    {
+      "text": "Prosecutors said MacDonald collected more than $8 million in shelter fees and diverted $2 million solicited for purported 'digital trusts' to buy a Rolls-Royce Ghost and a yacht down payment; both men are scheduled for sentencing on April 1, 2027.",
+      "ago": "Dec 14"
+    }
+  ],
+  "financials": {
+    "amount_usd": 200000000,
+    "amount_display": "$200M+ Estimated U.S. Tax Loss (on $1.5B+ Sheltered Income)",
+    "fine_usd": null,
+    "fine_display": "Pending Sentencing (April 1, 2027)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Sentencing (Up to 15 Yrs Max for MacDonald; 8 Yrs Max for Weickgenant)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In Press Release 26-1480 (Dec. 14, 2026), the Justice Department's National Fraud Enforcement Division and the U.S. Attorney's Office for the Northern District of Texas announced that Rockwall promoter Duncan John MacDonald and Tyler tax return preparer Thomas Weickgenant pleaded guilty to operating a sham trust tax shelter used to hide more than $1.5 billion of income and cause over $200 million in estimated U.S. tax losses. Selling the shelter for fees often exceeding $100,000, MacDonald pocketed over $8 million in fees, evaded his own taxes through nominee accounts, and—while under a court-ordered SEC injunction—solicited $2 million from investors for purported 'digital trusts' and spent it on a Rolls-Royce Ghost and a yacht down payment. Both men await sentencing on April 1, 2027.",
+    "street_equivalent": "Charging wealthy clients $100,000 apiece for magic paperwork promising perpetual tax deferral across $1.5 billion in income, costing the Treasury over $200 million, and spending $2 million in 'digital trust' investor money on a Rolls-Royce Ghost and a yacht while already under a federal securities injunction",
+    "street_sentence": "Guilty pleas entered in the Northern District of Texas to conspiracy to defraud the United States plus monetary-transactions and IRS-obstruction counts; sentencing set for April 1, 2027"
+  },
+  "sources": [
+    {
+      "title": "Texas Promoter and Texas Return Preparer Plead Guilty to Operating an Illegal Tax Shelter (Press Release No. 26-1480)",
+      "agency": "U.S. Department of Justice, Office of Public Affairs",
+      "url": "https://www.justice.gov/opa/pr/texas-promoter-and-texas-return-preparer-plead-guilty-operating-illegal-tax-shelter",
+      "date": "2026-12-14"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The motor yacht ‘Always Somewhere,’ photographed in a Justice Department exhibit after prosecutors said Duncan John MacDonald used $2 million solicited for purported ‘digital trusts’ to fund its down payment and a Rolls-Royce Ghost.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
