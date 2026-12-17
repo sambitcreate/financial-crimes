@@ -1,0 +1,58 @@
+{
+  "id": "fc-2026-143",
+  "slug": "eppo-spain-vox-headquarters-eu-budget-fraud-probe",
+  "publish_date": "2026-12-17T06:05:00-05:00",
+  "edition_date": "2026-12-17",
+  "city": "Madrid",
+  "edition": "europe",
+  "jurisdiction": {
+    "country_iso": "ES",
+    "venue": "European Public Prosecutor’s Office (EPPO) Madrid / Spanish Courts"
+  },
+  "category": "Politics",
+  "agencies": [
+    "EPPO",
+    "UDEF"
+  ],
+  "docket_number": "EPPO News Release (Dec. 17, 2026) · Madrid EU Budget Probe",
+  "legal_stage": "investigation",
+  "template": "news",
+  "eyebrow": "EUROPEAN UNION · EPPO MADRID PROBE",
+  "headline": "European Prosecutors Conduct Investigative Actions at Spain’s Vox Headquarters and Seek to Lift M.E.P. Jorge Buxadé’s Immunity",
+  "deck": "Backed by Spain’s National Police economic-crime unit UDEF, the European Public Prosecutor’s Office opened investigative measures in Madrid over possible EU budget fraud, misappropriation of public funds, and document forgery.",
+  "byline": "By The Brussels & Europe Desk",
+  "dateline": "MADRID",
+  "read_time_min": 3,
+  "layout_slot": "secondary-2",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Undisclosed (Active EU General Budget Investigation)",
+    "fine_usd": null,
+    "fine_display": "Pending Investigation",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Investigation (Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 17, 2026, the European Public Prosecutor's Office (EPPO) in Madrid announced that it is carrying out investigative measures at the Madrid headquarters of Spain's Vox political party, supported by Spain's National Police economic and tax crime unit (UDEF). The EPPO stated that the facts under investigation may constitute possible fraud against the European Union's general budget, misappropriation of public funds, and document forgery. In connection with the inquiry, on Dec. 16 the European Chief Prosecutor formally requested the lifting of parliamentary immunity of Member of the European Parliament Jorge Buxadé. No charges have been filed and the EPPO emphasized that all persons are presumed innocent until proven otherwise by the competent Spanish courts.",
+    "street_equivalent": "Triggering an EU-level prosecutorial search of a national political party’s Madrid headquarters and a formal request to lift a sitting European lawmaker’s parliamentary immunity over suspected misuse of EU budget funds",
+    "street_sentence": "Active EPPO Madrid investigation supported by Spain’s UDEF economic-crime police; request filed Dec. 16 to waive MEP parliamentary immunity (no charges filed; all persons presumed innocent)"
+  },
+  "sources": [
+    {
+      "title": "Spain: Investigative actions at party headquarters in probe into possible fraud against the EU budget",
+      "agency": "European Public Prosecutor’s Office (EPPO)",
+      "url": "https://www.eppo.europa.eu/media/news/spain-investigative-actions-party-headquarters-probe-possible-fraud-against-eu-budget-2026-12-17_en",
+      "date": "2026-12-17"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Member of the European Parliament Jorge Buxadé. On Dec. 17, the European Public Prosecutor’s Office announced investigative actions at the Madrid headquarters of Spain’s Vox party and confirmed that the European Chief Prosecutor requested the lifting of Mr. Buxadé’s parliamentary immunity on Dec. 16; all persons are presumed innocent.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

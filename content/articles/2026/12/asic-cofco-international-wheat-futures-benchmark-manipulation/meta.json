@@ -1,0 +1,74 @@
+{
+  "id": "fc-2026-141",
+  "slug": "asic-cofco-international-wheat-futures-benchmark-manipulation",
+  "publish_date": "2026-12-17T06:03:00-05:00",
+  "edition_date": "2026-12-17",
+  "city": "Melbourne",
+  "edition": "asia-pacific",
+  "jurisdiction": {
+    "country_iso": "AU",
+    "venue": "Federal Court of Australia"
+  },
+  "category": "Commodities & Benchmarks",
+  "agencies": [
+    "ASIC"
+  ],
+  "docket_number": "[2026] FCA 1970 · VID720/2024 · ASIC Media Release 26-317MR",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "AUSTRALIA · WHEAT BENCHMARK MANIPULATION",
+  "headline": "COFCO International Units Hit With A$15 Million Australian Court Penalty for ‘Marking the Close’ on Wheat Futures 14 Times",
+  "deck": "Two subsidiaries of the world’s largest agribusiness by assets admitted that a trader placed closing-minute ASX 24 orders in February 2022 to bend Australia’s wheat futures daily settlement price—yielding A.S.I.C.’s first court penalty under its 2018 benchmark-manipulation law and zero charges against individuals.",
+  "byline": "By The Asia-Pacific & Commodities Desk",
+  "dateline": "MELBOURNE",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Undisclosed Valuation Impact (14 ASX 24 Wheat Futures Sessions)",
+    "fine_usd": 9750000,
+    "fine_display": "A$15M (~$9.75M USD) Civil Penalties + A$350K ASIC Costs",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Federal Court Civil Penalty Order; 0 Individuals Charged)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 71,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-17T06:06:00-05:00",
+    "components": {
+      "fine_ratio": 36,
+      "no_admission": 0,
+      "accountability_gap": 35
+    },
+    "rationale": "Although COFCO International Australia and COFCO Resources formally admitted 14 deliberate episodes of 'marking the close' on ASX 24 wheat futures (0 no-admission discount), the A$15 million (~$9.75M USD) civil penalty plus A$350,000 in costs represents a sliver of the global agribusiness giant's scale and came with zero individual charges or custody."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In Media Release 26-317MR (Dec. 16, 2026), ASIC announced that Federal Court Justice Michael O'Bryan ([2026] FCA 1970) ordered two subsidiaries of global agribusiness COFCO International—COFCO International Australia Pty Ltd (CIAPL) and COFCO Resources SA (CRSA)—to pay A$15 million (~$9.75M USD) in civil penalties (A$13M for CIAPL and A$2M for CRSA) plus A$350,000 toward ASIC's legal costs. Both entities admitted that on 14 occasions between Feb. 4 and Feb. 28, 2022, a CIAPL trader placed closing-moment orders on the ASX 24 market ('marking the close') to deliberately influence the daily settlement price benchmark for Eastern Australia wheat futures contracts in order to manage COFCO's daily position valuation. It is ASIC's first major court enforcement outcome under Australia's 2018 financial benchmark manipulation regime; zero individuals were charged.",
+    "street_equivalent": "Placing last-second trades 14 times in a single month to nudge the official closing benchmark for Australian wheat futures in favor of the house trading book—resulting in an A$15 million corporate civil fine split between two subsidiaries of the world’s largest agribusiness by assets and zero individual charges",
+    "street_sentence": "Resolved via agreed Federal Court civil penalty orders totaling A$15 million (~$9.75M USD) plus A$350,000 in ASIC costs after formal civil admissions; zero executives or traders charged or imprisoned"
+  },
+  "sources": [
+    {
+      "title": "26-317MR: Federal Court orders COFCO to pay $15 million in penalties for Australian wheat futures benchmark manipulation",
+      "agency": "Australian Securities and Investments Commission (ASIC)",
+      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-317mr-federal-court-orders-cofco-to-pay-15-million-in-penalties-for-australian-wheat-futures-benchmark-manipulation",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Federal Court of Australia Judgment [2026] FCA 1970 (Justice O'Bryan)",
+      "agency": "Federal Court of Australia",
+      "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1970",
+      "date": "2026-12-16"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "Wheat grain silos in Yealering, Western Australia. On Dec. 16, the Federal Court of Australia ordered two COFCO International subsidiaries to pay A$15 million in civil penalties after admitting to manipulating ASX 24 wheat futures daily settlement prices on 14 occasions in February 2022.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

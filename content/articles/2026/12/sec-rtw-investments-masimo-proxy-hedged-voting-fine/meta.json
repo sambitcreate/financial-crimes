@@ -1,0 +1,74 @@
+{
+  "id": "fc-2026-142",
+  "slug": "sec-rtw-investments-masimo-proxy-hedged-voting-fine",
+  "publish_date": "2026-12-17T06:04:00-05:00",
+  "edition_date": "2026-12-17",
+  "city": "Washington",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. Securities and Exchange Commission (Administrative Proceeding)"
+  },
+  "category": "Securities & Advisory",
+  "agencies": [
+    "SEC"
+  ],
+  "docket_number": "SEC Release No. 2026-134 · Exchange Act Rel. No. 107188 (File No. 3-22809)",
+  "legal_stage": "settlement",
+  "template": "news",
+  "eyebrow": "PROXY FIGHT DISCLOSURE · SEC REPEAT VIOLATION",
+  "headline": "$14 Billion Hedge Fund Quietly Rented Nearly 10% of Masimo’s Votes Twice in a Proxy Fight—and Settled Repeat S.E.C. Charges for $200,000",
+  "deck": "Without admitting the Commission’s findings, repeat Section 13(d) offender RTW Investments agreed to a $200,000 civil penalty after twice boosting its Masimo stake from 2.8% to nearly 10% ahead of record dates while shorting equal shares to erase economic risk and skipping mandatory Schedule 13D filings.",
+  "byline": "By The Wall Street & Markets Desk",
+  "dateline": "WASHINGTON",
+  "read_time_min": 4,
+  "layout_slot": "secondary-1",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Undisclosed Stake Value (2.8% → 9.9% & 9.82% of Masimo; $14B+ AUM)",
+    "fine_usd": 200000,
+    "fine_display": "$200,000 Civil Penalty (Cease-and-Desist Order)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Administrative Settlement; 0 Individuals Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 96,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-17T06:06:00-05:00",
+    "components": {
+      "fine_ratio": 49,
+      "no_admission": 15,
+      "accountability_gap": 32
+    },
+    "rationale": "For twice assembling nearly 10% hedged record-date voting stakes in Masimo without filing mandatory Schedule 13D disclosures—a repeat Section 13(d) violation after its May 2023 SEC settlement—$14B+ AUM adviser RTW Investments paid a $200,000 penalty (~0.0014% of AUM) with zero admission and zero individuals charged."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In Press Release 2026-134 and Exchange Act Release No. 107188 (Dec. 16, 2026; File No. 3-22809), the SEC announced settled cease-and-desist charges against New York-based registered investment adviser RTW Investments, LP (managing over $14 billion in regulatory AUM) for violating Section 13(d)(1) and Rule 13d-1(a). During a contested 2024 board election at Masimo Corporation, longtime 2.8% holder RTW twice increased its Masimo stake to 9.9% (May–June 2024) and 9.82% (July–August 2024) right before the shareholder meeting record dates while shorting equal shares to fully hedge its economic exposure, voted its expanded shares for incumbent management, and immediately unwound back to 2.8%—all without filing required Schedule 13D disclosures. Despite a prior May 2023 SEC Section 13(d) settlement (Rel. No. 97622), RTW settled without admitting the findings for a $200,000 civil penalty and zero individual charges.",
+    "street_equivalent": "Managing over $14 billion, quietly assembling nearly 10% of a public company’s voting shares twice in one proxy fight with zero economic risk via matching shorts, skipping mandatory S.E.C. ownership filings after already settling a 2023 S.E.C. filing case, and clearing the repeat tab for $200,000",
+    "street_sentence": "Resolved administratively via an SEC cease-and-desist order and $200,000 civil penalty without admitting the SEC’s findings; zero principals or executives charged"
+  },
+  "sources": [
+    {
+      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election (Press Release 2026-134)",
+      "agency": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "In the Matter of RTW Investments, LP (Exchange Act Release No. 107188, Admin. Proc. File No. 3-22809)",
+      "agency": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/files/litigation/admin/2026/34-107188.pdf",
+      "date": "2026-12-16"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "U.S. Securities and Exchange Commission headquarters at Station Place in Washington, D.C. On Dec. 16, the Commission settled repeat Section 13(d) beneficial ownership charges against $14 billion adviser RTW Investments for $200,000 over hedged proxy-vote purchases in Masimo Corporation.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

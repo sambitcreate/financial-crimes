@@ -1,0 +1,67 @@
+{
+  "id": "fc-2026-140",
+  "slug": "sfo-evri-parcel-categorisation-fraud-eccta-probe",
+  "publish_date": "2026-12-17T06:02:00-05:00",
+  "edition_date": "2026-12-17",
+  "city": "London",
+  "edition": "uk",
+  "jurisdiction": {
+    "country_iso": "GB",
+    "venue": "Serious Fraud Office (SFO), England & Wales"
+  },
+  "category": "Corporate Fraud",
+  "agencies": [
+    "SFO"
+  ],
+  "docket_number": "SFO Investigation Announcement (Dec. 16, 2026) · ECCTA 2023",
+  "legal_stage": "arrested",
+  "template": "news",
+  "eyebrow": "UNITED KINGDOM · FIRST PUBLIC ECCTA PROBE",
+  "headline": "U.K. Serious Fraud Office Arrests Two Men in Evri Parcel-Categorisation Probe—and Tests Britain’s New ‘Failure to Prevent Fraud’ Law",
+  "deck": "S.F.O. investigators searched two homes, compelled records at Evri’s Leeds headquarters, and opened what is believed to be the first public inquiry under the Economic Crime and Corporate Transparency Act 2023 over claims that parcels were mis-categorised by weight or size to boost revenue at couriers’ expense.",
+  "byline": "By The London & Regulation Desk",
+  "dateline": "LONDON",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 16, Britain’s Serious Fraud Office announced arrests of two men on suspicion of fraud offences and searches at two residential properties tied to alleged parcel-categorisation manipulation at courier giant Evri.",
+      "ago": "Dec 16"
+    },
+    {
+      "text": "Investigators compelled material at Evri’s Leeds-area headquarters and said they are examining whether the company failed to prevent fraud under the Economic Crime and Corporate Transparency Act 2023—believed to be the first public investigation into the new corporate offence.",
+      "ago": "Dec 16"
+    }
+  ],
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Undisclosed (Alleged Large-Scale Manipulation Across ~1B Annual Parcels)",
+    "fine_usd": null,
+    "fine_display": "Pending Investigation",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Investigation (2 Arrested; Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 16, 2026, the U.K. Serious Fraud Office (SFO) announced a formal investigation into individuals at courier company Evri over alleged large-scale parcel categorisation fraud. Investigators searched two residential properties, arrested two men on suspicion of fraud offences, and compelled Evri at its Leeds-outskirts headquarters to hand over material. The SFO suspects parcels were dishonestly categorised by the wrong weight or size—inflating corporate revenue while lowering pay for hundreds of couriers across a network of 12,000 staff and 30,000 couriers handling roughly one billion parcels a year. Crucially, the SFO is also investigating whether Evri itself failed to prevent fraud under the Economic Crime and Corporate Transparency Act 2023 (ECCTA), believed to be the first public probe under the new corporate offence. No charges have been filed and all individuals are presumed innocent.",
+    "street_equivalent": "Allegedly tweaking parcel weight and size categories across a nationwide delivery network handling one billion packages a year so the company books higher revenue while couriers receive lower piece-rate pay",
+    "street_sentence": "Active SFO investigation following two arrests, two residential searches, and compulsory document production at Evri’s Leeds headquarters; first public test of the U.K.’s corporate failure-to-prevent-fraud statute (no charges filed)"
+  },
+  "sources": [
+    {
+      "title": "Investigation into fraud at courier company Evri",
+      "agency": "Serious Fraud Office (GOV.UK)",
+      "url": "https://www.gov.uk/government/news/investigation-into-fraud-at-courier-company-evri",
+      "date": "2026-12-16"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Evri parcel lockers on Shay Lane in Holmfield, West Yorkshire, near the courier group’s Leeds headquarters. On Dec. 16, the Serious Fraud Office announced two arrests and an inquiry into alleged parcel-categorisation manipulation and potential corporate failure to prevent fraud under ECCTA 2023.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "fc-2026-139",
+  "slug": "doj-asante-berko-goldman-sachs-ghana-bribery-sentenced",
+  "publish_date": "2026-12-17T06:01:00-05:00",
+  "edition_date": "2026-12-17",
+  "city": "New York",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Eastern District of New York, Brooklyn"
+  },
+  "category": "Foreign Bribery",
+  "agencies": [
+    "DOJ",
+    "USAO-EDNY",
+    "FBI"
+  ],
+  "docket_number": "DOJ OPA Press Release No. 26-1487 (Dec. 15, 2026)",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "FCPA SENTENCING · E.D.N.Y. BROOKLYN",
+  "headline": "Former Goldman Sachs Banker Gets 10 Years in Prison Over $1 Million Ghana Power-Plant Bribery Scheme — Plus a $50,000 Fine and $2.5 Million Forfeiture",
+  "deck": "Asante Kwako Berko, a former Goldman Sachs investment banking executive director convicted by a Brooklyn jury in August, was sentenced to a decade in federal prison for conspiring to bribe Ghanaian officials on behalf of a Turkish energy client.",
+  "byline": "By The Wall Street & Courts Desk",
+  "dateline": "NEW YORK",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "live_updates": [
+    {
+      "text": "On Dec. 15, a federal judge in Brooklyn sentenced former Goldman Sachs Executive Director Asante Kwako Berko, 53, to 10 years in prison, $2.5 million in forfeiture, and a $50,000 criminal fine.",
+      "ago": "Dec 15"
+    },
+    {
+      "text": "Trial evidence showed Berko used personal email, shell companies, sham invoices, and $5,000 cash envelopes during an all-expenses-paid Turkey trip to conceal bribes; Goldman Sachs withdrew from the deal over corruption concerns.",
+      "ago": "Dec 15"
+    }
+  ],
+  "financials": {
+    "amount_usd": 1000000,
+    "amount_display": "$1M+ Bribes Conspired (Power Plant Deal Worth Hundreds of Millions)",
+    "fine_usd": 2550000,
+    "fine_display": "$2.55M ($2.5M Forfeiture + $50,000 Criminal Fine)",
+    "fine_ratio_pct": 255.0,
+    "prison_months": 120,
+    "prison_display": "120 Months (10 Years) Federal Prison",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 6,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-17T06:06:00-05:00",
+    "components": {
+      "fine_ratio": 4,
+      "no_admission": 0,
+      "accountability_gap": 2
+    },
+    "rationale": "Following a federal jury conviction in Brooklyn for FCPA bribery and money-laundering conspiracy involving more than $1 million in planned bribes to Ghanaian officials, former Goldman Sachs executive director Asante Kwako Berko drew 10 years in prison (120 months) and $2.55 million in combined forfeiture ($2.5M) and fine ($50,000)—255.0% of the conspired bribe sum."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In Press Release No. 26-1487 (Dec. 15, 2026), the Justice Department announced that Asante Kwako Berko, 53, a dual U.S.-Ghanaian citizen and former Executive Director in Goldman Sachs's Investment Banking Division, was sentenced in Brooklyn federal court to 10 years in prison, a $50,000 fine, and $2.5 million in forfeiture following his August 2026 jury conviction on FCPA conspiracy, substantive FCPA, and money laundering conspiracy counts. Beginning in December 2014, Berko conspired to pay more than $1 million in bribes—including discussions of $1 million for Ghana's Minister of Power and $5,000 each to five Ghanaian officials during an all-expenses-paid trip to Turkey—to secure approvals for a Turkish energy company client's Ghanaian power plant project. He lied to Goldman compliance, used personal email, and routed funds through shell companies, sham invoices, and nominee accounts before Goldman withdrew over corruption concerns.",
+    "street_equivalent": "Abusing a senior Wall Street investment-banking seat to arrange over $1 million in foreign government bribes through shell companies, sham invoices, and $5,000 Turkey-trip payouts while lying to bank compliance on a personal email account",
+    "street_sentence": "10 years (120 months) in federal prison, $2.5 million in forfeiture, and a $50,000 fine after a federal jury conviction in the Eastern District of New York"
+  },
+  "sources": [
+    {
+      "title": "Former Goldman Sachs Banker Sentenced in Scheme to Bribe Ghanaian Officials (Press Release No. 26-1487)",
+      "agency": "U.S. Department of Justice, Office of Public Affairs",
+      "url": "https://www.justice.gov/opa/pr/former-goldman-sachs-banker-sentenced-scheme-bribe-ghanaian-officials",
+      "date": "2026-12-15"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "200 West Street, Goldman Sachs’s global headquarters in Lower Manhattan, seen from One World Observatory. On Dec. 15, former Goldman executive director Asante Kwako Berko was sentenced in Brooklyn to 10 years in prison over a Ghana power-plant bribery scheme from which the bank withdrew over corruption concerns.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

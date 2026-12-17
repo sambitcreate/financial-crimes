@@ -79,6 +79,22 @@
     "toySubtext": "NO FIRM LICENSE · REP 848",
     "alt": "Monochrome impressionist oil study of Sydney's central business district skyline, accompanying an Opinion column on ASIC Report 848 reviewing internal audit complaints at Deloitte, EY, KPMG, and PwC."
   },
+  "asic-cofco-international-wheat-futures-benchmark-manipulation": {
+    "refImage": "/paint-refs/asic-cofco-international-wheat-futures-benchmark-manipulation.jpg",
+    "subject": "Wheat grain silos in Yealering, Western Australia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yealering_wheat_silos.JPG",
+    "sourceLicense": "CC BY 2.5 AU",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.52,
+      "v": 0.54
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "crash-line",
+    "toyText": "A$15M WHEAT FINE",
+    "toySubtext": "14 CLOSES · 0 EXECS",
+    "alt": "Impressionist oil painting of three white wheat grain silos in Western Australia under a deep cobalt sky, accompanying coverage of the A$15 million Federal Court civil penalty against two COFCO International subsidiaries for ASX 24 wheat futures benchmark manipulation."
+  },
   "asic-dan-baxter-victory-offices-two-year-ban": {
     "refImage": "/paint-refs/asic-dan-baxter-victory-offices-two-year-ban.jpg",
     "subject": "Melbourne Central Business District skyline along Collins Street and the Yarra River",
@@ -446,6 +462,22 @@
     "toyText": "$1B DEBT ALLEGED",
     "toySubtext": "INDICTED · PENDING TRIAL",
     "alt": "Impressionist oil painting of the Vnesheconombank headquarters in Moscow, illustrating the federal sanctions-evasion and criminal contempt indictment of dual U.S.-Russian citizen Anton Zalesov."
+  },
+  "doj-asante-berko-goldman-sachs-ghana-bribery-sentenced": {
+    "refImage": "/paint-refs/doj-asante-berko-goldman-sachs-ghana-bribery-sentenced.jpg",
+    "subject": "200 West Street (Goldman Sachs Tower), Lower Manhattan, New York",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:200_West_Street_(Goldman_Sachs_Tower),_Manhattan,_seen_from_One_World_Observatory_(24326787965).jpg",
+    "sourceLicense": "CC0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.3,
+      "v": 0.44
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "gavel-ripple",
+    "toyText": "10 YRS · $2.55M",
+    "toySubtext": "FCPA JURY CONVICTION",
+    "alt": "Impressionist oil painting of the curved glass Goldman Sachs headquarters tower at 200 West Street in Lower Manhattan, illustrating the 10-year federal prison sentence imposed on former Goldman executive director Asante Kwako Berko in a Ghana power-plant bribery scheme."
   },
   "doj-binance-north-korea-crypto-forfeiture": {
     "refImage": "/paint-refs/doj-binance-north-korea-crypto-forfeiture.jpg",
@@ -1134,6 +1166,22 @@
     "toyText": "19 PHANTOM STAFF",
     "toySubtext": "€1.1M PROBE · 14 RAIDS",
     "alt": "Impressionist oil study of the illuminated Palace of Culture in Iași at twilight, accompanying coverage of E.P.P.O. searches in Romania and Belgium over an alleged €1.1 million smart-buildings IoT grant probe."
+  },
+  "eppo-spain-vox-headquarters-eu-budget-fraud-probe": {
+    "refImage": "/paint-refs/eppo-spain-vox-headquarters-eu-budget-fraud-probe.jpg",
+    "subject": "Jorge Buxadé, Member of the European Parliament",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jorge_Buxad%C3%A9_(50087248636)_(cropped).jpg",
+    "sourceLicense": "Public Domain",
+    "isPortrait": true,
+    "focalPoint": {
+      "u": 0.42,
+      "v": 0.31
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "redaction",
+    "toyText": "EU BUDGET PROBE",
+    "toySubtext": "IMMUNITY LIFT REQUESTED",
+    "alt": "Impressionist oil portrait of Member of the European Parliament Jorge Buxadé, accompanying coverage of the European Public Prosecutor's Office investigative actions at Spain's Vox headquarters and its request to waive parliamentary immunity; all persons are presumed innocent."
   },
   "eppo-syracuse-school-labs-kickback-ring": {
     "refImage": "/paint-refs/eppo-syracuse-school-labs-kickback-ring.jpg",
@@ -1919,6 +1967,22 @@
     "toySubtext": "5-YR BAR · GUILTY PLEAS",
     "alt": "Impressionist oil study of the James A. McClure Federal Building and United States Courthouse in Boise framed by autumn foliage, accompanying coverage of S.E.C. final judgments against former PetIQ President Michael A. Smith and Douglas Joshua Dalton."
   },
+  "sec-rtw-investments-masimo-proxy-hedged-voting-fine": {
+    "refImage": "/paint-refs/sec-rtw-investments-masimo-proxy-hedged-voting-fine.jpg",
+    "subject": "U.S. Securities and Exchange Commission headquarters, Station Place, Washington, D.C.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:U.S._Securities_and_Exchange_Commission_headquarters.JPG",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.5,
+      "v": 0.54
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "stamp",
+    "toyText": "$200K ON $14B AUM",
+    "toySubtext": "REPEAT 13D · NO ADMISSION",
+    "alt": "Impressionist oil study of the curved glass-and-limestone U.S. Securities and Exchange Commission headquarters in Washington, D.C., illustrating the $200,000 no-admission civil penalty against RTW Investments over undisclosed hedged Masimo proxy votes."
+  },
   "sec-safi-paris-restaurant-insider-trading-ring": {
     "refImage": "/paint-refs/sec-safi-paris-restaurant-insider-trading-ring.jpg",
     "subject": "Tiffany & Co. Fifth Avenue flagship facade in Manhattan",
@@ -2046,6 +2110,22 @@
     "toyText": "HK$0 FINE · 21 MOS",
     "toySubtext": "424 TRADES · 0 PRISON",
     "alt": "Impressionist oil painting of the Bank of China Tower in Central, Hong Kong, illustrating the SFC's 21-month prohibition order and HK$0 fine against former Jingan Asset Management representative Xu Tao."
+  },
+  "sfo-evri-parcel-categorisation-fraud-eccta-probe": {
+    "refImage": "/paint-refs/sfo-evri-parcel-categorisation-fraud-eccta-probe.jpg",
+    "subject": "Evri parcel lockers on Shay Lane, Holmfield, West Yorkshire",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:EVRI_parcel_lockers,_Shay_Lane,_Holmfield_-_geograph.org.uk_-_8189323.jpg",
+    "sourceLicense": "CC BY-SA 2.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.63,
+      "v": 0.56
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "envelopes",
+    "toyText": "ECCTA FIRST TEST",
+    "toySubtext": "2 ARRESTED · ALLEGED",
+    "alt": "Impressionist oil painting of Evri parcel lockers along a stone street in West Yorkshire near Leeds, accompanying coverage of the U.K. Serious Fraud Office investigation into alleged parcel-categorisation manipulation and potential corporate failure to prevent fraud."
   },
   "sfo-guralp-systems-bribery-dpa-enforcement": {
     "refImage": "/paint-refs/sfo-guralp-systems-bribery-dpa-enforcement.jpg",
