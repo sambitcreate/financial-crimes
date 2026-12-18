@@ -1,0 +1,80 @@
+{
+  "id": "fc-2026-145",
+  "slug": "doj-devin-ward-elder-dje-texas-69m-ponzi-sentenced",
+  "publish_date": "2026-12-18T06:02:00-05:00",
+  "edition_date": "2026-12-18",
+  "city": "San Antonio",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Western District of Texas, San Antonio"
+  },
+  "category": "Investment & Ponzi Fraud",
+  "agencies": [
+    "DOJ",
+    "USAO-WDTX",
+    "FBI"
+  ],
+  "docket_number": "U.S. District Court for the Western District of Texas (Sentenced Dec. 17, 2026)",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "PONZI SENTENCING · W.D. TEXAS",
+  "headline": "San Antonio Real-Estate C.E.O. Devin Ward Elder Gets Statutory Maximum 20 Years in Prison Over $69.5 Million Ponzi Scheme",
+  "deck": "U.S. District Judge Fred Biery imposed 240 months in federal prison and $61.03 million in restitution on the DJE Texas Management Group founder, who defrauded roughly 345 investors across 17 real-estate projects with promised 10 percent monthly payouts.",
+  "byline": "By The Courts & Fraud Desk",
+  "dateline": "SAN ANTONIO",
+  "read_time_min": 3,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 17, U.S. District Judge Fred Biery sentenced DJE Texas Management Group CEO Devin Ward Elder to the statutory maximum 240 months (20 years) in federal prison and three years of supervised release.",
+      "ago": "Dec 17"
+    },
+    {
+      "text": "The court ordered $61,033,282.34 in victim restitution on top of roughly $7.88 million already collected by the U.S. Attorney’s Office Financial Litigation Unit for roughly 345 defrauded investors.",
+      "ago": "Dec 17"
+    }
+  ],
+  "financials": {
+    "amount_usd": 69500000,
+    "amount_display": "$69.5M Real-Estate Investment Fraud (~345 Investors)",
+    "fine_usd": 61033282,
+    "fine_display": "$61.03M Restitution Ordered (~$7.88M Pre-Collected)",
+    "fine_ratio_pct": 87.8,
+    "prison_months": 240,
+    "prison_display": "240 Months (20 Years) Federal Prison — Statutory Max",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 4,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-18T06:06:00-05:00",
+    "components": {
+      "fine_ratio": 4,
+      "no_admission": 0,
+      "accountability_gap": 0
+    },
+    "rationale": "After pleading guilty to wire fraud in a $69.5 million real-estate Ponzi scheme affecting roughly 345 investors, DJE Texas Management Group CEO Devin Ward Elder received the statutory maximum 240 months (20 years) in federal prison and a $61.03 million restitution order (87.8% of the total fraud, alongside ~$7.88M already collected)—a near-floor deterrent score."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 17, 2026, the U.S. Attorney’s Office for the Western District of Texas announced that Devin Ward Elder, founder and CEO of San Antonio real-estate investment firm DJE Texas Management Group, LLC, was sentenced by U.S. District Judge Fred Biery to the statutory maximum of 240 months (20 years) in federal prison, three years of supervised release, and $61,033,282.34 in victim restitution (with roughly $7.88 million already collected by the USAO Financial Litigation Unit). Elder pleaded guilty to one count of wire fraud after operating a $69.5 million Ponzi-style scheme between January 2023 and March 2025 across 17 real-estate projects, defrauding approximately 345 victim-investors with false promises of low-risk 10% annualized monthly returns and personal co-investment.",
+    "street_equivalent": "Running a 26-month real-estate investment pitch promising 345 investors low-risk 10 percent monthly interest and personal co-investment across 17 properties while paying earlier investors with fresh victim deposits",
+    "street_sentence": "Statutory maximum 20 years (240 months) in federal prison, three years of supervised release, and $61.03 million in restitution alongside $7.88 million in pre-sentencing recoveries"
+  },
+  "sources": [
+    {
+      "title": "San Antonio CEO Sentenced to 20 Years in Federal Prison for Over $69 Million Investment Fraud Scheme",
+      "agency": "U.S. Attorney’s Office, Western District of Texas",
+      "url": "https://www.justice.gov/usao-wdtx/pr/san-antonio-ceo-sentenced-20-years-federal-prison-over-69-million-investment-fraud",
+      "date": "2026-12-17"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The Hipolito F. Garcia Federal Building and U.S. Courthouse in downtown San Antonio, Texas. On Dec. 17, U.S. District Judge Fred Biery sentenced DJE Texas Management Group CEO Devin Ward Elder to the statutory maximum of 20 years in federal prison for a $69.5 million real-estate Ponzi scheme.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

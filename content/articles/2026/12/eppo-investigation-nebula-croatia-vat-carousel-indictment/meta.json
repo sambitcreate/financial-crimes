@@ -1,0 +1,67 @@
+{
+  "id": "fc-2026-147",
+  "slug": "eppo-investigation-nebula-croatia-vat-carousel-indictment",
+  "publish_date": "2026-12-18T06:04:00-05:00",
+  "edition_date": "2026-12-18",
+  "city": "Zagreb",
+  "edition": "europe",
+  "jurisdiction": {
+    "country_iso": "HR",
+    "venue": "European Public Prosecutor’s Office (EPPO Zagreb) — Croatia & Italy"
+  },
+  "category": "VAT & Tax Fraud",
+  "agencies": [
+    "EPPO"
+  ],
+  "docket_number": "EPPO Investigation ‘Nebula’ — Zagreb Indictment (Dec. 16, 2026)",
+  "legal_stage": "indicted",
+  "template": "news",
+  "eyebrow": "CROATIA & ITALY · €78M VAT CAROUSEL",
+  "headline": "E.P.P.O. Indicts Six Individuals and Two Companies in Zagreb Over €78 Million Italy–Croatia Electronics and Hygiene VAT Carousel",
+  "deck": "Under Investigation ‘Nebula,’ European prosecutors allege Croatian conduit companies recorded paper-only wholesale trades to help Italian missing-trader networks evade an estimated €78 million in value-added tax. All defendants are presumed innocent pending trial.",
+  "byline": "By The Europe & Cross-Border Desk",
+  "dateline": "ZAGREB",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "live_updates": [
+    {
+      "text": "On Dec. 16, the European Public Prosecutor’s Office in Zagreb filed formal indictments against six individuals and two companies under Investigation ‘Nebula.’",
+      "ago": "Dec 16"
+    },
+    {
+      "text": "Prosecutors allege Croatian shell conduits booked phantom cross-border shipments of electronics and hygiene goods tied to an estimated €78 million EU-wide VAT fraud scheme coordinated with Italian networks.",
+      "ago": "Dec 16"
+    }
+  ],
+  "financials": {
+    "amount_usd": 84240000,
+    "amount_display": "€78M (~$84.2M USD) Estimated EU VAT Losses",
+    "fine_usd": null,
+    "fine_display": "Pending Trial",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial (6 Individuals & 2 Companies Indicted; Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 16, 2026, the European Public Prosecutor’s Office (EPPO) in Zagreb, Croatia filed an indictment against six individuals and two companies under Investigation ‘Nebula,’ targeting a cross-border missing-trader intra-Community (MTIC) VAT carousel linked to organized groups in Italy trading wholesale electronic goods and hygiene/household products. Across Croatia and Italy, the wider scheme is estimated to have caused approximately €78 million (~$84.2M USD) in unpaid VAT losses. Prosecutors allege the Croatian entities acted as paper-trail conduits enabling downstream Italian missing traders to acquire goods tax-free and vanish without remitting VAT. All persons and companies indicted are presumed innocent until proven otherwise in Croatian courts.",
+    "street_equivalent": "Allegedly operating Croatian paper-conduit wholesalers to invoice non-existent cross-border shipments of electronics and household hygiene products so Italian missing-trader shells could pocket an estimated €78 million in unpaid EU value-added tax",
+    "street_sentence": "Indictment filed in Zagreb by EPPO following coordinated Croatian-Italian raids and arrests; all six individuals and two companies are presumed innocent pending trial"
+  },
+  "sources": [
+    {
+      "title": "Investigation Nebula: EPPO indicts six individuals and two companies in multimillion VAT fraud in Croatia",
+      "agency": "European Public Prosecutor’s Office (EPPO)",
+      "url": "https://www.eppo.europa.eu/media/news/investigation-nebula-eppo-indicts-six-individuals-and-two-companies-multimillion-vat-fraud-croatia-2026-12-16_en",
+      "date": "2026-12-16"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "The County Court in Zagreb (Županijski sud u Zagrebu) on Zrinjevac Square. On Dec. 16, EPPO Zagreb filed formal indictments against six individuals and two companies in Investigation ‘Nebula,’ an alleged €78 million cross-border VAT carousel spanning Croatia and Italy.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

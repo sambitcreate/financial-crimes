@@ -1,0 +1,78 @@
+{
+  "id": "fc-2026-146",
+  "slug": "asic-telstra-super-tetra-servicing-complaints-penalty",
+  "publish_date": "2026-12-18T06:03:00-05:00",
+  "edition_date": "2026-12-18",
+  "city": "Melbourne",
+  "edition": "asia-pacific",
+  "jurisdiction": {
+    "country_iso": "AU",
+    "venue": "Federal Court of Australia"
+  },
+  "category": "Superannuation & Pensions",
+  "agencies": [
+    "ASIC"
+  ],
+  "docket_number": "ASIC Media Release 26-320MR (Dec. 18, 2026)",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "AUSTRALIA · FIRST MANDATORY IDR PENALTY",
+  "headline": "Federal Court Orders Former Telstra Super Trustee to Pay A$5.41 Million for Leaving Nearly One-Third of Member Complaints Overdue",
+  "deck": "Now renamed Tetra Servicing Pty Ltd after merging into Aware Super, the former superannuation trustee racked up 4,398 daily Corporations Act contraventions across 97 delayed complaints—with 30 percent of late replies taking over 100 days while the board received regular backlog reports.",
+  "byline": "By The Asia-Pacific & Regulation Desk",
+  "dateline": "MELBOURNE",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "live_updates": [
+    {
+      "text": "On Dec. 18, ASIC announced that the Federal Court of Australia ordered former superannuation trustee Telstra Super Pty Ltd (now Tetra Servicing Pty Ltd) to pay a A$5.41 million (~$3.52M USD) civil penalty.",
+      "ago": "Dec 18"
+    },
+    {
+      "text": "Justice Neskovcin noted more than half of late responses arrived over 75 days after the complaint—and ~30% took over 100 days—while senior management and the board received regular reports on the growing backlog.",
+      "ago": "Dec 18"
+    }
+  ],
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "97 Overdue Member Complaints (4,398 Daily Contraventions)",
+    "fine_usd": 3516500,
+    "fine_display": "A$5.41M (~$3.52M USD) Federal Court Civil Penalty",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Federal Court Civil Penalty; 0 Individuals Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 62,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-18T06:06:00-05:00",
+    "components": {
+      "fine_ratio": 34,
+      "no_admission": 0,
+      "accountability_gap": 28
+    },
+    "rationale": "Following an April 2026 Federal Court liability finding across 4,398 daily Corporations Act contraventions (0 no-admission discount), the A$5.41 million (~$3.52M USD) civil penalty—roughly A$1,230 per overdue day—falls lightly on a major superannuation trustee renamed after merging into Aware Super, with zero executives or directors sanctioned despite board-level backlog reports."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In Media Release 26-320MR (Dec. 18, 2026), ASIC announced that the Federal Court of Australia (Justice Neskovcin) ordered former superannuation trustee Telstra Super Pty Ltd—which merged with Aware Super on April 30, 2026 and renamed itself Tetra Servicing Pty Ltd on May 1, 2026—to pay a A$5.41 million (~$3.52M USD) civil penalty in ASIC’s first civil penalty case under Australia’s mandatory internal dispute resolution (IDR) rules (RG 271). Following an April 30, 2026 liability finding, the Court determined that between Oct. 22, 2021 and Jan. 13, 2023, Telstra Super failed to meet the 45-day statutory deadline on 97 member complaints—nearly one-third of all complaints received—totaling 4,398 separate daily contraventions of the Corporations Act 2001. Over 50% of late responses exceeded 75 days and ~30% exceeded 100 days, while senior management knew delays stemmed from under-resourcing and the board received regular backlog reports. Zero individuals were sanctioned.",
+    "street_equivalent": "Failing to answer nearly one-third of retirees’ formal retirement-savings and insurance complaints within the legal 45-day deadline for 17 months—letting 30 percent of overdue replies drift past 100 days—while briefing the board on the growing queue",
+    "street_sentence": "A$5.41 million (~$3.52M USD) civil penalty (~A$1,230 per daily contravention) levied against the renamed corporate shell Tetra Servicing Pty Ltd; zero executives or directors charged or disqualified"
+  },
+  "sources": [
+    {
+      "title": "26-320MR: Federal Court orders Telstra Super to pay $5.41 million for complaints handling failures",
+      "agency": "Australian Securities and Investments Commission (ASIC)",
+      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-320mr-federal-court-orders-telstra-super-to-pay-541-million-for-complaints-handling-failures",
+      "date": "2026-12-18"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The Commonwealth Law Courts building in Melbourne, home to the Federal Court of Australia. On Dec. 18, ASIC announced that the Federal Court ordered former Telstra Super trustee Tetra Servicing Pty Ltd to pay a A$5.41 million civil penalty for 4,398 overdue complaints-handling contraventions.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

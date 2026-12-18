@@ -1,0 +1,67 @@
+{
+  "id": "fc-2026-148",
+  "slug": "sec-ram-global-gross-hicks-private-trades-fraud",
+  "publish_date": "2026-12-18T06:05:00-05:00",
+  "edition_date": "2026-12-18",
+  "city": "New York",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of New York"
+  },
+  "category": "Securities Fraud",
+  "agencies": [
+    "SEC"
+  ],
+  "docket_number": "No. 26-civ-11121 (S.D.N.Y.) · SEC Litigation Release No. 26724 (Dec. 17, 2026)",
+  "legal_stage": "civil_complaint",
+  "template": "news",
+  "eyebrow": "S.E.C. LITIGATION · S.D.N.Y.",
+  "headline": "S.E.C. Sues Arizona Firm, Florida Lawyer, and Associate Over $8 Million ‘Private Trades’ Promising 50 Percent Returns in 60 Days",
+  "deck": "In a Manhattan federal complaint, regulators allege RAM Global Enterprises, principal Ronald I. Gross, and attorney William G. Hicks pitched nonexistent international bank-note programs—including $1 million deposits into Hicks’s attorney trust account—with three defendants agreeing to $4.93 million in proposed no-admission settlements while Hicks contests.",
+  "byline": "By The Wall Street & Courts Desk",
+  "dateline": "NEW YORK",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "live_updates": [
+    {
+      "text": "On Dec. 17, the SEC published Litigation Release No. 26724 announcing SDNY fraud charges against RAM Global Enterprises, LLC, Ronald I. Gross, Florida attorney William G. Hicks, Esq., and John A. Antonio over nearly $8 million raised from at least 32 investors.",
+      "ago": "Dec 17"
+    },
+    {
+      "text": "Without admitting the allegations, RAM, Gross, and Antonio consented to proposed judgments totaling $4.93 million in disgorgement, interest, and penalties subject to court approval; Hicks has not settled.",
+      "ago": "Dec 17"
+    }
+  ],
+  "financials": {
+    "amount_usd": 8000000,
+    "amount_display": "Nearly $8.0M Raised From ≥32 Investors",
+    "fine_usd": null,
+    "fine_display": "$4.93M Proposed Partial Settlements (Subject to Court Approval); 1 Contesting",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "0 Months (SEC Civil Action; Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In Litigation Release No. 26724 (Dec. 17, 2026; No. 26-civ-11121, S.D.N.Y., filed Dec. 16), the SEC charged Arizona consulting firm RAM Global Enterprises, LLC, its principal Ronald I. Gross, Florida attorney William G. Hicks, Esq., and Ohio resident John A. Antonio over two alleged fraudulent investment schemes that raised nearly $8 million from at least 32 investors since approximately May 2020. The complaint alleges Gross and Hicks pitched nonexistent 'Private Trades' involving standby letters of credit and international bank notes—promising 10% to 25% monthly returns in one scheme and a risk-free 50% return in 60 days after two investors each wired $1 million into Hicks’s attorney trust account in the second—while Antonio allegedly misappropriated most of $550,000 forwarded by Hicks. Without admitting the allegations, RAM, Gross, and Antonio consented to proposed court-approved judgments totaling $4,932,715 in disgorgement, prejudgment interest, and civil penalties ($486,451 in civil penalties combined), while Hicks is contesting the suit.",
+    "street_equivalent": "Allegedly pitching nonexistent international bank-note 'Private Trades' promising 10 to 25 percent monthly returns—and a risk-free 50 percent payout in 60 days routed through a lawyer’s trust account—to raise nearly $8 million from at least 32 investors",
+    "street_sentence": "Pending SDNY civil securities action: three defendants consented without admitting allegations to $4.93 million in proposed court-approved disgorgement, interest, and penalties, while one attorney defendant contests the complaint"
+  },
+  "sources": [
+    {
+      "title": "SEC Charges Arizona Financial Consulting Firm, Its Principal, a Florida Attorney, and an Ohio Resident in Connection with Two Alleged Fraudulent Investment Schemes (Litigation Release No. 26724)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26724",
+      "date": "2026-12-17"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The Daniel Patrick Moynihan United States Courthouse at 500 Pearl Street in Manhattan, seat of the Southern District of New York. On Dec. 17, the SEC published Litigation Release No. 26724 detailing an $8 million SDNY civil fraud complaint over alleged ‘Private Trades’ schemes.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

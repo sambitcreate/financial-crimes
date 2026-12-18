@@ -191,6 +191,22 @@
     "toySubtext": "ASIC PUBLIC WARNING",
     "alt": "Impressionist oil painting of a studio condenser microphone, illustrating ASIC's public warning over suspected AI voice-bot cold calls targeting Australian superannuation data."
   },
+  "asic-telstra-super-tetra-servicing-complaints-penalty": {
+    "refImage": "/paint-refs/asic-telstra-super-tetra-servicing-complaints-penalty.jpg",
+    "subject": "Commonwealth Law Courts Building, Federal Court of Australia, Melbourne",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melbourne_Federal_Court.JPG",
+    "sourceLicense": "Public Domain",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.46
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "stamp",
+    "toyText": "A$5.41M PENALTY",
+    "toySubtext": "4,398 OVERDUE BREACHES",
+    "alt": "Impressionist oil painting of the Commonwealth Law Courts building in Melbourne, illustrating the Federal Court's A$5.41 million civil penalty against former Telstra Super trustee Tetra Servicing Pty Ltd."
+  },
   "backward-hat-capital-forex-ponzi": {
     "refImage": "/paint-refs/backward-hat-capital-forex-ponzi.jpg",
     "subject": "New York Stock Exchange facade, Lower Manhattan",
@@ -495,6 +511,22 @@
     "toySubtext": "$6B HACK · FORFEITURE SUIT",
     "alt": "Impressionist oil study of the E. Barrett Prettyman United States Courthouse in Washington, accompanying coverage of the Justice Department's civil forfeiture action seeking over $1.1 billion in stablecoins traced to the $6 billion Binance theft."
   },
+  "doj-block-cash-app-964m-aml-dpa": {
+    "refImage": "/paint-refs/doj-block-cash-app-964m-aml-dpa.jpg",
+    "subject": "Jack Dorsey, Co-Founder and Head of Block, Inc.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_Dorsey_(39576241314).jpg",
+    "sourceLicense": "CC BY 2.0",
+    "isPortrait": true,
+    "focalPoint": {
+      "u": 0.44,
+      "v": 0.23
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "stamp",
+    "toyText": "$964M BSA D.P.A.",
+    "toySubtext": "$200M CREDIT · 0 EXECS",
+    "alt": "Impressionist oil portrait of Block, Inc. co-founder and head Jack Dorsey, illustrating Block's $964.4 million gross ($764.4 million net) Justice Department deferred prosecution agreement over Cash App anti-money-laundering failures; no individual executives were charged."
+  },
   "doj-bmw-x7-roof-rails-china-tariff-settlement": {
     "refImage": "/paint-refs/doj-bmw-x7-roof-rails-china-tariff-settlement.jpg",
     "subject": "BMW X7 (G07) sport-utility vehicle fitted with roof rails",
@@ -574,6 +606,22 @@
     "toyText": "24 MONTHS PRISON",
     "toySubtext": "$729.5K RESTITUTION",
     "alt": "Impressionist oil painting of the California State Capitol in Sacramento, illustrating the federal sentencing of former statehouse chief of staff Dana Williamson to two years in prison."
+  },
+  "doj-devin-ward-elder-dje-texas-69m-ponzi-sentenced": {
+    "refImage": "/paint-refs/doj-devin-ward-elder-dje-texas-69m-ponzi-sentenced.jpg",
+    "subject": "Hipolito F. Garcia Federal Building and U.S. Courthouse, San Antonio, Texas",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hipolito_F._Garcia_Federal_Building_and_U.S._Courthouse,_San_Antonio,_TX_Aug_03.jpg",
+    "sourceLicense": "Public Domain",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.5,
+      "v": 0.44
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "gavel-ripple",
+    "toyText": "20 YRS · $69.5M",
+    "toySubtext": "STATUTORY MAX · W.D. TEX.",
+    "alt": "Impressionist oil painting of the Hipolito F. Garcia Federal Building and U.S. Courthouse in San Antonio, Texas, illustrating the 20-year statutory maximum prison sentence handed to DJE Texas Management Group CEO Devin Ward Elder."
   },
   "doj-emylee-thai-apollo-mdx-medicare-fugitive": {
     "refImage": "/paint-refs/doj-emylee-thai-apollo-mdx-medicare-fugitive.jpg",
@@ -1086,6 +1134,22 @@
     "toyText": "€23M ALLEGED",
     "toySubtext": "3 ARRESTED · EPPO MIDAS",
     "alt": "Impressionist oil painting of the Palace of Justice in Munich at dusk, accompanying coverage of European Public Prosecutor's Office arrests across Bulgaria, the Netherlands, and Poland in Investigation Midas."
+  },
+  "eppo-investigation-nebula-croatia-vat-carousel-indictment": {
+    "refImage": "/paint-refs/eppo-investigation-nebula-croatia-vat-carousel-indictment.jpg",
+    "subject": "County Court in Zagreb (Županijski sud u Zagrebu), Croatia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C5%BDupanijski_sud_u_Zagrebu.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.44,
+      "v": 0.56
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "envelopes",
+    "toyText": "€78M VAT CAROUSEL",
+    "toySubtext": "6 INDICTED · PENDING TRIAL",
+    "alt": "Impressionist oil painting of the County Court in Zagreb at twilight, illustrating EPPO Zagreb's indictment of six individuals and two companies in the alleged €78 million Investigation Nebula cross-border VAT carousel."
   },
   "eppo-investigation-pecunia-vat-underground-banking": {
     "refImage": "/paint-refs/eppo-investigation-pecunia-vat-underground-banking.jpg",
@@ -1966,6 +2030,22 @@
     "toyText": "$25K SEC PENALTY",
     "toySubtext": "5-YR BAR · GUILTY PLEAS",
     "alt": "Impressionist oil study of the James A. McClure Federal Building and United States Courthouse in Boise framed by autumn foliage, accompanying coverage of S.E.C. final judgments against former PetIQ President Michael A. Smith and Douglas Joshua Dalton."
+  },
+  "sec-ram-global-gross-hicks-private-trades-fraud": {
+    "refImage": "/paint-refs/sec-ram-global-gross-hicks-private-trades-fraud.jpg",
+    "subject": "Daniel Patrick Moynihan United States Courthouse, Southern District of New York",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_U.S._Courthouse,_Manhattan,_New_York_(7237347688).jpg",
+    "sourceLicense": "CC BY-SA 2.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.55,
+      "v": 0.55
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "coins",
+    "toyText": "$8M PRIVATE TRADES",
+    "toySubtext": "SEC SUIT · 1 CONTESTING",
+    "alt": "Impressionist oil painting of the bronze entrance doors of the Daniel Patrick Moynihan U.S. Courthouse in Manhattan, illustrating the SEC's $8 million civil securities fraud complaint against RAM Global Enterprises, Ronald Gross, William Hicks, and John Antonio."
   },
   "sec-rtw-investments-masimo-proxy-hedged-voting-fine": {
     "refImage": "/paint-refs/sec-rtw-investments-masimo-proxy-hedged-voting-fine.jpg",

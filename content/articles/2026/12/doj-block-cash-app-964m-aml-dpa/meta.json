@@ -1,0 +1,94 @@
+{
+  "id": "fc-2026-144",
+  "slug": "doj-block-cash-app-964m-aml-dpa",
+  "publish_date": "2026-12-18T06:01:00-05:00",
+  "edition_date": "2026-12-18",
+  "city": "New York",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of New York"
+  },
+  "category": "Fintech & AML",
+  "agencies": [
+    "DOJ",
+    "USAO-SDNY",
+    "HSI",
+    "FDIC-OIG",
+    "DOL-OIG"
+  ],
+  "docket_number": "United States v. Block, Inc. (S.D.N.Y.) · DOJ OPA Press Release No. 26-1503 (Dec. 17, 2026)",
+  "legal_stage": "dpa",
+  "template": "news",
+  "eyebrow": "BANK SECRECY ACT · S.D.N.Y. DEFERRED PROSECUTION",
+  "headline": "‘Fraud Boost Me... ALL DAY’: Block Admits Criminal Money-Laundering Failures at Cash App, Pays $764 Million Net After $200 Million Credit — and Zero Executives Are Charged",
+  "deck": "Federal prosecutors charged Block, Inc. under the Bank Secrecy Act after Cash App disabled ‘hardblock’ controls, processed an estimated $2 billion in fraudulent pandemic unemployment deposits, and saw up to 70 percent of ACH inflows linked to fraud. Under a three-year deferred prosecution agreement, the $964.4 million headline penalty is offset by a $200 million credit for 2025 settlements, with no individual charges.",
+  "byline": "By The Fintech & Enforcement Desk",
+  "dateline": "NEW YORK",
+  "read_time_min": 5,
+  "layout_slot": "lead-hero",
+  "live_updates": [
+    {
+      "text": "On Dec. 17, DOJ and the U.S. Attorney’s Office for the Southern District of New York charged Block, Inc. with willfully violating the Bank Secrecy Act between November 2019 and March 2023 and announced a three-year deferred prosecution agreement.",
+      "ago": "Dec 17"
+    },
+    {
+      "text": "Block admitted criminal conduct and agreed to $764,432,110 in forfeiture plus a $200 million criminal penalty ($964,432,110 gross), receiving a $200 million credit for 2025 regulatory resolutions—leaving $764.43 million net and zero individual prosecutions.",
+      "ago": "Dec 17"
+    }
+  ],
+  "financials": {
+    "amount_usd": 2000000000,
+    "amount_display": "$2.0B+ Est. Fraudulent UI Deposits (Billions in Illicit Flows)",
+    "fine_usd": 764432110,
+    "fine_display": "$764.4M Net ($964.4M Gross Less $200M 2025 Credit)",
+    "fine_ratio_pct": 38.2,
+    "prison_months": 0,
+    "prison_display": "0 Days (3-Year Corporate DPA; 0 Execs Charged)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 68,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-18T06:06:00-05:00",
+    "components": {
+      "fine_ratio": 33,
+      "no_admission": 0,
+      "accountability_gap": 35
+    },
+    "rationale": "Although Block, Inc. formally admitted willful criminal Bank Secrecy Act violations under a three-year SDNY deferred prosecution agreement (0 no-admission discount), its $764.43 million net payment ($964.43M gross less a $200M credit for 2025 settlements) equals 38.2% of the $2.0 billion+ internal estimate of fraudulent pandemic unemployment deposits alone—beside billions in additional illicit Cash App flows and $423.96 million in suspended-account Bitcoin volume—with zero executives charged and no independent monitor."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In Press Release No. 26-1503 (Dec. 17, 2026), the Justice Department and USAO-SDNY charged Block, Inc. (formerly Square, Inc.), operator of Cash App, with a one-count Information for willfully violating the Bank Secrecy Act (31 U.S.C. §§ 5318(h) and 5322) from at least November 2019 through March 2023. Block entered a three-year Deferred Prosecution Agreement admitting criminal conduct and agreeing to $764,432,110 in forfeiture and a $200,000,000 criminal penalty ($964,432,110 total), with a $200,000,000 credit for 2025 regulatory penalties—resulting in $764.43 million net, annual self-reporting, no independent compliance monitor, and zero executives charged despite internal records showing executives praised 'fraud boosting' while disabling 'hardblock' and 'denylist propagation' controls.",
+    "street_equivalent": "Operating an unlicensed neighborhood money-transfer storefront that deliberately turns off customer ID blocks while bragging internally that 'fraud boosting' drives customer growth and letting over half of incoming transfers carry fraud proceeds",
+    "street_sentence": "Resolved by a three-year corporate Deferred Prosecution Agreement, $764.43 million net after a $200 million credit for prior 2025 regulatory settlements, and zero executives charged or imprisoned"
+  },
+  "sources": [
+    {
+      "title": "Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App (Press Release No. 26-1503)",
+      "agency": "U.S. Department of Justice, Office of Public Affairs",
+      "url": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "United States v. Block, Inc. — Deferred Prosecution Agreement (S.D.N.Y.)",
+      "agency": "U.S. Department of Justice / USAO-SDNY",
+      "url": "https://www.justice.gov/opa/media/1478091/dl?inline",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "United States v. Block, Inc. — Criminal Information (31 U.S.C. §§ 5318(h), 5322)",
+      "agency": "U.S. Department of Justice / USAO-SDNY",
+      "url": "https://www.justice.gov/opa/media/1478096/dl?inline",
+      "date": "2026-12-17"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "Jack Dorsey, co-founder and head of Block, Inc. On Dec. 17, Block entered a three-year Justice Department deferred prosecution agreement over willful Bank Secrecy Act failures at Cash App totaling $964.4 million gross ($764.4 million net after a $200 million credit); neither Dorsey nor any individual executive was charged.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
