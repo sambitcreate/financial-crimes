@@ -1,0 +1,73 @@
+{
+  "id": "fc-2026-151",
+  "slug": "sec-obagi-castle-mentas-spac-revenue-inflation",
+  "publish_date": "2026-12-19T06:03:00-05:00",
+  "edition_date": "2026-12-19",
+  "city": "New York",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of New York"
+  },
+  "category": "Accounting & SPAC Fraud",
+  "agencies": [
+    "SEC"
+  ],
+  "docket_number": "No. 1:26-cv-11167 (S.D.N.Y.) · SEC Litigation Release No. 26726 (Dec. 18, 2026)",
+  "legal_stage": "civil_complaint",
+  "template": "news",
+  "eyebrow": "S.E.C. LITIGATION · S.D.N.Y.",
+  "headline": "‘Stuff That Channel’: S.E.C. Sues Former Obagi Skincare C.E.O. Over $50 Million Pre-SPAC Revenue Inflation That Wiped $154 Million Off Waldencast",
+  "deck": "Federal regulators allege Jaime Castle stuffed shipments into Obagi’s Vietnam distributor and booked over $36 million in unsupported ‘gross-up’ revenue ahead of a SPAC acquisition, while former finance VP Patricia Mentas consented without admitting allegations to an $88,000 bifurcated judgment.",
+  "byline": "By The Wall Street & Courts Desk",
+  "dateline": "NEW YORK",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "live_updates": [
+    {
+      "text": "On Dec. 18, the SEC filed Civil Action No. 1:26-cv-11167 in the Southern District of New York charging former Obagi Cosmeceuticals CEO Jaime Castle with accounting fraud and former VP of Finance Patricia Mentas with negligent conduct.",
+      "ago": "Dec 18"
+    },
+    {
+      "text": "Waldencast plc’s FY2021 restatement cut Obagi’s distributor sales revenue by over $14 million and gross-up revenue by over $36 million—sending shares down more than 14% and erasing $154 million in market capitalization.",
+      "ago": "Dec 18"
+    }
+  ],
+  "financials": {
+    "amount_usd": 50000000,
+    "amount_display": "$50.0M+ FY2021 Restated Revenue ($154M Market-Cap Drop)",
+    "fine_usd": null,
+    "fine_display": "Pending Court Action ($88K Proposed Disgorgement/Interest for Mentas)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "0 Months (SEC Civil Action; Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In Litigation Release No. 26726 and Civil Action No. 1:26-cv-11167 (S.D.N.Y., filed Dec. 18, 2026), the SEC charged Jaime Castle, former CEO of skincare company Obagi Cosmeceuticals LLC, with violating Section 17(a) of the Securities Act and Section 10(b)/Rule 10b-5 of the Exchange Act, and charged former VP of Finance Patricia Mentas with violating Section 17(a)(3). The complaint alleges that from May 2021 through March 2023, Castle inflated Obagi’s revenue to induce SPAC Waldencast plc to acquire Obagi by stuffing product into its largest international distributor (servicing Vietnam) despite sporadic payments, and by booking over $36 million in materially inflated, unsupported, or nonexistent distributor marketing/regulatory services as top-line 'gross-up' revenue. After Mentas reported collectability concerns to the auditor in March 2023, Waldencast restated FY2021 financials—reducing distributor sales revenue by over $14 million and gross-up revenue by over $36 million—eroding $154 million in market cap on the next trading day. Mentas consented without admitting the allegations to a bifurcated judgment ($85,000 disgorgement, $3,000 interest, three-year O&D bar, civil penalty to be set by the court); Castle’s case is pending.",
+    "street_equivalent": "Allegedly stuffing unsold skincare crates into a non-paying overseas distributor and booking $36 million in phantom top-line service fees to dress up a company for a SPAC buyout before a restatement erases $154 million in public-shareholder value",
+    "street_sentence": "Pending SDNY civil securities action seeking permanent injunctions, disgorgement, civil penalties, and officer-and-director bars; former finance VP consented without admitting allegations to an $88,000 bifurcated judgment while former CEO contests"
+  },
+  "sources": [
+    {
+      "title": "SEC Charges Former Cosmeceutical Company Executives in Alleged Revenue Inflation Scheme (Litigation Release No. 26726)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26726",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "SEC v. Jaime Castle and Patricia Mentas — Complaint (No. 1:26-cv-11167, S.D.N.Y.)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/files/litigation/complaints/2026/comp26726.pdf",
+      "date": "2026-12-18"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "The Daniel Patrick Moynihan United States Courthouse in Lower Manhattan, seat of the Southern District of New York. On Dec. 18, the SEC filed civil accounting-fraud charges there against former Obagi Cosmeceuticals CEO Jaime Castle and former finance VP Patricia Mentas.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

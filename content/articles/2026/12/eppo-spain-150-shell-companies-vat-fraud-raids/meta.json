@@ -1,0 +1,69 @@
+{
+  "id": "fc-2026-152",
+  "slug": "eppo-spain-150-shell-companies-vat-fraud-raids",
+  "publish_date": "2026-12-19T06:04:00-05:00",
+  "edition_date": "2026-12-19",
+  "city": "Madrid",
+  "edition": "europe",
+  "jurisdiction": {
+    "country_iso": "ES",
+    "venue": "European Public Prosecutor’s Office (EPPO Madrid) — Spain"
+  },
+  "category": "VAT & Tax Fraud",
+  "agencies": [
+    "EPPO",
+    "Guardia Civil",
+    "AEAT-ONIF"
+  ],
+  "docket_number": "EPPO Madrid Press Release (Dec. 18, 2026) · Six-City VAT Raids",
+  "legal_stage": "arrested",
+  "template": "news",
+  "eyebrow": "SPAIN & EUROPEAN UNION · €21M VAT PROBE",
+  "headline": "E.P.P.O. Detains 10 Across Six Spanish Cities in €21 Million Office-Supplies VAT Carousel Spanning 150 Shell Companies From Slovakia to Cuba",
+  "deck": "Backed by the Guardia Civil and Spain’s National Fraud Office, European prosecutors executed 20 searches and seized over €250,000 in cash and jewellery while probing a three-tier network accused of exploiting cross-border VAT exemptions between 2024 and 2026. All suspects are presumed innocent.",
+  "byline": "By The Europe & Cross-Border Desk",
+  "dateline": "MADRID",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "live_updates": [
+    {
+      "text": "On Dec. 18, EPPO Madrid announced that 20 searches across Albacete, Barcelona, Madrid, Malaga, Oviedo, and Valencia led to the detention of 10 suspects in an alleged €21 million (~$22.7M USD) VAT fraud probe.",
+      "ago": "Dec 18"
+    },
+    {
+      "text": "Investigators linked the three-tier syndicate to six interconnected schemes using more than 150 mostly shell companies across Spain, seven other EU states, the Dominican Republic, and Cuba, seizing over €250,000 in cash and jewellery.",
+      "ago": "Dec 18"
+    }
+  ],
+  "financials": {
+    "amount_usd": 22680000,
+    "amount_display": "€21.0M (~$22.7M USD) Alleged EU VAT Fraud",
+    "fine_usd": null,
+    "fine_display": "€250,000+ Cash & Jewellery Seized (20 Searches)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "10 Suspects Detained (Investigation Active; Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 18, 2026, the European Public Prosecutor’s Office (EPPO) in Madrid announced that 20 searches across Albacete, Barcelona, Madrid, Malaga, Oviedo, and Valencia—carried out on Dec. 17 with Spain’s Guardia Civil (UCO Financial and Anti-Corruption Department) and the Spanish Tax Agency’s National Fraud Office (AEAT-ONIF)—resulted in the detention of 10 suspects and the seizure of more than €250,000 in cash, jewellery, documents, electronic devices, and commercial goods. Investigators allege that between 2024 and 2026, a three-tier syndicate operated six interconnected intra-Community VAT fraud schemes in the electronic components, consumables, and office supplies sector using more than 150 mostly shell companies connected to France, Germany, Italy, Poland, Portugal, Romania, Slovakia, the Dominican Republic, and Cuba, causing an estimated €21 million (~$22.7M USD) in VAT losses. Suspects are being investigated for three offences against the Public Treasury, membership of a criminal organisation, and money laundering; all are presumed innocent until proven otherwise in Spanish courts.",
+    "street_equivalent": "Allegedly wiring more than 150 shell companies across eight EU nations plus Cuba and the Dominican Republic to trade toner, office supplies, and electronic components across borders while keeping an estimated €21 million in unpaid value-added tax",
+    "street_sentence": "Ten suspects detained across six Spanish cities with over €250,000 in cash and jewellery seized; investigation active under EPPO Madrid and all individuals are presumed innocent pending trial"
+  },
+  "sources": [
+    {
+      "title": "Spain: Ten detained in probe into criminal organisation linked to €21 million VAT fraud",
+      "agency": "European Public Prosecutor’s Office (EPPO)",
+      "url": "https://www.eppo.europa.eu/media/news/spain-ten-detained-probe-criminal-organisation-linked-eur21-million-vat-fraud-2026-12-18_en",
+      "date": "2026-12-18"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The Palace of Justice (Tribunal Supremo) in Madrid. On Dec. 18, the European Public Prosecutor’s Office in Madrid announced 20 searches and 10 detentions across six Spanish cities in an alleged €21 million VAT fraud investigation spanning more than 150 companies.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

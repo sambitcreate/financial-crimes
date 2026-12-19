@@ -1,0 +1,85 @@
+{
+  "id": "fc-2026-149",
+  "slug": "nyag-att-59m-dual-data-breach-settlement",
+  "publish_date": "2026-12-19T06:01:00-05:00",
+  "edition_date": "2026-12-19",
+  "city": "New York",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "Supreme Court of the State of New York, County of New York (43-State Coalition)"
+  },
+  "category": "Corporate Data Security",
+  "agencies": [
+    "NY AG",
+    "Multistate AGs"
+  ],
+  "docket_number": "People of the State of New York v. AT&T, Inc. — Consent Judgment and Order (Dec. 17, 2026)",
+  "legal_stage": "settlement",
+  "template": "news",
+  "eyebrow": "MULTISTATE SETTLEMENT · 43 ATTORNEYS GENERAL",
+  "headline": "AT&T Denied Its 73-Million-Record Breach for Years, Left Its Cloud Workspace Unprotected, and Settles With 43 States for $59 Million",
+  "deck": "New York Attorney General Letitia James and 42 state counterparts secured a $59 million consent judgment after two breaches exposed approximately 39 million Social Security numbers and call and text logs for nearly all wireless customers. AT&T expressly denied liability, and zero executives were charged.",
+  "byline": "By The Telecom & Enforcement Desk",
+  "dateline": "NEW YORK",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "live_updates": [
+    {
+      "text": "On Dec. 17, New York Attorney General Letitia James and a bipartisan coalition of 42 other attorneys general announced a $59 million multistate consent judgment with AT&T, Inc., including $2,467,403.84 for New York.",
+      "ago": "Dec 17"
+    },
+    {
+      "text": "The settlement resolves investigations into the 2019 breach of roughly 73 million records (~39 million SSNs) that AT&T denied came from its network until 2024, plus the April 2024 third-party cloud breach exposing call and text logs of nearly all wireless subscribers.",
+      "ago": "Dec 17"
+    }
+  ],
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "73M+ Records (~39M SSNs) & Nearly All Wireless Call/Text Logs",
+    "fine_usd": 59000000,
+    "fine_display": "$59.0M Across 43 States ($2.47M to NY; ~$0.81 Per 2019 Record)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Civil Consent Judgments; 0 Execs Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 95,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-19T06:06:00-05:00",
+    "components": {
+      "fine_ratio": 45,
+      "no_admission": 15,
+      "accountability_gap": 35
+    },
+    "rationale": "AT&T resolved 43-state investigations into two massive data breaches—exposing roughly 73 million records (including 39 million SSNs) and call and text logs of nearly all wireless subscribers—for $59 million (~$0.81 per 2019 record and under 0.05% of annual corporate revenue), with an express denial of liability and zero executives charged."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 17, 2026, New York Attorney General Letitia James and 42 other state attorneys general announced parallel consent judgments totaling $59,000,000 ($2,467,403.84 to New York) with AT&T, Inc. over two major data security breaches. State investigators concluded that between June 2019 and May 2020, more than 70 million (approximately 73 million per the Consent Judgment) customer records—including roughly 39 million Social Security numbers—were hacked and surfaced on the dark web between 2020 and 2024 while AT&T claimed until 2024 that the data did not originate from its network, delaying consumer notification. In April 2024, attackers using stolen credentials accessed an AT&T workspace on a third-party cloud platform (defined in the Judgment as the Snowflake Data Breach), obtaining call and text logs of nearly all AT&T wireless customers and MVNO customers because AT&T had not implemented commonly available platform security enhancements. Under the Judgment (effective Jan. 29, 2027), AT&T must maintain an upgraded information security, encryption, logging, and vendor-management program, pays $59 million with an express denial of liability, and zero individuals face charges.",
+    "street_equivalent": "Telling tens of millions of customers for years that their leaked Social Security numbers on the dark web did not come from your vault, then leaving your cloud filing cabinet without standard locks so intruders copy nearly every subscriber's call and text history, and settling for roughly eighty cents a leaked record",
+    "street_sentence": "Resolved by 43 parallel state civil consent judgments totaling $59 million ($2.47 million to New York) plus mandatory cybersecurity upgrades, with an express denial of liability and zero executives charged"
+  },
+  "sources": [
+    {
+      "title": "Attorney General James Secures $59 Million from AT&T for Failing to Protect Customers from Two Major Data Breaches",
+      "agency": "New York Office of the Attorney General",
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-59-million-att-failing-protect-customers-two",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "People of the State of New York v. AT&T, Inc. — Consent Judgment and Order",
+      "agency": "Supreme Court of the State of New York / New York OAG",
+      "url": "https://ag.ny.gov/sites/default/files/settlements-agreements/new-york-v-at-t-inc-consent-judgment-and-order-2026.pdf",
+      "date": "2026-12-17"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "John Stankey, chief executive officer of AT&T, Inc. On Dec. 17, AT&T agreed to pay $59 million to 43 attorneys general without admitting liability to resolve investigations into two massive customer data breaches; neither Stankey nor any individual executive was charged.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

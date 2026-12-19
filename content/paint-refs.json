@@ -447,6 +447,22 @@
     "toySubtext": "3 CHARGED · PENDING TRIAL",
     "alt": "Impressionist oil painting of Manhattan's West 47th Street Diamond District, illustrating federal trade-fraud, smuggling, and money-laundering conspiracy allegations against three Alishaev Brothers jewelers."
   },
+  "doj-amadou-kane-diallo-senegal-fcpa-lakers-helicopter": {
+    "refImage": "/paint-refs/doj-amadou-kane-diallo-senegal-fcpa-lakers-helicopter.jpg",
+    "subject": "Crypto.com Arena (formerly Staples Center), Los Angeles",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_exterior_2023.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.5,
+      "v": 0.44
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "envelopes",
+    "toyText": "CHOPPER TO LAKERS",
+    "toySubtext": "FCPA GUILTY PLEA · $1.88M",
+    "alt": "Impressionist oil painting of Crypto.com Arena (formerly Staples Center) in downtown Los Angeles, illustrating Amadou Kane Diallo’s FCPA guilty plea involving a chartered helicopter trip to a Lakers game."
+  },
   "doj-amazon-flanagan-24m-film-marketing-fraud": {
     "refImage": "/paint-refs/doj-amazon-flanagan-24m-film-marketing-fraud.jpg",
     "subject": "The Culver Studios Mansion in Culver City, Home of Amazon MGM Studios",
@@ -1231,6 +1247,22 @@
     "toySubtext": "€1.1M PROBE · 14 RAIDS",
     "alt": "Impressionist oil study of the illuminated Palace of Culture in Iași at twilight, accompanying coverage of E.P.P.O. searches in Romania and Belgium over an alleged €1.1 million smart-buildings IoT grant probe."
   },
+  "eppo-spain-150-shell-companies-vat-fraud-raids": {
+    "refImage": "/paint-refs/eppo-spain-150-shell-companies-vat-fraud-raids.jpg",
+    "subject": "Palace of Justice (Tribunal Supremo), Madrid",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tribunal_Supremo,_Madrid.jpg",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.54,
+      "v": 0.34
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "envelopes",
+    "toyText": "150+ SHELL FIRMS",
+    "toySubtext": "€21M VAT PROBE · ALLEGED",
+    "alt": "Impressionist oil painting of Madrid’s Palace of Justice, illustrating the European Public Prosecutor’s Office investigation into an alleged €21 million Spanish VAT carousel spanning more than 150 companies."
+  },
   "eppo-spain-vox-headquarters-eu-budget-fraud-probe": {
     "refImage": "/paint-refs/eppo-spain-vox-headquarters-eu-budget-fraud-probe.jpg",
     "subject": "Jorge Buxadé, Member of the European Parliament",
@@ -1294,6 +1326,22 @@
     "toyText": "SCHEME ABANDONED",
     "toySubtext": "£7.5B PROVISIONED · STAY",
     "alt": "Monochrome impressionist oil study of the carved entrance to the Supreme Court of the United Kingdom in London, illustrating the F.C.A. decision to stop defending its motor finance compensation scheme."
+  },
+  "fca-equifax-uk-credit-data-motor-finance-fine": {
+    "refImage": "/paint-refs/fca-equifax-uk-credit-data-motor-finance-fine.jpg",
+    "subject": "Equifax Global Headquarters, 1550 Peachtree Street, Atlanta",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Equifax_HQ.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.61,
+      "v": 0.48
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "stamp",
+    "toyText": "£781K · 30% OFF",
+    "toySubtext": "61,386 SEARCHES · 0 EXECS",
+    "alt": "Impressionist oil painting of Equifax headquarters at 1550 Peachtree Street in Atlanta, illustrating the U.K. Financial Conduct Authority’s £781,000 regulatory fine against Equifax Limited over unauthorised credit-file access."
   },
   "fca-hunter-jones-osborne-baldwin-asset-freeze": {
     "refImage": "/paint-refs/fca-hunter-jones-osborne-baldwin-asset-freeze.jpg",
@@ -1679,6 +1727,22 @@
     "toySubtext": "INDICTED · TRIAL PENDING",
     "alt": "Impressionist oil painting of Metro Manila's illuminated night skyline, accompanying coverage of federal charges alleging the shopping app Nate relied on human night-shift operators rather than artificial intelligence."
   },
+  "nyag-att-59m-dual-data-breach-settlement": {
+    "refImage": "/paint-refs/nyag-att-59m-dual-data-breach-settlement.jpg",
+    "subject": "John Stankey, C.E.O. of AT&T, Inc.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Stankey_(54598693935)_(cropped).jpg",
+    "sourceLicense": "Public Domain",
+    "isPortrait": true,
+    "focalPoint": {
+      "u": 0.49,
+      "v": 0.34
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "coins",
+    "toyText": "$0.81 PER RECORD",
+    "toySubtext": "NO LIABILITY · 0 EXECS",
+    "alt": "Impressionist oil portrait of AT&T chief executive officer John Stankey, illustrating the telecom company’s $59 million multistate data-breach settlement with 43 attorneys general without admitting liability."
+  },
   "nyag-novatechfx-petion-billion-crypto-judgment": {
     "refImage": "/paint-refs/nyag-novatechfx-petion-billion-crypto-judgment.jpg",
     "subject": "New York County Courthouse, 60 Centre Street, Manhattan",
@@ -1982,6 +2046,22 @@
     "toyText": "100% IN 21 DAYS",
     "toySubtext": "$13.88M DEFAULT · 0 DAYS",
     "alt": "Impressionist oil painting of the Bob Casey United States Courthouse in Houston, Texas, where a federal judge entered a $13.88 million civil default judgment in SEC v. Nathan Fuller."
+  },
+  "sec-obagi-castle-mentas-spac-revenue-inflation": {
+    "refImage": "/paint-refs/sec-obagi-castle-mentas-spac-revenue-inflation.jpg",
+    "subject": "Daniel Patrick Moynihan United States Courthouse, Manhattan",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_United_States_Courthouse_(55314001073).jpg",
+    "sourceLicense": "CC BY 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.45,
+      "v": 0.4
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "crash-line",
+    "toyText": "$154M CAP DROP",
+    "toySubtext": "SEC CIVIL SUIT · ALLEGED",
+    "alt": "Impressionist oil painting of the Daniel Patrick Moynihan United States Courthouse in Manhattan, illustrating the SEC’s civil accounting-fraud complaint against former Obagi Cosmeceuticals executives."
   },
   "sec-off-channel-communications-safe-harbor-proposal": {
     "refImage": "/paint-refs/sec-off-channel-communications-safe-harbor-proposal.jpg",

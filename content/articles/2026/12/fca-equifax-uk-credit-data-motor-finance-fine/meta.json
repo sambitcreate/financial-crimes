@@ -1,0 +1,84 @@
+{
+  "id": "fc-2026-150",
+  "slug": "fca-equifax-uk-credit-data-motor-finance-fine",
+  "publish_date": "2026-12-19T06:02:00-05:00",
+  "edition_date": "2026-12-19",
+  "city": "London",
+  "edition": "uk",
+  "jurisdiction": {
+    "country_iso": "UK",
+    "venue": "Financial Conduct Authority (United Kingdom)"
+  },
+  "category": "Credit Bureaus & Data Controls",
+  "agencies": [
+    "FCA"
+  ],
+  "docket_number": "FCA Final Notice — Equifax Limited (FRN 739000 · Dec. 17, 2026)",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "UNITED KINGDOM · F.C.A. FINAL NOTICE",
+  "headline": "Equifax Handed an Unregulated Middle East Firm 61,386 U.K. Credit Files Without Ever Calling the Authorised Partner — and Gets 30% Off Its £781,000 Fine",
+  "deck": "Less than three years after an £11 million F.C.A. data-security penalty, Equifax Limited sent an authorised claims manager’s due-diligence forms to an unregulated overseas tech provider, accepted them back with the overseas firm’s own contact details, and let it pull 61,386 motor-finance credit records.",
+  "byline": "By The London & Markets Desk",
+  "dateline": "LONDON",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 18, the U.K. Financial Conduct Authority published a Final Notice fining Equifax Limited £781,000 (~$992,000 USD) under section 206 of FSMA for breaching Principle 2 between February and August 2025.",
+      "ago": "Dec 18"
+    },
+    {
+      "text": "The FCA added a £1 million deterrence uplift to its £115,740 Step 3 calculation—bringing the gross fine to £1,115,740—before awarding Equifax a 30% Stage 1 early-settlement discount.",
+      "ago": "Dec 18"
+    }
+  ],
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "61,386 Unauthorised Credit Searches (£1.29M Contract Value; £0 Realised)",
+    "fine_usd": 991870,
+    "fine_display": "£781,000 (~$992K USD; 30% Discount Off £1.12M)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (FCA Administrative Fine; 0 Executives Sanctioned)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 65,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-19T06:06:00-05:00",
+    "components": {
+      "fine_ratio": 36,
+      "no_admission": 0,
+      "accountability_gap": 29
+    },
+    "rationale": "Equifax Limited accepted the FCA's Principle 2 breach findings at Stage 1 (0 no-admission discount), yet its £781,000 (~$992,000 USD) net fine—discounted 30% from £1,115,740—works out to £12.72 per unverified search across 61,386 UK consumer credit files and falls below the £1.29 million contract value despite a prior £11 million 2023 FCA data-security fine, with zero individual executives sanctioned."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In a Final Notice dated Dec. 17, 2026 (published Dec. 18), the U.K. Financial Conduct Authority (FCA) fined Equifax Limited (FRN 739000) £781,000 (~$992,000 USD) under section 206 of FSMA for breaching Principle 2 between Feb. 11 and Aug. 7, 2025. Despite two prior FCA sector warning letters (November 2020 and February 2023) and an October 2023 £11 million FCA fine over UK consumer data security, Equifax entered a £1,285,998 minimum-value Tri-Party Agreement for historical motor-finance credit searches ('extended CZ Search') without ever speaking directly to the FCA-authorised claims management company ('Firm A'). Instead, Equifax dealt exclusively with an unregulated Middle East-incorporated technology provider ('Firm B'), emailed Firm A's due-diligence forms to Firm B, and accepted them back bearing Firm B's own contact details. Firm B ran 61,386 searches of UK consumers' credit files before Firm A alerted Equifax in July 2025 that it knew nothing about the contract; Firm B has neither returned nor confirmed deleting the data. The FCA calculated Step 2 at £128,600 (10% of prospective contract value), reduced Step 3 by 10% to £115,740 for cooperation, added a £1,000,000 deterrence uplift to £1,115,740, and then granted a 30% Stage 1 settlement discount to £781,000. Zero executives were sanctioned.",
+    "street_equivalent": "Handing a stranger overseas direct keys to 61,386 neighbours' financial dossiers after mailing the identity-verification form to the stranger instead of the licensed partner—less than three years after paying an £11 million penalty for losing the keys once before",
+    "street_sentence": "£781,000 (~$992,000 USD) FCA administrative penalty (after a 30% early-settlement discount off £1,115,740) payable by Dec. 31, 2026, with zero senior managers or executives sanctioned"
+  },
+  "sources": [
+    {
+      "title": "FCA fines Equifax £781,000 over failures to protect consumer credit data",
+      "agency": "Financial Conduct Authority (UK)",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Final Notice 2026: Equifax Limited (FRN 739000)",
+      "agency": "Financial Conduct Authority (UK)",
+      "url": "https://www.fca.org.uk/publication/final-notices/equifax-limited-2026.pdf",
+      "date": "2026-12-17"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "Equifax’s global headquarters at 1550 Peachtree Street in Atlanta. On Dec. 18, the U.K. Financial Conduct Authority fined its British subsidiary Equifax Limited £781,000 after onboarding failures allowed an unregulated overseas firm to execute 61,386 searches of U.K. consumers’ credit records.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

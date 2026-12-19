@@ -1,0 +1,69 @@
+{
+  "id": "fc-2026-153",
+  "slug": "doj-amadou-kane-diallo-senegal-fcpa-lakers-helicopter",
+  "publish_date": "2026-12-19T06:05:00-05:00",
+  "edition_date": "2026-12-19",
+  "city": "Los Angeles",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Central District of California"
+  },
+  "category": "Foreign Bribery & FCPA",
+  "agencies": [
+    "DOJ",
+    "USAO-CDCA",
+    "FBI"
+  ],
+  "docket_number": "DOJ OPA Press Release No. 26-1514 (Dec. 18, 2026 · C.D. Cal.)",
+  "legal_stage": "guilty_plea",
+  "template": "news",
+  "eyebrow": "FOREIGN BRIBERY · F.C.P.A. GUILTY PLEA",
+  "headline": "Businessman Pleads Guilty Under F.C.P.A. to Flying Senegalese Official by Chartered Helicopter to Lakers Game With $1.88 Million in Investor Cash",
+  "deck": "Amadou Kane Diallo, a former Orange County resident who pitched 11 investors on tech and real-estate funds, admitted diverting $1.88 million toward luxury-home rent, a Rolls-Royce, a Ferrari, and California hospitality bribes to chase a multi-million-dollar land grant in Senegal.",
+  "byline": "By The Justice & Bribery Desk",
+  "dateline": "LOS ANGELES",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "live_updates": [
+    {
+      "text": "On Dec. 18, DOJ’s Criminal Division and the U.S. Attorney’s Office for the Central District of California announced that Amadou Kane Diallo, 47, pleaded guilty to one count of violating the Foreign Corrupt Practices Act.",
+      "ago": "Dec 18"
+    },
+    {
+      "text": "Under his plea agreement, Diallo must pay $1,878,729.31 in restitution to 11 defrauded investors; sentencing is scheduled for Feb. 3, 2027, with a statutory maximum of five years in federal prison.",
+      "ago": "Dec 18"
+    }
+  ],
+  "financials": {
+    "amount_usd": 1878729,
+    "amount_display": "$1.88M Raised From 11 Investors (Multi-Million Land Grant Target)",
+    "fine_usd": null,
+    "fine_display": "$1.88M Agreed Restitution (Sentencing Feb. 3, 2027)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Sentencing Feb. 3, 2027 (Up to 5 Years Max)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In Press Release No. 26-1514 (Dec. 18, 2026), the Justice Department’s Criminal Division (White Collar and Corporate Enforcement Section), USAO-CDCA, and the FBI announced that Amadou Kane Diallo, 47, a Senegalese national, U.S. lawful permanent resident, and former Orange County, California resident, pleaded guilty to one count of violating the Foreign Corrupt Practices Act (FCPA). Court documents state that in November 2018, seeking a direct award of a multi-million-dollar land grant in Senegal, Diallo paid for a Senegalese government official’s airfare to the United States, a luxury hotel stay in Orange County, and a chartered helicopter ride worth thousands of dollars to a Los Angeles Lakers basketball game. Between 2015 and October 2019, Diallo raised approximately $1,878,729.31 from 11 investors in two California entities—Virtual Advisors LLC and Liquide, Inc.—falsely portraying himself as a self-made millionaire while diverting investor money to luxury-home rent, a Rolls-Royce, a Ferrari, and foreign bribery without repaying investors. Diallo agreed to $1,878,729.31 in restitution and faces up to five years in prison at sentencing on Feb. 3, 2027.",
+    "street_equivalent": "Collecting $1.88 million from eleven investors for promised tech and real-estate funds, spending it on a Rolls-Royce, a Ferrari, luxury-home rent, and a chartered helicopter to take a foreign official to a Lakers game in exchange for a public land grant",
+    "street_sentence": "Guilty plea to one federal FCPA bribery count with $1,878,729.31 in mandatory investor restitution; federal sentencing scheduled for Feb. 3, 2027 (up to five years’ statutory maximum)"
+  },
+  "sources": [
+    {
+      "title": "Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant (Press Release No. 26-1514)",
+      "agency": "U.S. Department of Justice, Office of Public Affairs",
+      "url": "https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land",
+      "date": "2026-12-18"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Crypto.com Arena (formerly Staples Center) in downtown Los Angeles, home of the Los Angeles Lakers. On Dec. 18, former Orange County resident Amadou Kane Diallo pleaded guilty under the FCPA to chartering a helicopter to fly a Senegalese official to a Lakers game using investor funds.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
