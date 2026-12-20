@@ -1,0 +1,74 @@
+{
+  "id": "fc-2026-154",
+  "slug": "uk-cma-13-firms-school-hospital-bid-rigging-cartel",
+  "publish_date": "2026-12-20T06:01:00-05:00",
+  "edition_date": "2026-12-20",
+  "city": "London",
+  "edition": "uk",
+  "jurisdiction": {
+    "country_iso": "GB",
+    "venue": "UK Competition and Markets Authority (Statement of Objections)"
+  },
+  "category": "Public Procurement & Cartels",
+  "agencies": [
+    "CMA",
+    "DfE"
+  ],
+  "docket_number": "CMA Case — Supply of Roofing and Other Construction Services (Statement of Objections, Dec. 18, 2026)",
+  "legal_stage": "investigation",
+  "template": "news",
+  "eyebrow": "UK CARTEL PROBE · 1,100+ TENDERS",
+  "headline": "Ibiza Trips, Burner Phones, and Staged Site Visits: U.K. Regulator Accuses 13 Construction Firms of Rigging Over 1,100 School and Hospital Tenders",
+  "deck": "Using its algorithmic Bid-Rigging Intelligence Tool for the first time, the Competition and Markets Authority issued provisional findings covering more than 800 school-repair bids alongside contracts at London’s St Mary’s Hospital (£2.9 million) and Bedfordshire council housing (£3.5 million).",
+  "byline": "By The London & Competition Desk",
+  "dateline": "LONDON",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "live_updates": [
+    {
+      "text": "On Dec. 18, the UK Competition and Markets Authority issued a Statement of Objections provisionally finding that 13 construction contractors and building surveyors rigged more than 1,100 tenders between October 2019 and December 2024.",
+      "ago": "Dec 18"
+    },
+    {
+      "text": "More than 800 of the potentially affected tenders involved English school repairs backed by the £3 billion Condition Improvement Fund; the CMA stressed its findings are provisional and no breach has yet been finally determined.",
+      "ago": "Dec 18"
+    }
+  ],
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "1,100+ Tenders (Up to £3.5M Each; 800+ School Bids Averaging £355K)",
+    "fine_usd": null,
+    "fine_display": "Provisional Findings (Exposure Up to 10% Annual Turnover If Confirmed)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Civil Competition Probe (Director Disqualification Possible If Confirmed)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 18, 2026, the UK Competition and Markets Authority (CMA) issued a Statement of Objections provisionally finding that 13 construction contractors and building surveyors operated an illegal bid-rigging cartel across more than 1,100 public and private tenders from at least Oct. 1, 2019 through Dec. 10, 2024. Triggered by the first enforcement deployment of the CMA’s Bid-Rigging Intelligence Tool (BRIT) working alongside the Department for Education, the provisional findings cite over 800 school-repair tenders funded through the £3 billion Condition Improvement Fund (average award £355,000), as well as works at London’s St Mary’s Hospital (£2.9 million), Bedfordshire council homes (£3.5 million), the Samaritans in Cheltenham, British Heart Foundation in Leighton Buzzard, and Lambeth Community Care Centre’s amputee rehabilitation clinic. According to the CMA, participating staff allegedly exchanged cover prices, staged fake site visits, used WhatsApp, Signal, and burner phones, and sustained ties via holidays in Ibiza, an Ireland golf trip, rugby matches, wine gifts, and steakhouse lunches. Findings are provisional; if confirmed, firms face fines up to 10% of global turnover, public-tender debarment, and director disqualifications.",
+    "street_equivalent": "Allegedly deciding over Ibiza holidays, Ireland golf trips, and steakhouse lunches which builder will win repair tenders for 800 schools, hospitals, and charities—then staging fake site visits and texting cover bids on burner phones",
+    "street_sentence": "Provisional Statement of Objections issued Dec. 18, 2026; if confirmed after respondents reply, firms face fines up to 10% of annual turnover, public-procurement debarment, and director disqualifications"
+  },
+  "sources": [
+    {
+      "title": "CMA provisionally finds 13 businesses involved in illegal construction cartel",
+      "agency": "UK Competition and Markets Authority",
+      "url": "https://www.gov.uk/government/news/cma-provisionally-finds-13-businesses-involved-in-illegal-construction-cartel",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Suspected anti-competitive conduct in relation to the supply of roofing and other construction services",
+      "agency": "UK Competition and Markets Authority",
+      "url": "https://www.gov.uk/cma-cases/suspected-anti-competitive-conduct-in-relation-to-the-supply-of-roofing-and-other-construction-services",
+      "date": "2026-12-18"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "St Mary’s Hospital in Paddington, London, where a £2.9 million construction contract is among more than 1,100 tenders cited in the UK Competition and Markets Authority’s Dec. 18 provisional bid-rigging findings against 13 contractors and building surveyors.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

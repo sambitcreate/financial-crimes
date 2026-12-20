@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-156",
+  "slug": "india-ed-mehul-choksi-pnb-fugitive-economic-offender",
+  "publish_date": "2026-12-20T06:03:00-05:00",
+  "edition_date": "2026-12-20",
+  "city": "Mumbai",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Special Court (PMLA), Mumbai"
+  },
+  "category": "India & Asia",
+  "agencies": [
+    "ED",
+    "Special PMLA Court"
+  ],
+  "docket_number": "Section 12 FEOA Order — Special PMLA Court, Mumbai (Dec. 18, 2026)",
+  "legal_stage": "interim_order",
+  "template": "news",
+  "eyebrow": "INDIA · PNB LOAN PROBE & FEOA",
+  "headline": "Eight Years After E.D.’s Petition, Mumbai Court Declares Diamond Merchant Mehul Choksi a Fugitive Economic Offender",
+  "deck": "Special PMLA Judge Subhash K. Karhale rejected Choksi’s medical-travel objections—noting his international trips and declined air ambulance—and cleared the way for global asset confiscation in the alleged ₹13,000-crore Punjab National Bank Letters of Undertaking case.",
+  "byline": "By The South Asia Bureau",
+  "dateline": "MUMBAI",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "live_updates": [
+    {
+      "text": "On Dec. 18, a Special PMLA Court in Mumbai declared jeweller Mehul Choksi a Fugitive Economic Offender under Section 12 of the Fugitive Economic Offenders Act, 2018, acting on an Enforcement Directorate petition filed in July 2018.",
+      "ago": "Dec 18"
+    },
+    {
+      "text": "The ED has already attached or seized assets worth over ₹2,565 crore linked to Choksi, with another ₹50.49 crore in attached properties now liable for confiscation; Choksi remains detained in Antwerp, Belgium pending extradition and his defense indicated plans to appeal to the Bombay High Court.",
+      "ago": "Dec 18"
+    }
+  ],
+  "financials": {
+    "amount_usd": 1540000000,
+    "amount_display": "₹13,000 Cr (~$1.54B) Broader PNB Probe (₹6,097.63 Cr Linked to Choksi Entities)",
+    "fine_usd": null,
+    "fine_display": "₹2,565+ Cr Attached/Seized; ₹50.49 Cr Newly Confiscable",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Detained in Antwerp, Belgium (Extradition & Trial Pending)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 18, 2026, a Special Prevention of Money Laundering Act (PMLA) Court in Mumbai presided over by Special Judge Subhash K. Karhale declared diamond merchant Mehul Choksi a Fugitive Economic Offender (FEO) under Section 12 of the Fugitive Economic Offenders Act, 2018, resolving a petition filed by India’s Enforcement Directorate in July 2018 in connection with the alleged ₹13,000-crore Punjab National Bank (PNB) loan fraud (with ₹6,097.63 crore in alleged proceeds linked directly to Choksi’s companies). The court rejected Choksi’s claims of medical unfitness to travel, noting his international movement and refusal of an offered air ambulance. According to official News On AIR reporting, the ED has attached or seized assets exceeding ₹2,565 crore linked to Choksi—with court permission to monetize those properties—while another ₹50.49 crore in attached assets is now liable for confiscation. Choksi, who left India in 2018, has been held in an Antwerp, Belgium prison since his 2025 arrest awaiting a final Belgian extradition decision, and his defense stated plans to challenge the FEO order before the Bombay High Court.",
+    "street_equivalent": "Leaving the country ahead of an alleged ₹13,000-crore state-bank letter-of-credit probe, declining a government-offered air ambulance on health grounds while traveling between the Caribbean and Europe, and contesting an asset-confiscation order eight years after it was filed",
+    "street_sentence": "Section 12 Fugitive Economic Offender designation clearing global asset confiscation and barring Indian civil litigation unless Choksi returns; underlying criminal trial and Belgian extradition remain pending"
+  },
+  "sources": [
+    {
+      "title": "Mumbai court declares Mehul Choksi fugitive economic offender in ₹13,000-crore PNB fraud",
+      "agency": "News On AIR (Prasar Bharati, Government of India)",
+      "url": "https://newsonair.gov.in/mumbai-court-declares-mehul-choksi-fugitive-economic-offender-in-%E2%82%B913000-crore-pnb-fraud/",
+      "date": "2026-12-18"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "Punjab National Bank headquarters in New Delhi. On Dec. 18, a Special PMLA Court in Mumbai declared jeweller Mehul Choksi a Fugitive Economic Offender in connection with the alleged ₹13,000-crore PNB loan case; Choksi’s defense plans to appeal to the Bombay High Court.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "fc-2026-155",
+  "slug": "doj-theodore-woo-hedge-fund-cfo-sentenced",
+  "publish_date": "2026-12-20T06:02:00-05:00",
+  "edition_date": "2026-12-20",
+  "city": "New York",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of New York"
+  },
+  "category": "Hedge Fund & Corporate Embezzlement",
+  "agencies": [
+    "DOJ",
+    "USAO-SDNY",
+    "SEC"
+  ],
+  "docket_number": "United States v. Theodore Woo, 26-CR-351 (LAK) / SEC v. Theodore P. Woo, 1:26-cv-10972 (S.D.N.Y.)",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "HEDGE FUND SENTENCING · S.D.N.Y.",
+  "headline": "Hedge Fund’s Triple-Hat C.F.O., C.O.O., and Chief Compliance Officer Gets 30 Months in Prison for Billing His Own Sham Research Firms",
+  "deck": "U.S. District Judge Lewis A. Kaplan sentenced Theodore P. Woo to 30 months in federal prison, $3.48 million in restitution, and $3.26 million in forfeiture after he admitted tapping $605,000 in prime-broker margin loans and submitting phony invoices to his employer’s fund administrator.",
+  "byline": "By The Wall Street & Courts Desk",
+  "dateline": "NEW YORK",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 18, the U.S. Attorney’s Office for the Southern District of New York announced that U.S. District Judge Lewis A. Kaplan sentenced former hedge fund officer Theodore P. Woo to 30 months in federal prison and three years of supervised release.",
+      "ago": "Dec 18"
+    },
+    {
+      "text": "Judge Kaplan ordered Woo to pay $3,481,691.13 in restitution and $3,259,598.68 in forfeiture; a parallel SEC civil enforcement complaint filed Dec. 14 seeks a permanent officer-and-director bar and civil monetary penalties.",
+      "ago": "Dec 18"
+    }
+  ],
+  "financials": {
+    "amount_usd": 3259599,
+    "amount_display": "$3.26M Misappropriated ($1.2M+ From Fund; $605K Margin Loans)",
+    "fine_usd": 3481691,
+    "fine_display": "$3.48M Restitution & $3.26M Forfeiture Ordered (SEC Penalty Pending)",
+    "fine_ratio_pct": 106.8,
+    "prison_months": 30,
+    "prison_display": "30 Months Federal Prison + 3 Years Supervised Release",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 17,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-20T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 3,
+      "no_admission": 0,
+      "accountability_gap": 14
+    },
+    "rationale": "After pleading guilty to securities fraud for embezzling $3,259,598.68 while serving simultaneously as COO, CFO, and Chief Compliance Officer, Theodore P. Woo received full financial clawback ($3.48M restitution at 106.8% of loot plus $3.26M forfeiture) and 30 months in federal prison—real individual custody, though modest relative to multi-decade investment-fraud terms."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 18, 2026, the U.S. Attorney’s Office for the Southern District of New York announced that Theodore P. Woo, 49, of Miami, Florida—the former Chief Operating Officer, Chief Financial Officer, and Chief Compliance Officer of a New York-based registered investment adviser managing an approximately $180 million equity hedge fund—was sentenced on Dec. 17 by U.S. District Judge Lewis A. Kaplan to 30 months in federal prison and three years of supervised release, plus $3,481,691.13 in restitution and $3,259,598.68 in forfeiture. Woo pleaded guilty on Aug. 11, 2026, to one count of securities fraud in United States v. Theodore Woo, 26-CR-351 (LAK). According to the DOJ and a parallel Dec. 14 SEC complaint (1:26-cv-10972), Woo misappropriated $3,259,598 between 2022 and March 2026 by submitting falsified 'research consulting services' invoices from entities he secretly controlled—including tapping $605,000 across eight prime-broker margin loans collateralized by the fund's own securities—executing unauthorized cash transfers, and charging personal travel and entertainment expenses to corporate credit cards.",
+    "street_equivalent": "Holding the keys to the accounting ledger, the bank accounts, and the compliance desk at the same time, borrowing $605,000 against your clients’ securities on margin, and paying fake consulting invoices to shell firms you secretly own",
+    "street_sentence": "30 months in federal prison, three years of supervised release, $3.48 million in restitution, and $3.26 million in forfeiture, with a parallel SEC civil enforcement action still pending"
+  },
+  "sources": [
+    {
+      "title": "Chief Financial Officer Sentenced To 30 Months In Prison For Defrauding Hedge Fund Of More Than $3 Million",
+      "agency": "U.S. Attorney’s Office, Southern District of New York",
+      "url": "https://www.justice.gov/usao-sdny/pr/chief-financial-officer-sentenced-30-months-prison-defrauding-hedge-fund-more-3",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Complaint: SEC v. Theodore P. Woo, Case No. 1:26-cv-10972 (S.D.N.Y.)",
+      "agency": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/files/litigation/complaints/2026/comp26716.pdf",
+      "date": "2026-12-14"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "U.S. District Judge Lewis A. Kaplan of the Southern District of New York. On Dec. 17, Judge Kaplan sentenced former hedge fund COO, CFO, and Chief Compliance Officer Theodore P. Woo to 30 months in federal prison and ordered $3.48 million in restitution and $3.26 million in forfeiture.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

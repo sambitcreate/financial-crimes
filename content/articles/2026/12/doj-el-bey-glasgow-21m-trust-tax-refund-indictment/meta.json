@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-157",
+  "slug": "doj-el-bey-glasgow-21m-trust-tax-refund-indictment",
+  "publish_date": "2026-12-20T06:04:00-05:00",
+  "edition_date": "2026-12-20",
+  "city": "Brooklyn",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Eastern District of New York"
+  },
+  "category": "Tax & Treasury Fraud",
+  "agencies": [
+    "DOJ",
+    "IRS-CI"
+  ],
+  "docket_number": "DOJ Press Release No. 26-1517 (E.D.N.Y., Unsealed Dec. 18, 2026)",
+  "legal_stage": "indicted",
+  "template": "news",
+  "eyebrow": "TAX INDICTMENT · E.D.N.Y.",
+  "headline": "Pair Indicted in $21 Million Trust Tax-Refund Scheme Allegedly Scaled Claims Tenfold to $2.5 Million a Return—and Signed a Contract",
+  "deck": "An unsealed Eastern District of New York indictment alleges Ninti El-Bey and Dexter Nigel Glasgow cashed four $250,000 IRS refund checks totaling over $1 million before escalating to $2.5 million claims per return and memorializing their split in writing.",
+  "byline": "By The Tax & Enforcement Desk",
+  "dateline": "BROOKLYN",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "live_updates": [
+    {
+      "text": "On Dec. 18, the Justice Department unsealed an E.D.N.Y. federal grand jury indictment charging Ninti El-Bey of Charlotte, N.C., and Dexter Nigel Glasgow of East Orange, N.J., with conspiracy to defraud the United States and false-return offenses.",
+      "ago": "Dec 18"
+    },
+    {
+      "text": "Prosecutors allege the scheme sought more than $21 million in bogus trust tax refunds between 2016 and 2022, collecting more than $1 million across four U.S. Treasury checks before the IRS stopped issuing payouts.",
+      "ago": "Dec 18"
+    }
+  ],
+  "financials": {
+    "amount_usd": 21000000,
+    "amount_display": "$21.0M+ Claimed ($1.0M+ Issued Across 4 Treasury Checks)",
+    "fine_usd": null,
+    "fine_display": "Pending Trial (Indictment Unsealed Dec. 18)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Up to 5 Yrs Conspiracy + 3 Yrs/Count False Returns (If Proven)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 18, 2026, the Justice Department’s National Fraud Enforcement Division unsealed an Eastern District of New York federal grand jury indictment charging Ninti El-Bey (Charlotte, N.C.) and Dexter Nigel Glasgow (East Orange, N.J.) with conspiring to defraud the United States, filing false tax returns (Glasgow), and aiding and assisting in the preparation of false tax returns (El-Bey). Prosecutors allege that between 2016 and 2022, the defendants and co-conspirators filed false tax returns in the names of purported trusts reporting fabricated income-tax withholdings—first claiming $250,000 per return between 2016 and 2019 (receiving four U.S. Treasury checks exceeding $1 million), then scaling to $2.5 million per return across a second wave of filings totaling over $21 million in claimed refunds (none of which paid out). The indictment further alleges they drafted forged backup records when the IRS requested documentation and memorialized their proceeds split in a written contract. Both defendants are presumed innocent unless proven otherwise in court.",
+    "street_equivalent": "Allegedly filing fabricated trust tax returns until the Treasury mails four $250,000 refund checks, multiplying the next round of claims by ten to $2.5 million apiece, and putting the payout split in a written contract",
+    "street_sentence": "Pending trial in the Eastern District of New York; defendants face statutory maximums of five years for conspiracy and three years per false-return count if proven at trial"
+  },
+  "sources": [
+    {
+      "title": "Two Charged in $21M Tax Refund Fraud Scheme",
+      "agency": "U.S. Department of Justice, Office of Public Affairs",
+      "url": "https://www.justice.gov/opa/pr/two-charged-21m-tax-refund-fraud-scheme",
+      "date": "2026-12-18"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "The Internal Revenue Service Building in Washington, D.C. On Dec. 18, federal prosecutors unsealed an E.D.N.Y. indictment accusing Ninti El-Bey and Dexter Nigel Glasgow of seeking more than $21 million in fabricated trust tax refunds; both defendants are presumed innocent.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

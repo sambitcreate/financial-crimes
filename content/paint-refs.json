@@ -639,6 +639,22 @@
     "toySubtext": "STATUTORY MAX · W.D. TEX.",
     "alt": "Impressionist oil painting of the Hipolito F. Garcia Federal Building and U.S. Courthouse in San Antonio, Texas, illustrating the 20-year statutory maximum prison sentence handed to DJE Texas Management Group CEO Devin Ward Elder."
   },
+  "doj-el-bey-glasgow-21m-trust-tax-refund-indictment": {
+    "refImage": "/paint-refs/doj-el-bey-glasgow-21m-trust-tax-refund-indictment.jpg",
+    "subject": "Internal Revenue Service Building, Federal Triangle, Washington, D.C.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Internal_Revenue_Service_Building,_located_in_the_center_of_the_Federal_Triangle_complex_in_Washington,_D.C_LCCN2013634106.jpg",
+    "sourceLicense": "Public Domain",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.5,
+      "v": 0.56
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "coins",
+    "toyText": "$21M ALLEGED",
+    "toySubtext": "INDICTED · PENDING TRIAL",
+    "alt": "Impressionist oil painting of the Internal Revenue Service Building in Washington, D.C., illustrating an E.D.N.Y. indictment alleging a $21 million trust tax-refund scheme."
+  },
   "doj-emylee-thai-apollo-mdx-medicare-fugitive": {
     "refImage": "/paint-refs/doj-emylee-thai-apollo-mdx-medicare-fugitive.jpg",
     "subject": "Bob Casey United States Courthouse, Houston, Texas",
@@ -990,6 +1006,22 @@
     "toyText": "$275M REPORTED",
     "toySubtext": "$131M ACTUAL · INDICTED",
     "alt": "Impressionist oil painting of a burnished copper whiskey pot still at Nearest Green Distillery in Shelbyville, Tennessee, accompanying coverage of the S.D.N.Y. indictment and SEC complaint against Uncle Nearest co-founders Fawn and Keith Weaver."
+  },
+  "doj-theodore-woo-hedge-fund-cfo-sentenced": {
+    "refImage": "/paint-refs/doj-theodore-woo-hedge-fund-cfo-sentenced.jpg",
+    "subject": "U.S. District Judge Lewis A. Kaplan, Southern District of New York",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lewis_A._Kaplan_(cropped).jpg",
+    "sourceLicense": "Public Domain",
+    "isPortrait": true,
+    "focalPoint": {
+      "u": 0.53,
+      "v": 0.35
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "gavel-ripple",
+    "toyText": "30 MOS · $3.48M",
+    "toySubtext": "SDNY DOCKET · 26-CR-351",
+    "alt": "Impressionist oil portrait of U.S. District Judge Lewis A. Kaplan of the Southern District of New York, who sentenced former hedge fund officer Theodore P. Woo to 30 months in federal prison."
   },
   "doj-volkswagen-engineers-rivian-insider-trading": {
     "refImage": "/paint-refs/doj-volkswagen-engineers-rivian-insider-trading.jpg",
@@ -1535,6 +1567,22 @@
     "toySubtext": "FRANCE REFERRAL · PMLA",
     "alt": "Impressionist oil study of the red Indo-Saracenic domes of the Madras High Court in Chennai, accompanying coverage of the Enforcement Directorate's ₹12.64 crore provisional attachment of Hotel Le Royale Palace in Karaikal."
   },
+  "india-ed-mehul-choksi-pnb-fugitive-economic-offender": {
+    "refImage": "/paint-refs/india-ed-mehul-choksi-pnb-fugitive-economic-offender.jpg",
+    "subject": "Punjab National Bank Headquarters, New Delhi",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PNB_Head_Office.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.52,
+      "v": 0.62
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "stamp",
+    "toyText": "FEO DECLARED",
+    "toySubtext": "₹2,565 CR ATTACHED · FEOA",
+    "alt": "Impressionist oil painting of Punjab National Bank headquarters in New Delhi, illustrating the Mumbai Special PMLA Court order declaring Mehul Choksi a Fugitive Economic Offender."
+  },
   "india-ed-ozone-urbana-homebuyer-pmla-attachment": {
     "refImage": "/paint-refs/india-ed-ozone-urbana-homebuyer-pmla-attachment.jpg",
     "subject": "Attara Kacheri (High Court of Karnataka), Bengaluru",
@@ -1967,6 +2015,22 @@
     "toySubtext": "CROSS-BORDER TASK FORCE",
     "alt": "Impressionist oil portrait of U.S. Securities and Exchange Commission Chairman Paul S. Atkins, accompanying coverage of the SEC Cross-Border Task Force enforcement sweep targeting 26 individuals and 8 entities."
   },
+  "sec-dismisses-keener-fierro-microcap-dealer-cases": {
+    "refImage": "/paint-refs/sec-dismisses-keener-fierro-microcap-dealer-cases.jpg",
+    "subject": "Federal Hall National Memorial on Wall Street, New York",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Federal_Hall_and_George_Washington_statue_in_New_York_City.JPG",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.43,
+      "v": 0.54
+    },
+    "paletteMood": "banknote-emerald",
+    "toyKind": "redaction",
+    "toyText": "CASES DISMISSED",
+    "toySubtext": "SEC POLICY DISCRETION",
+    "alt": "Impressionist oil painting of Federal Hall National Memorial on Wall Street in New York, illustrating the SEC dismissal of Section 15(b) dealer proceedings against Justin W. Keener and John D. Fierro."
+  },
   "sec-freedom-holding-turlov-phantom-shares": {
     "refImage": "/paint-refs/sec-freedom-holding-turlov-phantom-shares.jpg",
     "subject": "Timur Turlov, founder, C.E.O., and Chairman of Freedom Holding Corp.",
@@ -2366,6 +2430,22 @@
     "toyText": "FAILING TO RECOVER",
     "toySubtext": "OFSI-GATED PAYOUTS · UK",
     "alt": "Impressionist oil study of Threadneedle Street and the Bank of England at night in London, accompanying coverage of UK authorities announcing Bank Sepah International Plc's urgent petition to enter administration."
+  },
+  "uk-cma-13-firms-school-hospital-bid-rigging-cartel": {
+    "refImage": "/paint-refs/uk-cma-13-firms-school-hospital-bid-rigging-cartel.jpg",
+    "subject": "St Mary's Hospital, Paddington, London",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Mary%27s_Hospital.jpg",
+    "sourceLicense": "CC BY-SA 2.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.56,
+      "v": 0.44
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "envelopes",
+    "toyText": "1,100+ TENDERS",
+    "toySubtext": "CMA PROVISIONAL FINDINGS",
+    "alt": "Impressionist oil painting of St Mary's Hospital in Paddington, London, one of the public institutions cited in the UK Competition and Markets Authority provisional bid-rigging findings."
   },
   "uk-cps-ashfield-councillor-zadrozny-sentenced": {
     "refImage": "/paint-refs/uk-cps-ashfield-councillor-zadrozny-sentenced.jpg",

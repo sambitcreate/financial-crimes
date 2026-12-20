@@ -1,0 +1,85 @@
+{
+  "id": "fc-2026-158",
+  "slug": "sec-dismisses-keener-fierro-microcap-dealer-cases",
+  "publish_date": "2026-12-20T06:05:00-05:00",
+  "edition_date": "2026-12-20",
+  "city": "Washington",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. Securities and Exchange Commission (Administrative Proceedings)"
+  },
+  "category": "Securities Regulation & Policy",
+  "agencies": [
+    "SEC"
+  ],
+  "docket_number": "SEC Release Nos. 34-107253 (File No. 3-21966) & 34-107254 (File No. 3-21270)",
+  "legal_stage": "dismissed",
+  "template": "news",
+  "eyebrow": "DISMISSED · SEC DEALER POLICY REVERSAL",
+  "headline": "S.E.C. Quietly Dismisses Industry-Bar Cases Against Two Microcap Lenders After Winning $16.1 Million in Federal Court Judgments",
+  "deck": "In twin Dec. 18 orders, the Commission threw out follow-on Section 15(b) proceedings against Justin W. Keener and John D. Fierro ‘as a policy matter,’ declaring that neither record showed customer accounts or traditional dealer intermediation.",
+  "byline": "By The Markets & Policy Desk",
+  "dateline": "WASHINGTON",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "live_updates": [
+    {
+      "text": "On Dec. 18, the SEC issued twin orders (Release Nos. 34-107254 and 34-107253) dismissing follow-on administrative proceedings against Justin W. Keener and John D. Fierro under Section 15(b) of the Securities Exchange Act.",
+      "ago": "Dec 18"
+    },
+    {
+      "text": "The Commission previously won a $10.24 million judgment against Keener (S.D. Fla., 2022) and a $5.88 million judgment against Fierro and JDF Capital (D.N.J., 2024) for selling billions of convertible-note penny-stock shares without registering as dealers.",
+      "ago": "Dec 18"
+    }
+  ],
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "$16.12M Prior Civil Judgments ($10.24M Keener + $5.88M Fierro)",
+    "fine_usd": null,
+    "fine_display": "Follow-On SEC Industry-Bar Proceedings Dismissed",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "0 Days (Civil / Administrative Only; Sec. 15(b) Bars Dismissed)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 18, 2026, the U.S. Securities and Exchange Commission issued twin one-page orders dismissing long-running follow-on administrative proceedings under Section 15(b) of the Securities Exchange Act of 1934 against microcap convertible-note lenders Justin W. Keener (Release No. 34-107254, File No. 3-21270) and John D. Fierro (Release No. 34-107253, File No. 3-21966). The agency had previously won $16.12 million in combined federal district court civil judgments—$10,241,905 against Keener d/b/a JMJ Financial (S.D. Fla., Dec. 2022) and $5,879,588 against Fierro and JDF Capital, Inc. (D.N.J., May 2024)—over sales of billions of newly issued penny-stock shares converted from issuer debt without dealer registration. In dismissing the administrative bar proceedings 'as an exercise of our discretion, and as a policy matter,' the Commission stated that neither record showed the respondents traded on behalf of others, had customers, held customer assets, or performed traditional dealer intermediation functions.",
+    "street_equivalent": "Winning $16.12 million in federal civil judgments against two convertible-note penny-stock lenders for acting as unregistered securities dealers, then years later dismissing the follow-on industry-bar cases because the agency’s own record showed no traditional customers",
+    "street_sentence": "Both Section 15(b) SEC administrative proceedings dismissed outright on Dec. 18, 2026 as a matter of Commission discretion and policy, with no administrative bars imposed"
+  },
+  "sources": [
+    {
+      "title": "Order Dismissing Proceeding — In the Matter of Justin W. Keener (Release No. 34-107254)",
+      "agency": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/files/litigation/opinions/2026/34-107254.pdf",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Order Dismissing Proceeding — In the Matter of John D. Fierro (Release No. 34-107253)",
+      "agency": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/files/litigation/opinions/2026/34-107253.pdf",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "Litigation Release No. 25598: SEC Wins $10.2 Million Judgment Against Unregistered Penny Stock Dealer (Justin W. Keener)",
+      "agency": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-25598",
+      "date": "2022-12-21"
+    },
+    {
+      "title": "Litigation Release No. 26010: SEC Obtains $5.9 Million Judgment Against Unregistered Penny Stock Dealer (John D. Fierro)",
+      "agency": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26010",
+      "date": "2024-05-23"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "sage",
+    "theme": "newsprint",
+    "caption": "Federal Hall National Memorial on Wall Street in New York. On Dec. 18, the SEC dismissed follow-on Section 15(b) administrative proceedings against microcap convertible-note lenders Justin W. Keener and John D. Fierro as a policy matter.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
