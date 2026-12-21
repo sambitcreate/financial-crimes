@@ -111,6 +111,22 @@
     "toySubtext": "A$101M OWED · 17 FIRMS",
     "alt": "Impressionist oil painting of Melbourne's central business district skyline, illustrating ASIC's two-year corporate management disqualification of director Dan Baxter following the collapse of 17 companies owing over A$101 million to unsecured creditors."
   },
+  "asic-elliss-gillett-microcap-market-manipulation-charges": {
+    "refImage": "/paint-refs/asic-elliss-gillett-microcap-market-manipulation-charges.jpg",
+    "subject": "Brisbane Magistrates’ Court, Queensland, Australia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brisbane_Magistrates_Court.jpg",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.5,
+      "v": 0.44
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "gavel-ripple",
+    "toyText": "2-YR PUMP ALLEGED",
+    "toySubtext": "CHARGED · PENDING TRIAL",
+    "alt": "Impressionist oil painting of Brisbane Magistrates’ Court in Queensland, illustrating the market-manipulation conspiracy charges brought against financial services directors Jody Elliss and Adam Gillett, who remain presumed innocent."
+  },
   "asic-noumi-freedom-foods-rory-macleod-penalty": {
     "refImage": "/paint-refs/asic-noumi-freedom-foods-rory-macleod-penalty.jpg",
     "subject": "Law Courts Building foyer at Queens Square, Sydney",
@@ -142,6 +158,22 @@
     "toyText": "TIME IS UP · 2027",
     "toySubtext": "7 GUIDES · CONSULTATION",
     "alt": "Monochrome oil painting of Martin Place in Sydney, illustrating ASIC's December 2026 consultation on private credit fund governance and valuation disclosures."
+  },
+  "asic-quattro-re-limited-afs-licence-suspension": {
+    "refImage": "/paint-refs/asic-quattro-re-limited-afs-licence-suspension.jpg",
+    "subject": "Auckland CBD commercial skyline viewed across Waitemata Harbour, New Zealand",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Auckland_CBD_skyline_from_Waitemata_Harbour_entrance.jpg",
+    "sourceLicense": "Public Domain",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.47,
+      "v": 0.43
+    },
+    "paletteMood": "banknote-emerald",
+    "toyKind": "stamp",
+    "toyText": "4 YRS NO AUDITS",
+    "toySubtext": "$0 FINE · 0 EXECS CHARGED",
+    "alt": "Impressionist oil painting of the Auckland skyline across Waitemata Harbour, illustrating ASIC’s suspension of AFS licence 299074 held by Quattro RE Limited, responsible entity for the Auckland Real Estate Trust."
   },
   "asic-shane-allan-rose-director-disqualification": {
     "refImage": "/paint-refs/asic-shane-allan-rose-director-disqualification.jpg",
@@ -687,6 +719,22 @@
     "toySubtext": "4 SENTENCED · MINN. COURT",
     "alt": "Impressionist oil portrait of U.S. District Judge Nancy E. Brasel of the District of Minnesota, who sentenced four Feeding Our Future wire-fraud defendants to a combined 143 months in federal prison and $10.24 million in restitution."
   },
+  "doj-gannon-van-dyke-polymarket-classified-conviction": {
+    "refImage": "/paint-refs/doj-gannon-van-dyke-polymarket-classified-conviction.jpg",
+    "subject": "Aerial view of the Pentagon in Arlington, Virginia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Pentagon.jpg",
+    "sourceLicense": "CC BY 2.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.49,
+      "v": 0.51
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "redaction",
+    "toyText": "$409,881 WAGER",
+    "toySubtext": "1 CONVICTED · 4 ACQUITTED",
+    "alt": "Impressionist oil painting of an aerial view of the Pentagon, illustrating the Manhattan federal wire-fraud conviction of U.S. Army soldier Gannon Ken Van Dyke over Polymarket wagers tied to a classified military operation in Venezuela."
+  },
   "doj-giampaolo-guarino-main-street-lending-hamptons": {
     "refImage": "/paint-refs/doj-giampaolo-guarino-main-street-lending-hamptons.jpg",
     "subject": "Federal Reserve Bank of Boston tower at 600 Atlantic Avenue",
@@ -782,6 +830,22 @@
     "toyText": "20 YRS · $148M",
     "toySubtext": "GUILTY PLEA · S.D.N.Y.",
     "alt": "Impressionist oil still life of gold bullion bars on dark slate, accompanying coverage of Jingbin Jiang's 240-month federal prison sentence and $148.18 million restitution order in Manhattan."
+  },
+  "doj-john-afriyie-luxury-watch-probation-officer-conviction": {
+    "refImage": "/paint-refs/doj-john-afriyie-luxury-watch-probation-officer-conviction.jpg",
+    "subject": "Rolex Submariner chronometer watch dial",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rolex_Submariner_300m_Chonometer.jpg",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.49,
+      "v": 0.48
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "coins",
+    "toyText": "$1.2M WATCH SCAM",
+    "toySubtext": "CONVICTED AT TRIAL · SDNY",
+    "alt": "Impressionist oil painting of a Rolex Submariner dial, illustrating the Manhattan federal trial conviction of repeat insider-trading defendant John Afriyie for wire fraud, impersonating a federal officer, and aggravated identity theft."
   },
   "doj-jose-frausto-multitaskr-adu-fraud-indictment": {
     "refImage": "/paint-refs/doj-jose-frausto-multitaskr-adu-fraud-indictment.jpg",
@@ -974,6 +1038,22 @@
     "toyText": "$14M AIR FORCE TAB",
     "toySubtext": "GUILTY PLEA · HONOLULU",
     "alt": "Impressionist oil painting of the Prince Jonah Kuhio Kalanianaole Federal Building and U.S. Courthouse in Honolulu, Hawaii, where defense contractor Robert Manning pleaded guilty to Air Force IT contract bribery and bid rigging."
+  },
+  "doj-sandra-pierce-bacon-15m-cable-car-ponzi-conviction": {
+    "refImage": "/paint-refs/doj-sandra-pierce-bacon-15m-cable-car-ponzi-conviction.jpg",
+    "subject": "Historic Argo Gold Mine and Mill in Idaho Springs, Colorado",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Argo_Tunnel_and_Mill.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.5,
+      "v": 0.44
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "crash-line",
+    "toyText": "$15M ESCROW PONZI",
+    "toySubtext": "12 WIRE FRAUD CONVICTIONS",
+    "alt": "Impressionist oil painting of the historic Argo Gold Mine and Mill in Idaho Springs, Colorado, illustrating the 12-count wire-fraud conviction of Sandra Pierce Bacon in a $15 million advance-fee escrow Ponzi scheme that defrauded the Mighty Argo Cable Car project."
   },
   "doj-sec-shishi-trade-group-deep-learning-ponzi": {
     "refImage": "/paint-refs/doj-sec-shishi-trade-group-deep-learning-ponzi.jpg",

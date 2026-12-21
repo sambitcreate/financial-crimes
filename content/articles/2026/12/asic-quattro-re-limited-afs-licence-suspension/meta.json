@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-162",
+  "slug": "asic-quattro-re-limited-afs-licence-suspension",
+  "publish_date": "2026-12-21T06:06:00-05:00",
+  "edition_date": "2026-12-21",
+  "city": "Sydney",
+  "edition": "apac",
+  "jurisdiction": {
+    "country_iso": "AU",
+    "venue": "Australian Securities and Investments Commission (ASIC)"
+  },
+  "category": "Fund Governance & Audit Compliance",
+  "agencies": [
+    "ASIC"
+  ],
+  "docket_number": "ASIC Media Release 26-322MR / AFS Licence No. 299074",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "FUND GOVERNANCE ORDER · AUSTRALIA",
+  "headline": "ASIC Suspends Quattro RE Limited’s Licence Until June 2027 After Four Straight Years of Missed Audits and Unpaid Levies",
+  "deck": "Australia’s corporate regulator cited “systemic failures, insufficient internal controls and a lack of compliance culture” at the responsible entity for the Auckland Real Estate Trust—imposing a temporary licence suspension with A$0 in monetary penalties and zero individual sanctions.",
+  "byline": "By The Asia-Pacific & Regulatory Desk",
+  "dateline": "SYDNEY",
+  "read_time_min": 3,
+  "layout_slot": "secondary-1",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Not Quantified (4 Consecutive Fiscal Years of Missed Audits & Unpaid Levies)",
+    "fine_usd": 0,
+    "fine_display": "A$0 ($0) Monetary Penalty (AFS Licence Suspended Until June 9, 2027)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Administrative Suspension Order; 0 Officers Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 93,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-21T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 46,
+      "no_admission": 15,
+      "accountability_gap": 32
+    },
+    "rationale": "ASIC cited four consecutive fiscal years (FY2023–FY2026) of missed statutory audit and reporting lodgements for Quattro RE Limited and the Auckland Real Estate Trust plus unpaid industry levies, yet imposed A$0 in monetary penalties, required no admission, charged zero individual officers, and issued a temporary AFS licence suspension through June 9, 2027 that still permits ongoing trust operations."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 21, 2026, the Australian Securities and Investments Commission (ASIC) announced in Media Release 26-322MR that it suspended Australian financial services (AFS) licence No. 299074 held by Quattro RE Limited until June 9, 2027. ASIC found that Quattro’s conduct demonstrated systemic failures, insufficient internal controls, and a lack of compliance culture, evidenced by failing to comply with statutory audit and financial reporting lodgement obligations for both Quattro and the registered managed investment scheme Auckland Real Estate Trust (ARET) for four consecutive financial years ended June 30, 2023 through June 30, 2026, as well as failing to pay its industry funding levies. Although the historical breaches were rectified, ASIC remained concerned about future compliance. No monetary penalty was imposed, no admission of liability was required, and no individuals were charged or banned; Quattro is barred from issuing ARET interests to new investors during the suspension but may continue day-to-day operational, transfer, or wind-up services, and may seek review at the Administrative Review Tribunal.",
+    "street_equivalent": "Skipping mandatory annual audits and financial filings for both your fund-management company and its registered real estate trust for four straight fiscal years—and forgetting to pay the regulator’s own funding levy—before catching up after scrutiny",
+    "street_sentence": "A$0 monetary fine, zero executives sanctioned, and a temporary licence suspension until June 9, 2027 that blocks new investor issuance while allowing continued day-to-day trust operations"
+  },
+  "sources": [
+    {
+      "title": "26-322MR ASIC suspends AFS licence of Quattro RE Limited",
+      "agency": "Australian Securities and Investments Commission (ASIC)",
+      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-322mr-asic-suspends-afs-licence-of-quattro-re-limited",
+      "date": "2026-12-21"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "sage",
+    "theme": "newsprint",
+    "caption": "The commercial skyline of Auckland, New Zealand, viewed across Waitemata Harbour. On Dec. 21, ASIC suspended the AFS licence of Quattro RE Limited—responsible entity for the Auckland Real Estate Trust—until June 9, 2027 over four consecutive fiscal years of missed audit and reporting obligations.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

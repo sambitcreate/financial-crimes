@@ -1,0 +1,59 @@
+{
+  "id": "fc-2026-161",
+  "slug": "doj-sandra-pierce-bacon-15m-cable-car-ponzi-conviction",
+  "publish_date": "2026-12-21T06:04:00-05:00",
+  "edition_date": "2026-12-21",
+  "city": "Denver",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the District of Colorado"
+  },
+  "category": "Escrow Fraud & Ponzi Schemes",
+  "agencies": [
+    "DOJ",
+    "USAO-CO",
+    "FBI"
+  ],
+  "docket_number": "United States v. Sandra Pierce Bacon, 23-cr-00472-RBJ (D. Colo.)",
+  "legal_stage": "convicted",
+  "template": "news",
+  "eyebrow": "PONZI CONVICTION · D. COLO.",
+  "headline": "Virginia Title Executive Convicted on 12 Wire-Fraud Counts in $15 Million Loan-Escrow Ponzi That Hit Colorado’s Mighty Argo Cable Car",
+  "deck": "A Denver federal jury convicted 74-year-old Sandra Pierce Bacon after prosecutors showed she and a co-conspirator drained upfront loan down payments meant to sit safely in title-company escrow, spending client cash on personal expenses and risky investments before recycling new deposits to pay earlier victims.",
+  "byline": "By The Courts & Enforcement Desk",
+  "dateline": "DENVER",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "financials": {
+    "amount_usd": 15000000,
+    "amount_display": "~$15M Stolen From 11 Victims (Incl. Mighty Argo Cable Car)",
+    "fine_usd": null,
+    "fine_display": "Pending Sentencing",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Sentencing (12 Counts of Wire Fraud)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 18, 2026, the U.S. Attorney’s Office for the District of Colorado announced that a federal jury convicted Sandra Pierce Bacon, 74, of Fredericksburg, Virginia, on 12 counts of wire fraud in United States v. Sandra Pierce Bacon (23-cr-00472-RBJ) before Senior U.S. District Judge R. Brooke Jackson. Beginning in May 2019, Bacon and co-conspirator Chrisheena Shante McGee (also known as Christina Marius, of Atlanta, who previously pleaded guilty to one count of conspiracy to commit wire fraud) promised businesses large capital loans if they wired upfront down payments into Bacon’s title company escrow account. Instead of safeguarding the escrow deposits, they spent the funds on operational costs, personal purchases, and risky financial products before pivoting to a Ponzi structure that used new victims’ deposits to repay older ones. In total, they stole approximately $15 million from 11 victims, including the Mighty Argo Cable Car project linking the historic Argo Gold Mill in Idaho Springs to Miner’s Point. Sentencing will be scheduled at a later date.",
+    "street_equivalent": "Operating a title-company escrow account that promises to safeguard business borrowers’ loan down payments, spending $15 million across 11 victims on overhead, personal items, and risky bets, and patching the hole with new borrowers’ deposits",
+    "street_sentence": "Convicted by a federal jury on 12 counts of wire fraud (co-conspirator pleaded guilty to wire-fraud conspiracy); sentencing to be scheduled in Denver federal court"
+  },
+  "sources": [
+    {
+      "title": "Virginia Woman Convicted of Defrauding Multiple Victims of Approximately $15 Million, Including Mighty Argo Cable Car Company",
+      "agency": "U.S. Attorney’s Office, District of Colorado",
+      "url": "https://www.justice.gov/usao-co/pr/virginia-woman-convicted-defrauding-multiple-victims-approximately-15-million-including",
+      "date": "2026-12-18"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The historic Argo Gold Mine and Mill in Idaho Springs, Colorado—site of the Mighty Argo Cable Car project, one of 11 victims defrauded out of roughly $15 million in the advance-fee escrow Ponzi scheme for which Sandra Pierce Bacon was convicted on 12 wire-fraud counts.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-160",
+  "slug": "doj-john-afriyie-luxury-watch-probation-officer-conviction",
+  "publish_date": "2026-12-21T06:02:00-05:00",
+  "edition_date": "2026-12-21",
+  "city": "New York",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of New York"
+  },
+  "category": "Luxury Asset Fraud & Impersonation",
+  "agencies": [
+    "DOJ",
+    "USAO-SDNY"
+  ],
+  "docket_number": "United States v. John Afriyie, 1:26-cr-00453 (S.D.N.Y.)",
+  "legal_stage": "convicted",
+  "template": "news",
+  "eyebrow": "REPEAT OFFENDER VERDICT · S.D.N.Y.",
+  "headline": "Repeat Insider-Trading Convict Found Guilty of $1.2 Million Luxury Watch Fraud — and of Impersonating His Former Probation Officer",
+  "deck": "Following a one-week Manhattan federal trial before Judge Ronnie Abrams, jurors convicted former MSD Capital analyst John Afriyie of wire fraud, impersonating a federal officer, and aggravated identity theft after he lost watch-buyers’ money in personal trading and fabricated probation-officer emails to stall victims.",
+  "byline": "By The Wall Street & Courts Desk",
+  "dateline": "NEW YORK",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 18, the U.S. Attorney’s Office for the Southern District of New York announced that a federal jury convicted John Afriyie on all counts of wire fraud, impersonating a federal officer, and aggravated identity theft after a one-week trial before U.S. District Judge Ronnie Abrams.",
+      "ago": "Dec 18"
+    },
+    {
+      "text": "Prosecutors proved Afriyie defrauded victims—including college acquaintances—out of at least $1.2 million between February 2023 and November 2024 on promises of retail-priced luxury watches, then forged an email screenshot from his former SDNY probation officer to extract further payments. Sentencing is set for April 9, 2027.",
+      "ago": "Dec 18"
+    }
+  ],
+  "financials": {
+    "amount_usd": 1200000,
+    "amount_display": "$1.2M+ Defrauded From Luxury Watch Victims",
+    "fine_usd": null,
+    "fine_display": "Pending Sentencing (April 9, 2027)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Sentencing (Wire Fraud, Federal Impersonation & Aggravated ID Theft)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 18, 2026, the U.S. Attorney’s Office for the Southern District of New York announced that John Afriyie—a repeat securities offender previously convicted in S.D.N.Y. of insider trading—was convicted following a one-week jury trial before U.S. District Judge Ronnie Abrams in United States v. John Afriyie (1:26-cr-00453) of wire fraud, impersonating a federal officer, and aggravated identity theft. Between February 2023 and November 2024, Afriyie defrauded at least five victims, primarily college acquaintances, out of at least $1.2 million by claiming fashion-industry contacts gave him access to sought-after luxury watches at retail prices. Instead of buying timepieces, Afriyie lost victim money in personal trading and covered delays by claiming his former federal probation officer and a federal judge had to review and clear the transactions—even sending a falsified email screenshot purporting to come from his former SDNY probation officer to solicit additional funds. Sentencing is scheduled for April 9, 2027.",
+    "street_equivalent": "Convincing college acquaintances to wire $1.2 million for discounted luxury watches, losing the cash in your own trading account, and forging emails from your own federal probation officer to explain why the watches are stuck in court clearance",
+    "street_sentence": "Convicted at trial of wire fraud, impersonating a federal officer, and aggravated identity theft (which carries a mandatory consecutive two-year term); sentencing set for April 9, 2027"
+  },
+  "sources": [
+    {
+      "title": "Repeat Insider Trading Defendant Convicted At Trial Of Wire Fraud, Impersonating A Federal Officer, And Aggravated Identity Theft",
+      "agency": "U.S. Attorney’s Office, Southern District of New York",
+      "url": "https://www.justice.gov/usao-sdny/pr/repeat-insider-trading-defendant-convicted-trial-wire-fraud-impersonating-federal",
+      "date": "2026-12-18"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "Close-up of a Rolex Submariner chronometer dial. On Dec. 18, a Manhattan federal jury convicted repeat insider-trading defendant John Afriyie of wire fraud, impersonating a federal officer, and aggravated identity theft over a $1.2 million luxury-watch scheme.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

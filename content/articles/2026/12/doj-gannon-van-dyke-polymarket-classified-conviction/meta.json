@@ -1,0 +1,65 @@
+{
+  "id": "fc-2026-159",
+  "slug": "doj-gannon-van-dyke-polymarket-classified-conviction",
+  "publish_date": "2026-12-21T06:00:00-05:00",
+  "edition_date": "2026-12-21",
+  "city": "New York",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of New York"
+  },
+  "category": "Prediction Markets & Classified Insider Trading",
+  "agencies": [
+    "DOJ",
+    "USAO-SDNY",
+    "FBI"
+  ],
+  "docket_number": "United States v. Gannon Ken Van Dyke, 1:26-cr-00156-MMG (S.D.N.Y.)",
+  "legal_stage": "convicted",
+  "template": "news",
+  "eyebrow": "PREDICTION MARKET VERDICT · S.D.N.Y.",
+  "headline": "U.S. Army Soldier Convicted of Wire Fraud After Turning Classified Venezuela Raid Intel Into $409,881 on Polymarket",
+  "deck": "A Manhattan federal jury convicted Special Forces Master Sergeant Gannon Ken Van Dyke on one count of wire fraud after prosecutors showed he wagered roughly $33,034 on Polymarket contracts tied to “Operation Absolute Resolve” — while acquitting him on four Commodity Exchange Act and money-laundering counts.",
+  "byline": "By The National Security & Markets Desk",
+  "dateline": "NEW YORK",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "financials": {
+    "amount_usd": 409881,
+    "amount_display": "$409,881 Alleged Polymarket Profit (From ~$33,034 in Wagers)",
+    "fine_usd": null,
+    "fine_display": "Pending Sentencing (June 25, 2027)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Sentencing (Up to 20 Years Statutory Max on Wire Fraud)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 18, 2026, a federal jury in the Southern District of New York convicted U.S. Army Special Forces Master Sergeant Gannon Ken Van Dyke, 38, of Fayetteville, North Carolina, on one count of wire fraud in United States v. Gannon Ken Van Dyke (1:26-cr-00156-MMG) before U.S. District Judge Margaret M. Garnett, while acquitting him on four additional counts (three Commodity Exchange Act counts and one unlawful monetary transaction count). According to the Justice Department’s April 23, 2026 indictment and trial evidence, Van Dyke participated in planning and executing “Operation Absolute Resolve” — the predawn Jan. 3, 2026 U.S. military operation that captured Venezuelan President Nicolás Maduro — and placed roughly 13 “YES” wagers totaling approximately $33,034 on Polymarket between Dec. 27, 2025, and early January 2026, netting approximately $409,881 in profits before requesting deletion of his account on Jan. 6, 2026. Sentencing is scheduled for June 25, 2027.",
+    "street_equivalent": "Helping plan a classified predawn military operation to capture a foreign head of state, wagering $33,034 on a public prediction market that the raid will happen by Jan. 31, cashing out $409,881 the same day, and asking the platform to delete your account three days later",
+    "street_sentence": "Convicted by a federal jury on one count of wire fraud carrying up to 20 years in federal prison (acquitted on four other counts); sentencing set for June 25, 2027"
+  },
+  "sources": [
+    {
+      "title": "Statement of Deputy U.S. Attorney Sean S. Buckley on the Conviction of Gannon Ken Van Dyke",
+      "agency": "U.S. Attorney’s Office, Southern District of New York",
+      "url": "https://www.justice.gov/usao-sdny/pr/statement-deputy-us-attorney-sean-s-buckley-conviction-gannon-ken-van-dyke",
+      "date": "2026-12-18"
+    },
+    {
+      "title": "U.S. Soldier Charged With Using Classified Information To Profit From Prediction Market Bets",
+      "agency": "U.S. Department of Justice, Office of Public Affairs",
+      "url": "https://www.justice.gov/opa/pr/us-soldier-charged-using-classified-information-profit-prediction-market-bets",
+      "date": "2026-04-23"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Aerial view of the Pentagon in Arlington, Virginia. On Dec. 18, a Manhattan federal jury convicted U.S. Army soldier Gannon Ken Van Dyke on one count of wire fraud over Polymarket bets placed with classified knowledge of a January 2026 U.S. military operation in Venezuela, while acquitting him on four other counts.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "fc-2026-163",
+  "slug": "asic-elliss-gillett-microcap-market-manipulation-charges",
+  "publish_date": "2026-12-21T06:08:00-05:00",
+  "edition_date": "2026-12-21",
+  "city": "Brisbane",
+  "edition": "apac",
+  "jurisdiction": {
+    "country_iso": "AU",
+    "venue": "Brisbane Magistrates’ Court (Queensland)"
+  },
+  "category": "Market Manipulation & Financial Advice",
+  "agencies": [
+    "ASIC",
+    "CDPP",
+    "AFP"
+  ],
+  "docket_number": "ASIC Media Release 26-321MR / Superfast AM Pty Ltd (AFSL 283043)",
+  "legal_stage": "indicted",
+  "template": "news",
+  "eyebrow": "MARKET MANIPULATION CHARGES · AUSTRALIA",
+  "headline": "Australian Financial Services Directors Jody Elliss and Adam Gillett Charged Over Alleged Two-Year Micro-Cap Market Manipulation Conspiracy",
+  "deck": "Following joint ASIC and Australian Federal Police raids in Queensland and Tasmania, the pair tied to defunct licensee Superfast AM Pty Ltd appeared in Brisbane Magistrates’ Court on charges carrying up to 15 years’ imprisonment; both remain presumed innocent.",
+  "byline": "By The Asia-Pacific & Regulatory Desk",
+  "dateline": "BRISBANE",
+  "read_time_min": 3,
+  "layout_slot": "secondary-2",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Not Quantified (Two Micro-Cap Issuers Over Two-Year Period)",
+    "fine_usd": null,
+    "fine_display": "Pending Committal Mention (March 5, 2027)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial (Up to 15 Years Statutory Maximum)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 18, 2026, the Australian Securities and Investments Commission (ASIC) announced in Media Release 26-321MR that financial services directors Jody Elliss and Adam Gillett appeared in the Brisbane Magistrates’ Court charged with conspiring to commit market manipulation under sections 1041A and 1311(1) of the Corporations Act and section 11.5(1) of the Criminal Code (Cth). Prosecutors allege the pair orchestrated a two-year scheme to artificially inflate the share prices of two micro-cap companies. Elliss was formerly a director of Superfast AM Pty Ltd (AFS Licence 283043, cancelled by ASIC in February 2026), while Gillett allegedly controlled Superfast and its corporate authorised representatives, Apex Financial Planning Pty Ltd and Echelon Financial Pty Ltd. Following April 2024 search warrants executed by ASIC and the Australian Federal Police in Queensland and Tasmania, the Office of the Director of Public Prosecutions took carriage of the prosecution. The charge carries a maximum penalty of 15 years’ imprisonment; the matter was adjourned for a further committal mention on March 5, 2027, and both defendants remain presumed innocent.",
+    "street_equivalent": "Allegedly coordinating a two-year scheme through a licensed financial-advice network to artificially push up the share prices of two thinly traded micro-cap stocks",
+    "street_sentence": "Charged with conspiracy to commit market manipulation carrying a statutory maximum of 15 years’ imprisonment; adjourned to March 5, 2027, with both defendants presumed innocent"
+  },
+  "sources": [
+    {
+      "title": "26-321MR Financial services directors Jody Elliss and Adam Gillett charged over two year market manipulation conspiracy",
+      "agency": "Australian Securities and Investments Commission (ASIC)",
+      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-321mr-financial-services-directors-jody-elliss-and-adam-gillett-charged-over-two-year-market-manipulation-conspiracy",
+      "date": "2026-12-18"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "Brisbane Magistrates’ Court in Queensland, Australia, where financial services directors Jody Elliss and Adam Gillett appeared on Dec. 18 on charges alleging a two-year micro-cap market manipulation conspiracy. Both men are presumed innocent pending trial.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
