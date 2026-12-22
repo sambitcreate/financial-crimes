@@ -1,34 +1,39 @@
 {
-  "edition_date": "2026-12-21",
-  "volume": "Vol. I, No. 30",
-  "display_date": "Monday, December 21, 2026",
+  "edition_date": "2026-12-22",
+  "volume": "Vol. I, No. 31",
+  "display_date": "Tuesday, December 22, 2026",
   "tagline": "All the Crimes Fit to Fine.",
-  "published_at": "2026-12-21T06:10:00-05:00",
+  "published_at": "2026-12-22T06:10:00-05:00",
   "slots": {
-    "lead_hero": "doj-gannon-van-dyke-polymarket-classified-conviction",
-    "lead_live": "doj-john-afriyie-luxury-watch-probation-officer-conviction",
-    "lead_right": "doj-sandra-pierce-bacon-15m-cable-car-ponzi-conviction",
+    "lead_hero": "doj-global-wound-care-525m-medicare-fca-settlement",
+    "lead_live": "doj-philips-respironics-335m-recalled-cpap-dpa",
+    "lead_right": "sec-finra-broad-street-srn-advisors-68m-etf-kickbacks",
     "lead_grid": [
-      "uk-cma-13-firms-school-hospital-bid-rigging-cartel",
-      "doj-theodore-woo-hedge-fund-cfo-sentenced",
-      "india-ed-mehul-choksi-pnb-fugitive-economic-offender",
-      "doj-el-bey-glasgow-21m-trust-tax-refund-indictment"
+      "doj-gannon-van-dyke-polymarket-classified-conviction",
+      "doj-john-afriyie-luxury-watch-probation-officer-conviction",
+      "doj-sandra-pierce-bacon-15m-cable-car-ponzi-conviction",
+      "uk-cma-13-firms-school-hospital-bid-rigging-cartel"
     ],
-    "secondary_1": "asic-quattro-re-limited-afs-licence-suspension",
-    "secondary_2": "asic-elliss-gillett-microcap-market-manipulation-charges",
+    "secondary_1": "asic-gfa-capital-markets-afs-licence-cancelled",
+    "secondary_2": "asic-quattro-re-limited-afs-licence-suspension",
     "rail_feature": "sebi-jane-street-mumbai-options-manipulation",
     "rail_mini": [
+      "doj-theodore-woo-hedge-fund-cfo-sentenced",
+      "india-ed-mehul-choksi-pnb-fugitive-economic-offender",
+      "doj-el-bey-glasgow-21m-trust-tax-refund-indictment",
+      "asic-elliss-gillett-microcap-market-manipulation-charges"
+    ],
+    "rail_opinion": [
+      "fincen-aml-sanctions-whistleblower-bounty-final-rule",
+      "fca-abandons-motor-finance-compensation-scheme",
+      "asic-private-credit-200b-governance-consultation"
+    ],
+    "ledger": [
       "sec-dismisses-keener-fierro-microcap-dealer-cases",
       "nyag-att-59m-dual-data-breach-settlement",
       "fca-equifax-uk-credit-data-motor-finance-fine",
-      "sec-obagi-castle-mentas-spac-revenue-inflation"
-    ],
-    "rail_opinion": [
-      "fca-abandons-motor-finance-compensation-scheme",
-      "asic-private-credit-200b-governance-consultation",
-      "sec-off-channel-communications-safe-harbor-proposal"
-    ],
-    "ledger": [
+      "sec-obagi-castle-mentas-spac-revenue-inflation",
+      "sec-off-channel-communications-safe-harbor-proposal",
       "eppo-spain-150-shell-companies-vat-fraud-raids",
       "doj-amadou-kane-diallo-senegal-fcpa-lakers-helicopter",
       "doj-block-cash-app-964m-aml-dpa",
@@ -177,22 +182,27 @@
     ]
   },
   "article_slugs": [
+    "doj-global-wound-care-525m-medicare-fca-settlement",
+    "doj-philips-respironics-335m-recalled-cpap-dpa",
+    "sec-finra-broad-street-srn-advisors-68m-etf-kickbacks",
     "doj-gannon-van-dyke-polymarket-classified-conviction",
     "doj-john-afriyie-luxury-watch-probation-officer-conviction",
     "doj-sandra-pierce-bacon-15m-cable-car-ponzi-conviction",
     "uk-cma-13-firms-school-hospital-bid-rigging-cartel",
+    "asic-gfa-capital-markets-afs-licence-cancelled",
+    "asic-quattro-re-limited-afs-licence-suspension",
+    "sebi-jane-street-mumbai-options-manipulation",
     "doj-theodore-woo-hedge-fund-cfo-sentenced",
     "india-ed-mehul-choksi-pnb-fugitive-economic-offender",
     "doj-el-bey-glasgow-21m-trust-tax-refund-indictment",
-    "asic-quattro-re-limited-afs-licence-suspension",
     "asic-elliss-gillett-microcap-market-manipulation-charges",
-    "sebi-jane-street-mumbai-options-manipulation",
+    "fincen-aml-sanctions-whistleblower-bounty-final-rule",
+    "fca-abandons-motor-finance-compensation-scheme",
+    "asic-private-credit-200b-governance-consultation",
     "sec-dismisses-keener-fierro-microcap-dealer-cases",
     "nyag-att-59m-dual-data-breach-settlement",
     "fca-equifax-uk-credit-data-motor-finance-fine",
     "sec-obagi-castle-mentas-spac-revenue-inflation",
-    "fca-abandons-motor-finance-compensation-scheme",
-    "asic-private-credit-200b-governance-consultation",
     "sec-off-channel-communications-safe-harbor-proposal",
     "eppo-spain-150-shell-companies-vat-fraud-raids",
     "doj-amadou-kane-diallo-senegal-fcpa-lakers-helicopter",

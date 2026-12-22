@@ -1,0 +1,74 @@
+{
+  "id": "fc-2026-164",
+  "slug": "doj-global-wound-care-525m-medicare-fca-settlement",
+  "publish_date": "2026-12-22T06:00:00-05:00",
+  "edition_date": "2026-12-22",
+  "city": "Los Angeles",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. Bankruptcy Court for the Southern District of Texas / Eastern District of California"
+  },
+  "category": "Healthcare & Medicare Fraud",
+  "agencies": [
+    "DOJ",
+    "USAO-EDCA",
+    "HHS-OIG",
+    "CMS",
+    "VA-OIG",
+    "FBI",
+    "DCIS"
+  ],
+  "docket_number": "DOJ Press Release 26-1519 (Chapter 11 Settlement Approved, S.D. Tex.)",
+  "legal_stage": "settlement",
+  "template": "news",
+  "eyebrow": "RECORD WOUND CARE SETTLEMENT · MEDICARE",
+  "headline": "Global Wound Care Admits Enrollment Lies and Clinician Kickbacks in $525M Settlement — and Accepts 50-Year Medicare Ban for a Defunct Shell",
+  "deck": "In the largest False Claims Act settlement against a wound care provider and the first resolving Medicare enrollment fraud, the Los Angeles mobile practice admitted hiding a bank-fraud-felon owner, paying $25–$100 graft kickbacks, and billing unsupervised care — after entering Chapter 11 in 2024 and ceasing operations in 2025.",
+  "byline": "By The Healthcare & Enforcement Desk",
+  "dateline": "LOS ANGELES",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Not Quantified (~$316M in Medicare Payments Halted by CMS in 2024)",
+    "fine_usd": 525000000,
+    "fine_display": "$525M Civil FCA Settlement (Bankrupt Estate; 50-Year Federal Program Exclusion)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Civil Bankruptcy Settlement; 0 Individuals Charged in Resolution)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 50,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-22T06:06:00-05:00",
+    "components": {
+      "fine_ratio": 15,
+      "no_admission": 0,
+      "accountability_gap": 35
+    },
+    "rationale": "Global Wound Care explicitly admitted enrollment fraud, graft kickbacks, and false supervision claims in a record $525M civil settlement exceeding the $316M CMS halted in 2024, yet zero individuals were charged and the 50-year Medicare exclusion binds a bankrupt practice that ceased operating in 2025."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 21, 2026, the Department of Justice announced that Los Angeles-based mobile wound care practice Global Wound Care Medical Group, P.C. (GWC) agreed to a $525 million civil settlement approved by the U.S. Bankruptcy Court for the Southern District of Texas to resolve False Claims Act allegations — the largest FCA settlement against a wound care provider and the first resolving Medicare enrollment fraud. In the settlement, GWC admitted that after CMS revoked its predecessor's Medicare enrollment in 2023 (following 2019 forms that hid an owner's identity and felony bank fraud conviction), the two owners formed GWC using many of the same offices, patients, and logo while omitting their ownership, management services company, prior felony, and revocations; that from June 2021 to Nov. 2023 GWC paid $25–$100 per-graft kickbacks to independent-contractor clinicians; and that from Jan. 2019 to April 2024 it billed non-physician services at higher physician rates under 'incident to' rules without physician supervision. CMS halted ~$316 million in payments in 2024; GWC filed Chapter 11 in 2024, ceased all operations in 2025, and accepted a 50-year HHS-OIG exclusion. No individuals were charged in the civil resolution.",
+    "street_equivalent": "Getting barred from Medicare after hiding a bank-fraud-felon owner, reopening under a fresh corporate shell in the same offices with the same logo, paying $25–$100 per skin graft in kickbacks, billing phantom physician supervision for five years, declaring bankruptcy, shutting down, and accepting a 50-year program ban",
+    "street_sentence": "$525M civil claim approved in Chapter 11 bankruptcy against a defunct corporate shell, 50-year exclusion of the closed practice, and zero individuals charged in the resolution"
+  },
+  "sources": [
+    {
+      "title": "Global Wound Care Medical Group Enters $525M Settlement to Resolve False Claims Act Allegations (Press Release 26-1519)",
+      "agency": "U.S. Department of Justice, Office of Public Affairs",
+      "url": "https://www.justice.gov/opa/pr/global-wound-care-medical-group-enters-525m-settlement-resolve-false-claims-act-allegations",
+      "date": "2026-12-21"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "Official portrait of Dr. Mehmet Oz, Administrator of the Centers for Medicare & Medicaid Services (CMS), who hailed the Justice Department’s Dec. 21 announcement of a $525 million False Claims Act settlement and 50-year federal program exclusion with bankrupt mobile practice Global Wound Care Medical Group.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

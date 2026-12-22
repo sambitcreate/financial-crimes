@@ -1,0 +1,70 @@
+{
+  "id": "fc-2026-166",
+  "slug": "sec-finra-broad-street-srn-advisors-68m-etf-kickbacks",
+  "publish_date": "2026-12-22T06:04:00-05:00",
+  "edition_date": "2026-12-22",
+  "city": "Newark",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the District of New Jersey / FINRA Enforcement"
+  },
+  "category": "Asset Management & ETF Kickbacks",
+  "agencies": [
+    "SEC",
+    "FINRA"
+  ],
+  "docket_number": "SEC v. David Farber et al., No. 2:26-cv-16177 (D.N.J.) / SEC LR-26727 / PR 2026-137",
+  "legal_stage": "civil_complaint",
+  "template": "news",
+  "eyebrow": "ETF KICKBACK CHARGES · S.E.C. & FINRA",
+  "headline": "S.E.C. Alleges $68M Siren ETF Mark-Up Scheme Paid in Casino Chips and Crypto as FINRA Expels Broad Street Capital Markets",
+  "deck": "Federal regulators sued Broad Street Capital Markets, SRN Advisors, and four principals over alleged hidden brokerage mark-ups — including trades marked up over 97% — while FINRA expelled the broker and barred three individuals who settled without admitting or denying findings.",
+  "byline": "By The Wall Street & Markets Desk",
+  "dateline": "NEWARK, N.J.",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "financials": {
+    "amount_usd": 68000000,
+    "amount_display": "$68M+ Alleged Undisclosed ETF Mark-Ups & Mark-Downs (2020–2026)",
+    "fine_usd": null,
+    "fine_display": "Pending Federal Civil Suit (FINRA Expulsion & 3 Industry Bars Entered)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Civil & Regulatory Enforcement Only (Pending Litigation)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 21, 2026, the SEC filed a civil fraud complaint in the District of New Jersey (No. 2:26-cv-16177; LR-26727; Press Release 2026-137) against Holmdel, New Jersey-based Broad Street Capital Markets LLC, founder and CEO Andrew Adderly, head trader David Farber, Huntingdon Valley, Pennsylvania-based SRN Advisors LLC, and SRN co-founders Michael Blaszczyk and Scott Freeze. The SEC alleges that between 2020 and 2026 the defendants arranged for SRN to acquire management rights to three Siren ETFs (BLCN, LEAD, and DFND), routed most equity trades to Broad Street, charged more than $68 million in excessive undisclosed mark-ups and mark-downs, and camouflaged kickbacks using casino chips, cryptocurrency, sports memorabilia, sports tickets, and pass-through companies. The same day, FINRA expelled Broad Street and barred Adderly, Farber, and Blaszczyk — who settled without admitting or denying FINRA's findings of over $60 million in unfair BLCN mark-ups (including a foreign trade marked up over 97%), $610,000 routed through Blaszczyk's donut shop, $508,000+ paid via no-show reps, and backdated compliance records — while filing a separate pending complaint against Freeze.",
+    "street_equivalent": "Allegedly buying management rights to three passive exchange-traded funds with $610,000 routed through a donut shop, charging up to 97% hidden mark-ups on fund trades while investors' returns lag their benchmark by $9,000 on every $10,000, and paying kickbacks in casino chips and sports tickets",
+    "street_sentence": "Pending SEC civil lawsuit seeking injunctions, disgorgement, and penalties; Broad Street expelled by FINRA and three principals barred without admitting or denying FINRA findings"
+  },
+  "sources": [
+    {
+      "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme (Press Release 2026-137)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Litigation Release No. 26727: David Farber, Andrew Adderly, Michael Blaszczyk, Scott Freeze, Broad Street Capital Markets, LLC, and SRN Advisors, LLC",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26727",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "FINRA Expels Broad Street Capital Markets, Bars Three Individuals Including CEO",
+      "agency": "Financial Industry Regulatory Authority (FINRA)",
+      "url": "https://www.finra.org/media-center/newsreleases/2026/finra-expels-broad-street-capital-markets-bars-three-individuals",
+      "date": "2026-12-21"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "Stacks of casino poker chips. On Dec. 21, the S.E.C. alleged that Broad Street Capital Markets and SRN Advisors siphoned over $68 million in hidden brokerage mark-ups from three Siren ETFs and camouflaged kickbacks using casino chips, cryptocurrency, sports memorabilia, and pass-through companies; FINRA simultaneously expelled Broad Street.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

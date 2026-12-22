@@ -1,0 +1,74 @@
+{
+  "id": "fc-2026-167",
+  "slug": "asic-gfa-capital-markets-afs-licence-cancelled",
+  "publish_date": "2026-12-22T06:06:00-05:00",
+  "edition_date": "2026-12-22",
+  "city": "Sydney",
+  "edition": "apac",
+  "jurisdiction": {
+    "country_iso": "AU",
+    "venue": "Australian Securities and Investments Commission (ASIC)"
+  },
+  "category": "Derivatives & Client Money Compliance",
+  "agencies": [
+    "ASIC"
+  ],
+  "docket_number": "ASIC Media Release 26-323MR / AFS Licence No. 398104",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "CFD LICENCE CANCELLATION · AUSTRALIA",
+  "headline": "ASIC Cancels CFD Issuer GFA Capital Markets’ Licence After Five-Month Remediation Window Fails to Fix Client-Money Lapses",
+  "deck": "Following an earlier suspension for mixing client and non-client funds and breaching derivative reporting rules, Australia’s corporate regulator revoked AFS Licence 398104 effective Dec. 16 — with A$0 in monetary penalties and zero individual officer bans.",
+  "byline": "By The Asia-Pacific & Regulatory Desk",
+  "dateline": "SYDNEY",
+  "read_time_min": 3,
+  "layout_slot": "secondary-1",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Not Quantified (Client-Money Commingling & Derivative Reporting Breaches)",
+    "fine_usd": 0,
+    "fine_display": "A$0 ($0) Monetary Penalty (AFS Licence 398104 Cancelled Effective Dec. 16)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Administrative Cancellation Order; 0 Officers Sanctioned)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 90,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-22T06:06:00-05:00",
+    "components": {
+      "fine_ratio": 45,
+      "no_admission": 15,
+      "accountability_gap": 30
+    },
+    "rationale": "ASIC permanently cancelled GFA Capital Markets' AFS licence after five months of failed remediation over commingled client money and derivative reporting breaches, but imposed A$0 in monetary penalties, required no admission, and sanctioned zero individual officers."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 21, 2026, the Australian Securities and Investments Commission (ASIC) announced in Media Release 26-323MR that it cancelled Australian financial services (AFS) licence No. 398104 held by contracts for difference (CFD) issuer GFA Capital Markets Ltd (GFA), effective Dec. 16, 2026. ASIC had previously suspended GFA's licence for five months on July 23, 2026 (26-183MR) after an industry-wide review of 52 licensed CFD issuers found GFA failed to properly segregate client money into designated accounts, mixed non-client money with client money, breached the ASIC Derivative Transaction Rules (Reporting) 2024, and lacked adequate systems, financial resources, technology, and staffing. Although GFA took steps during its five-month suspension, ASIC concluded those measures did not adequately resolve its concerns and that GFA remained likely to breach its general licensee obligations. No monetary fine was imposed, no admission of liability was required, zero individual officers were banned or charged, and GFA retains the right to seek review before the Administrative Review Tribunal.",
+    "street_equivalent": "Commingling retail derivative clients' funds with non-client money, breaching statutory derivative reporting rules, receiving a five-month timeout to fix compliance systems, falling short of basic staffing and resource standards, and losing your corporate licence with A$0 in fines",
+    "street_sentence": "Permanent administrative cancellation of AFS Licence 398104 (appealable to the Administrative Review Tribunal), A$0 monetary penalty, and zero individual director sanctions"
+  },
+  "sources": [
+    {
+      "title": "26-323MR ASIC cancels AFS licence of CFD issuer GFA Capital Markets Ltd",
+      "agency": "Australian Securities and Investments Commission (ASIC)",
+      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-323mr-asic-cancels-afs-licence-of-cfd-issuer-gfa-capital-markets-ltd",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "26-183MR ASIC suspends AFS licence of CFD issuer GFA Capital Markets",
+      "agency": "Australian Securities and Investments Commission (ASIC)",
+      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-183mr-asic-suspends-afs-licence-of-cfd-issuer-gfa-capital-markets",
+      "date": "2026-07-23"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "sage",
+    "theme": "newsprint",
+    "caption": "The Barangaroo financial towers along Sydney Harbour. On Dec. 21, ASIC announced the cancellation of AFS Licence 398104 held by CFD issuer GFA Capital Markets Ltd after five months of remediation failed to resolve client-money and compliance deficiencies.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

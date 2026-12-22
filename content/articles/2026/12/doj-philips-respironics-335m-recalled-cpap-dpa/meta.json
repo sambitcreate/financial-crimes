@@ -1,0 +1,79 @@
+{
+  "id": "fc-2026-165",
+  "slug": "doj-philips-respironics-335m-recalled-cpap-dpa",
+  "publish_date": "2026-12-22T06:02:00-05:00",
+  "edition_date": "2026-12-22",
+  "city": "Philadelphia",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Eastern District of Pennsylvania"
+  },
+  "category": "Corporate Safety & Healthcare Fraud",
+  "agencies": [
+    "DOJ",
+    "USAO-EDPA",
+    "FDA-OCI",
+    "HHS-OIG",
+    "VA-OIG",
+    "DCIS"
+  ],
+  "docket_number": "United States ex rel. Elzayat v. Koninklijke Philips N.V. et al., No. 2:21-cv-2987 (E.D. Pa.) / DOJ PR 26-1525",
+  "legal_stage": "dpa",
+  "template": "news",
+  "eyebrow": "DEFERRED PROSECUTION · E.D. PA.",
+  "headline": "Philips Respironics Admits Shipping Degrading CPAP Devices for $82M in Profit, Pays $335M to Defer Misdemeanor Charge",
+  "deck": "Under a two-year deferred prosecution agreement and parallel False Claims Act settlement, Philips RS North America LLC will pay a $75.05M criminal penalty and $260M in civil recoveries after failing to promptly address degrading airpath foam — with zero executives charged.",
+  "byline": "By The Corporate & Regulatory Desk",
+  "dateline": "PHILADELPHIA",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "DOJ files misdemeanor FDCA information in E.D. Pa. deferred for two years alongside $75.05M criminal penalty and $260M civil False Claims Act settlement.",
+      "ago": "1d ago"
+    }
+  ],
+  "financials": {
+    "amount_usd": 82000000,
+    "amount_display": "$82M+ Gross Profit Earned After Learning of Degrading Foam Risk",
+    "fine_usd": 335053945,
+    "fine_display": "$335.05M ($75.05M Criminal DPA Penalty + $260M Civil FCA Settlement)",
+    "fine_ratio_pct": 408.6,
+    "prison_months": 0,
+    "prison_display": "0 Days (2-Year Corporate Misdemeanor DPA; 0 Executives Charged)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 41,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-22T06:06:00-05:00",
+    "components": {
+      "fine_ratio": 6,
+      "no_admission": 0,
+      "accountability_gap": 35
+    },
+    "rationale": "Philips Respironics admitted its Statement of Facts and will pay $335.05M combined (408.6% of its $82M+ post-warning gross profit), yet its standalone $75.05M criminal penalty sits below that profit, prosecution is deferred via a two-year misdemeanor DPA, and zero executives were charged."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 21, 2026, the Department of Justice announced that Philips RS North America LLC (Philips Respironics) agreed to pay $335,053,945 to resolve criminal and civil investigations into its manufacture and sale of CPAP, BiPAP, and ventilator devices containing degrading polyester-based polyurethane (PE-PUR) sound-abatement foam that were recalled on June 14, 2021. Under a two-year Deferred Prosecution Agreement filed in the Eastern District of Pennsylvania resolving a criminal misdemeanor information under the Federal Food, Drug, and Cosmetic Act, Philips Respironics admitted and accepted responsibility for failing to timely investigate foam-degradation complaints received no later than November 2019, continuing to ship devices through April 2021, and earning more than $82 million in gross profit after learning of potential patient health risks; it will pay a $75,053,945 criminal penalty. Separately, it will pay $260 million ($227,026,540 federal and $32,973,460 state Medicaid) to resolve civil False Claims Act allegations—including qui tam claims filed by former Medical Director Dr. Hisham Elzayat—without admitting civil liability beyond the DPA facts. DOJ credited cooperation and ~$1.71 billion in private recall settlements; zero individuals were charged.",
+    "street_equivalent": "Receiving an internal biosafety engineer's warning in November 2019 that sound-dampening foam inside breathing machines can degrade into patients' airways, continuing to ship the machines through April 2021 for more than $82 million in gross profit before recalling them, and billing Medicare, Medicaid, TRICARE, and the VA along the way",
+    "street_sentence": "$75.05M criminal penalty under a two-year misdemeanor DPA plus $260M civil False Claims Act settlement, cooperation credit for prior private recall payouts, and zero individual prosecutions"
+  },
+  "sources": [
+    {
+      "title": "Philips Respironics Charged with Violating Federal Food, Drug, and Cosmetic Act and Will Pay $335M for Selling Recalled Devices (Press Release 26-1525)",
+      "agency": "U.S. Department of Justice, Office of Public Affairs",
+      "url": "https://www.justice.gov/opa/pr/philips-respironics-charged-violating-federal-food-drug-and-cosmetic-act-and-will-pay-335m",
+      "date": "2026-12-21"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Philips corporate headquarters at Prinses Irenestraat 59 in Amsterdam. On Dec. 21, subsidiary Philips RS North America LLC agreed to pay $335.05 million—including a $75.05 million criminal penalty under a two-year misdemeanor deferred prosecution agreement—over recalled CPAP, BiPAP, and ventilator devices.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

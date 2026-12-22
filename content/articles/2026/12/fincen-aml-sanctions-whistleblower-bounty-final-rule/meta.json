@@ -1,0 +1,72 @@
+{
+  "id": "fc-2026-168",
+  "slug": "fincen-aml-sanctions-whistleblower-bounty-final-rule",
+  "publish_date": "2026-12-22T06:08:00-05:00",
+  "edition_date": "2026-12-22",
+  "city": "Washington",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. Department of the Treasury / Financial Crimes Enforcement Network (FinCEN)"
+  },
+  "category": "Opinion",
+  "agencies": [
+    "Treasury",
+    "FinCEN",
+    "OFAC",
+    "DOJ"
+  ],
+  "docket_number": "Treasury Press Release SB0719 / 31 U.S.C. § 5323 Final Rule (Dec. 21, 2026)",
+  "legal_stage": "interim_order",
+  "template": "opinion",
+  "eyebrow": "OPINION",
+  "headline": "Treasury Finally Offers 10% to 30% Whistleblower Bounties on Dirty Money — Six Years Late, and Paid Out Starting June 2027",
+  "deck": "FinCEN’s Dec. 21 final rule operationalizes cash awards for Bank Secrecy Act and sanctions tips, outsourcing detection to insiders with a stake in enforcement penalties that corporate boards rarely seem eager to incur voluntarily.",
+  "byline": "By The Editorial Board",
+  "dateline": "WASHINGTON",
+  "read_time_min": 4,
+  "layout_slot": "rail-opinion",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "10%–30% Whistleblower Awards on Collected Penalties Exceeding $1M",
+    "fine_usd": null,
+    "fine_display": "$0 (Final Rulemaking Under 31 U.S.C. § 5323; Payouts Targeted June 2027)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "None (Federal Regulatory Rulemaking)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 21, 2026, the U.S. Department of the Treasury and its Financial Crimes Enforcement Network (FinCEN) issued a final rule (Press Release SB0719) operationalizing the anti-money-laundering and sanctions whistleblower award program under 31 U.S.C. § 5323. Effective 30 days after Federal Register publication, the rule establishes submission, confidentiality, anti-retaliation, and adjudication procedures enabling FinCEN to award whistleblowers 10% to 30% of collected monetary penalties exceeding $1 million in successful Treasury or DOJ enforcement actions involving the Bank Secrecy Act, IEEPA, the Trading With the Enemy Act, or the Kingpin Act. FinCEN expects to begin issuing payouts in June 2027.",
+    "street_equivalent": "Realizing that banks fined less than 1% of annual earnings rarely self-report their most lucrative laundering corridors, and finally offering insiders 10% to 30% of the government's fine six years after Congress authorized the bounty",
+    "street_sentence": "No penalties attached; final rule takes effect 30 days after Federal Register publication with first cash payouts expected in June 2027"
+  },
+  "sources": [
+    {
+      "title": "Treasury Takes Final Step to Begin Whistleblower Awards (Press Release SB0719)",
+      "agency": "U.S. Department of the Treasury",
+      "url": "https://home.treasury.gov/news/press-releases/sb0719",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "Treasury Press Release: Treasury Takes Final Step to Begin Whistleblower Awards",
+      "agency": "Financial Crimes Enforcement Network (FinCEN)",
+      "url": "https://www.fincen.gov/news/news-releases/treasury-press-release-treasury-takes-final-step-begin-whistleblower-awards",
+      "date": "2026-12-21"
+    },
+    {
+      "title": "FinCEN’s Office of the Whistleblower Program Overview (31 U.S.C. § 5323)",
+      "agency": "Financial Crimes Enforcement Network (FinCEN)",
+      "url": "https://www.fincen.gov/whistleblower-program/",
+      "date": "2026-12-21"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "monochrome",
+    "caption": "The U.S. Treasury Building and Albert Gallatin statue in Washington. On Dec. 21, Treasury’s FinCEN issued its final rule enabling 10% to 30% cash awards for money-laundering and sanctions whistleblowers, with payouts slated to begin in June 2027.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

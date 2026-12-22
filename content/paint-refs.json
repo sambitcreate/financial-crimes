@@ -127,6 +127,22 @@
     "toySubtext": "CHARGED · PENDING TRIAL",
     "alt": "Impressionist oil painting of Brisbane Magistrates’ Court in Queensland, illustrating the market-manipulation conspiracy charges brought against financial services directors Jody Elliss and Adam Gillett, who remain presumed innocent."
   },
+  "asic-gfa-capital-markets-afs-licence-cancelled": {
+    "refImage": "/paint-refs/asic-gfa-capital-markets-afs-licence-cancelled.jpg",
+    "subject": "Barangaroo financial towers on Sydney Harbour",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barangaroo_waterfront,_May_2023_-_IMG_6066_(2).jpg",
+    "sourceLicense": "CC BY 2.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.58,
+      "v": 0.44
+    },
+    "paletteMood": "banknote-emerald",
+    "toyKind": "gavel-ripple",
+    "toyText": "LICENCE CANCELLED",
+    "toySubtext": "A$0 FINE · 0 EXECS BARRED",
+    "alt": "Impressionist oil painting of the Barangaroo waterfront financial towers in Sydney at sunset, illustrating ASIC's cancellation of AFS Licence 398104 held by CFD issuer GFA Capital Markets Ltd."
+  },
   "asic-noumi-freedom-foods-rory-macleod-penalty": {
     "refImage": "/paint-refs/asic-noumi-freedom-foods-rory-macleod-penalty.jpg",
     "subject": "Law Courts Building foyer at Queens Square, Sydney",
@@ -751,6 +767,22 @@
     "toySubtext": "PLEA DEAL · SENTENCING TBD",
     "alt": "Impressionist oil painting of the Federal Reserve Bank of Boston tower, illustrating federal wire-fraud allegations involving Main Street Lending Program pandemic loans."
   },
+  "doj-global-wound-care-525m-medicare-fca-settlement": {
+    "refImage": "/paint-refs/doj-global-wound-care-525m-medicare-fca-settlement.jpg",
+    "subject": "Dr. Mehmet Oz, Administrator of the Centers for Medicare & Medicaid Services",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CMS_Admin_Dr_Mehmet_Oz.png",
+    "sourceLicense": "Public Domain",
+    "isPortrait": true,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.35
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "stamp",
+    "toyText": "$525M FCA DEAL",
+    "toySubtext": "50-YR BAN · 0 EXECS",
+    "alt": "Impressionist oil portrait of Centers for Medicare & Medicaid Services Administrator Dr. Mehmet Oz, illustrating the Justice Department's $525 million False Claims Act settlement and 50-year Medicare exclusion with Global Wound Care Medical Group."
+  },
   "doj-huawei-sanctions-bank-fraud-conviction": {
     "refImage": "/paint-refs/doj-huawei-sanctions-bank-fraud-conviction.jpg",
     "subject": "Theodore Roosevelt U.S. Courthouse, Eastern District of New York, Brooklyn",
@@ -990,6 +1022,22 @@
     "toyText": "84 MOS · $1.42M",
     "toySubtext": "JURY VERDICT · 7 YRS",
     "alt": "Impressionist oil study of a glossy black contactless payment smart ring on a finger, illustrating the seven-year federal prison sentence of ESOS Rings chief executive Michelle Bisnoff."
+  },
+  "doj-philips-respironics-335m-recalled-cpap-dpa": {
+    "refImage": "/paint-refs/doj-philips-respironics-335m-recalled-cpap-dpa.jpg",
+    "subject": "Philips global headquarters at Prinses Irenestraat 59, Amsterdam",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Prinses_Irenestraat_59,_Asd_(D).jpg",
+    "sourceLicense": "CC0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.52,
+      "v": 0.52
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "stamp",
+    "toyText": "$335M DPA DEAL",
+    "toySubtext": "2-YR DPA · 0 EXECS CHARGED",
+    "alt": "Impressionist oil painting of the glass Philips corporate headquarters in Amsterdam, illustrating Philips RS North America's $335.05 million deferred prosecution agreement and civil False Claims Act settlement over recalled respiratory devices."
   },
   "doj-profit-connect-kovar-ai-crypto-ponzi": {
     "refImage": "/paint-refs/doj-profit-connect-kovar-ai-crypto-ponzi.jpg",
@@ -1470,6 +1518,22 @@
     "toyText": "ASSETS FROZEN",
     "toySubtext": "INTERIM ORDER · UNPROVEN",
     "alt": "Impressionist oil painting of the Royal Courts of Justice on the Strand in London, where the High Court granted an interim asset freeze against Osborne Baldwin Limited trading as Hunter Jones pending trial."
+  },
+  "fincen-aml-sanctions-whistleblower-bounty-final-rule": {
+    "refImage": "/paint-refs/fincen-aml-sanctions-whistleblower-bounty-final-rule.jpg",
+    "subject": "United States Treasury Building and Albert Gallatin statue in Washington, D.C.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:U.S._Treasury_Building_and_Albert_Gallatin_Statue.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.51,
+      "v": 0.5
+    },
+    "paletteMood": "monochrome-noir",
+    "toyKind": "coins",
+    "toyText": "10-30% BOUNTIES",
+    "toySubtext": "FINCEN PAYOUTS JUNE 2027",
+    "alt": "Monochrome impressionist oil painting of the U.S. Treasury Building colonnade and Albert Gallatin statue in Washington, illustrating an editorial column on FinCEN's final rule operationalizing 10% to 30% whistleblower awards."
   },
   "fincen-ofac-united-bank-limited-uae-iran-shadow-banking": {
     "refImage": "/paint-refs/fincen-ofac-united-bank-limited-uae-iran-shadow-banking.jpg",
@@ -2110,6 +2174,22 @@
     "toyText": "CASES DISMISSED",
     "toySubtext": "SEC POLICY DISCRETION",
     "alt": "Impressionist oil painting of Federal Hall National Memorial on Wall Street in New York, illustrating the SEC dismissal of Section 15(b) dealer proceedings against Justin W. Keener and John D. Fierro."
+  },
+  "sec-finra-broad-street-srn-advisors-68m-etf-kickbacks": {
+    "refImage": "/paint-refs/sec-finra-broad-street-srn-advisors-68m-etf-kickbacks.jpg",
+    "subject": "Stacks of casino poker chips",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poker_chips_2.jpg",
+    "sourceLicense": "CC0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.54
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "envelopes",
+    "toyText": "$68M ETF CLAIMS",
+    "toySubtext": "SEC SUIT · FINRA EXPULSION",
+    "alt": "Impressionist oil still life of stacked casino poker chips, illustrating the S.E.C.'s civil complaint alleging $68 million in undisclosed ETF mark-ups and kickbacks camouflaged in casino chips, cryptocurrency, and sports tickets."
   },
   "sec-freedom-holding-turlov-phantom-shares": {
     "refImage": "/paint-refs/sec-freedom-holding-turlov-phantom-shares.jpg",
