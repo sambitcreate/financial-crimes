@@ -1,0 +1,59 @@
+{
+  "id": "fc-2026-170",
+  "slug": "eppo-germany-bosnia-50m-china-customs-vat-extradition",
+  "publish_date": "2026-12-23T06:00:00-05:00",
+  "edition_date": "2026-12-23",
+  "city": "Hamburg",
+  "edition": "europe",
+  "jurisdiction": {
+    "country_iso": "DE",
+    "venue": "Regional Court of Hamburg (Landgericht Hamburg) / EPPO Hamburg"
+  },
+  "category": "Customs & EU VAT Fraud",
+  "agencies": [
+    "EPPO",
+    "LKA Niedersachsen",
+    "Zollfahndungsamt Hannover"
+  ],
+  "docket_number": "EPPO Hamburg Investigation (European Arrest Warrant Extradition, Dec. 22, 2026)",
+  "legal_stage": "arrested",
+  "template": "news",
+  "eyebrow": "CUSTOMS PROCEDURE CP42 · HAMBURG EXTRADITION",
+  "headline": "Suspected Ringleader of Alleged €50M Chinese-Import Customs Scheme Extradited from Bosnia to Hamburg After Three Years on the Run",
+  "deck": "EPPO prosecutors allege a Dutch logistics operator routed more than 6,000 deliveries of undervalued Chinese electronics, textiles, and shoes from Rotterdam to his German-Dutch border warehouse, abusing EU CP42 VAT exemptions before reselling them online across five member states.",
+  "byline": "By The European Bureau",
+  "dateline": "HAMBURG",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "financials": {
+    "amount_usd": 54000000,
+    "amount_display": "€50.0M+ (~$54.0M USD) Alleged Customs & Import VAT Evasion (6,000+ Deliveries)",
+    "fine_usd": null,
+    "fine_display": "Pending Trial (Three Co-Defendants Indicted at Regional Court of Hamburg)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Extradited to Hamburg Custody Dec. 21 (Presumed Innocent)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 22, 2026, the European Public Prosecutor's Office (EPPO) in Hamburg announced that a Dutch national suspected of leading an alleged €50 million (~$54 million USD) customs duty and import VAT evasion network was deported from Bosnia-Herzegovina and taken into custody at Hamburg Airport on Dec. 21 by Lower Saxony state police (LKA Niedersachsen) under a European Arrest Warrant. Wanted since 2023, the suspect allegedly managed Rotterdam-to-Germany transport and onward EU distribution for a network importing Chinese electronics, textiles, shoes, and consumer goods since 2016. EPPO alleges the network undervalued imports with fictitious invoices and abused EU customs procedure CP42—which exempts import VAT when goods move to another member state—by declaring fake destinations while diverting shipments to the suspect's German-Dutch border warehouse and trucking them to Czechia, France, the Netherlands, Poland, and Spain for e-commerce sale, allegedly evading over €50 million across 6,000+ deliveries. Three previously arrested suspects are facing trial at the Regional Court of Hamburg. All suspects are presumed innocent.",
+    "street_equivalent": "Allegedly running 6,000+ shipments of undervalued Chinese electronics and footwear through Rotterdam on paper VAT exemptions, rerouting the cargo through a border warehouse to online shoppers across five EU countries, and evading arrest for three years",
+    "street_sentence": "Pending — extradited from Bosnia-Herzegovina to Hamburg Airport custody on Dec. 21 under a European Arrest Warrant; three co-defendants face trial in Hamburg (all presumed innocent)"
+  },
+  "sources": [
+    {
+      "title": "Germany: Suspected ringleader of €50 million customs fraud extradited from Bosnia",
+      "agency": "European Public Prosecutor's Office (EPPO)",
+      "url": "https://www.eppo.europa.eu/media/news/germany-suspected-ringleader-eur50-million-customs-fraud-extradited-bosnia-2026-12-22_en",
+      "date": "2026-12-22"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Containerterminal Tollerort in the Port of Hamburg, where European Public Prosecutor’s Office investigators on Dec. 22 announced the extradition from Bosnia-Herzegovina of a Dutch suspect in an alleged €50 million customs and import VAT evasion case.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

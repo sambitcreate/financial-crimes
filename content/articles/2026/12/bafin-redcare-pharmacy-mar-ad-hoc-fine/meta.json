@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-173",
+  "slug": "bafin-redcare-pharmacy-mar-ad-hoc-fine",
+  "publish_date": "2026-12-23T06:00:00-05:00",
+  "edition_date": "2026-12-23",
+  "city": "Bonn",
+  "edition": "europe",
+  "jurisdiction": {
+    "country_iso": "DE",
+    "venue": "Federal Financial Supervisory Authority (BaFin)"
+  },
+  "category": "Securities Disclosure & Market Abuse",
+  "agencies": [
+    "BaFin"
+  ],
+  "docket_number": "BaFin Administrative Fine Order (MAR Art. 17(1), Dec. 17 / Published Dec. 23, 2026)",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "GERMAN MARKET ABUSE · AD HOC DISCLOSURE",
+  "headline": "BaFin Fines Redcare Pharmacy €140,000 — Three and a Half Years Later — for Sending Beat-Expectations Earnings as a Press Release Instead of an Ad Hoc Notice",
+  "deck": "Germany’s financial watchdog sanctioned the Frankfurt-listed online pharmacy for breaching Article 17(1) of the EU Market Abuse Regulation on its preliminary Q2 2023 figures, levying 5.6 percent of the €2.5 million statutory flat cap with zero executives named.",
+  "byline": "By The European Markets Desk",
+  "dateline": "BONN",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Market-Sensitive Q2 2023 Preliminary Earnings Disclosed Only via Press Release",
+    "fine_usd": 151200,
+    "fine_display": "€140,000 (~$151K) Administrative Fine (5.6% of €2.5M Statutory Cap)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Administrative MAR Order; 0 Executives Fined)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 84,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-23T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 44,
+      "no_admission": 15,
+      "accountability_gap": 25
+    },
+    "rationale": "BaFin took three and a half years to fine Redcare Pharmacy N.V. €140,000 (~$151K) — 5.6% of the €2.5M statutory cap and a negligible fraction of 2% of revenue under MAR Art. 17(1) — with no admission of liability and zero individual officers sanctioned."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 23, 2026, Germany's Federal Financial Supervisory Authority (BaFin) published an administrative fine of €140,000 (~$151,200 USD) imposed on Dec. 17, 2026 against Frankfurt-listed Redcare Pharmacy N.V. for breaching the first subparagraph of Article 17(1) of the EU Market Abuse Regulation (MAR). BaFin determined that Redcare Pharmacy's preliminary earnings figures for the second quarter of 2023 exceeded market expectations and therefore constituted price-sensitive inside information requiring an immediate formal ad hoc disclosure; instead, the company merely published the figures in a standard press release. Although MAR authorizes BaFin to levy administrative fines up to €2.5 million or 2% of total annual revenue for ad hoc disclosure breaches, the final €140,000 penalty represents 5.6% of the flat statutory ceiling, arrived three and a half years after Q2 2023, and sanctioned zero individual corporate officers.",
+    "street_equivalent": "Publishing market-beating quarterly earnings through a PR wire instead of Germany's mandatory regulated inside-information channel, then waiting three and a half years for the regulator's invoice",
+    "street_sentence": "€140,000 administrative fine (5.6% of the €2.5M statutory cap, far below the 2%-of-revenue alternative) and zero executives named or fined"
+  },
+  "sources": [
+    {
+      "title": "Redcare Pharmacy N.V.: BaFin imposes administrative fine",
+      "agency": "Federal Financial Supervisory Authority (BaFin)",
+      "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/EN/Massnahmen/40c_neu_124_WpHG/meldung_2026_12_23_redcare_pharmacy_nv_en.html",
+      "date": "2026-12-23"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The Frankfurt Stock Exchange (Frankfurter Wertpapierbörse), where Redcare Pharmacy N.V. shares trade on the regulated market; Germany’s BaFin on Dec. 23 disclosed a €140,000 Market Abuse Regulation fine over the company’s Q2 2023 preliminary earnings release.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

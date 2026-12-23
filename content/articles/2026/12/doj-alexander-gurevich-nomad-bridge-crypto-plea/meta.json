@@ -1,0 +1,59 @@
+{
+  "id": "fc-2026-171",
+  "slug": "doj-alexander-gurevich-nomad-bridge-crypto-plea",
+  "publish_date": "2026-12-23T06:00:00-05:00",
+  "edition_date": "2026-12-23",
+  "city": "San Francisco",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Northern District of California"
+  },
+  "category": "Cryptocurrency & Money Laundering",
+  "agencies": [
+    "DOJ",
+    "USAO-NDCA",
+    "FBI"
+  ],
+  "docket_number": "DOJ Press Release (N.D. Cal. Guilty Plea, Dec. 22, 2026)",
+  "legal_stage": "guilty_plea",
+  "template": "news",
+  "eyebrow": "NOMAD BRIDGE EXPLOIT · FEDERAL GUILTY PLEA",
+  "headline": "‘Exploiting a Flaw Is Still Theft’: Extradited Dual National Pleads Guilty to Laundering $2.89M from Nomad Bridge Smart-Contract Heist",
+  "deck": "Alexander Gurevich, a 49-year-old dual Israeli and Russian national extradited from Israel, admitted executing four unauthenticated transactions to siphon 103 WBTC and 300 WETH from Nomad’s smart contract and hopping the funds across wallets ahead of a March 2027 sentencing.",
+  "byline": "By The Digital Assets & Justice Desk",
+  "dateline": "SAN FRANCISCO",
+  "read_time_min": 3,
+  "layout_slot": "lead-right",
+  "financials": {
+    "amount_usd": 2894390,
+    "amount_display": "$2.89M (103 WBTC & 300 WETH Exploited from Nomad Bridge Smart Contract)",
+    "fine_usd": null,
+    "fine_display": "Pending Sentencing (March 22, 2027)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Sentencing Set March 22, 2027 (Up to 20 Yrs Max Per Count; 3 Counts)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 22, 2026, the Department of Justice announced that Alexander Gurevich, 49, a dual Israeli and Russian national extradited from Israel with assistance from DOJ's Office of International Affairs and Israeli authorities, pleaded guilty in the U.S. District Court for the Northern District of California to three counts of money laundering tied to the Aug. 1, 2022 exploit of the Nomad Bridge smart contract. According to court documents, Gurevich executed four non-authenticated transactions transferring 103 Wrapped Bitcoin (WBTC) and 300 Wrapped Ether (WETH)—valued at approximately $2,894,390 at the time—from Nomad's address to a wallet he controlled, then converted the stolen tokens into other cryptocurrencies including Bitcoin and moved them through multiple addresses to conceal their origin and ownership. Sentencing is scheduled for March 22, 2027, with each money-laundering count carrying a statutory maximum of 20 years in federal prison.",
+    "street_equivalent": "Finding an unlocked digital vault door in a cross-chain crypto bridge, firing four unauthenticated withdrawal commands to drain $2.89 million in wrapped Bitcoin and Ether, and cycling the coins across wallets to hide the trail",
+    "street_sentence": "Pending — pleaded guilty to three federal money-laundering counts in San Francisco after extradition from Israel; faces up to 20 years per count at March 22, 2027 sentencing"
+  },
+  "sources": [
+    {
+      "title": "Dual Israeli and Russian National Pleads Guilty to Laundering Proceeds of Nearly $3M Virtual Currency Heist",
+      "agency": "U.S. Department of Justice, Office of Public Affairs",
+      "url": "https://www.justice.gov/opa/pr/dual-israeli-and-russian-national-pleads-guilty-laundering-proceeds-nearly-3m-virtual",
+      "date": "2026-12-22"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The Phillip Burton Federal Building and U.S. Courthouse in San Francisco, where Alexander Gurevich pleaded guilty on Dec. 22 to three federal money-laundering counts stemming from his $2.89 million exploit of the Nomad Bridge smart contract.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

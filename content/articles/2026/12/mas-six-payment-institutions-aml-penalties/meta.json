@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-169",
+  "slug": "mas-six-payment-institutions-aml-penalties",
+  "publish_date": "2026-12-23T06:00:00-05:00",
+  "edition_date": "2026-12-23",
+  "city": "Singapore",
+  "edition": "asia-pacific",
+  "jurisdiction": {
+    "country_iso": "SG",
+    "venue": "Monetary Authority of Singapore (MAS)"
+  },
+  "category": "Money Laundering & Payment Compliance",
+  "agencies": [
+    "MAS"
+  ],
+  "docket_number": "MAS Enforcement Action (Notice PSN01 Composition Penalties, Dec. 23, 2026)",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "SINGAPORE AML SWEEP · SIX PAYMENT INSTITUTIONS",
+  "headline": "‘Fast and Safe Remittance’ Skipped Customer Addresses, Beneficial Owners, and AML Screening — and Gets S$430K Composition Penalty in Six-Firm MAS Sweep",
+  "deck": "Singapore’s central bank compounded multi-year anti-money-laundering breaches across six licensed cross-border money transfer firms for S$1.32 million total — an average of S$220,000 each against a statutory ceiling of S$1 million per offence, with zero executives charged.",
+  "byline": "By The Asia-Pacific Enforcement Desk",
+  "dateline": "SINGAPORE",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "3.5-Yr Multi-Firm Notice PSN01 AML/CFT Lapses (6 Licensed Remitters)",
+    "fine_usd": 990000,
+    "fine_display": "S$1.32M (~$990K) Across 6 Payment Institutions (S$90K–S$430K Each)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Compounded Offences; Max S$1M Per Offence; 0 Execs Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 82,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-23T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 42,
+      "no_admission": 15,
+      "accountability_gap": 25
+    },
+    "rationale": "MAS compounded years of foundational Notice PSN01 AML/CFT lapses across six cross-border remitters for S$1.32M total (~$990K, averaging S$220K per firm against a S$1M per-offence statutory ceiling) with no admission of liability and zero executives named, fined, or barred."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 23, 2026, the Monetary Authority of Singapore (MAS) announced S$1,320,000 (~$990,000 USD) in composition penalties against six Major Payment Institutions (MPIs) licensed for cross-border money transfers for multi-year breaches of MAS Notice PSN01 AML/CFT controls between 2020 and 2023. Fast and Safe Remittance Pte Ltd received S$430,000 for failing to obtain customer residential/business addresses, identify persons acting on customers' behalf, inquire about beneficial owners, screen customers for ML/TF risks, and include wire-transfer originator information. Bez Impex Pte Ltd (trading as JC Global) received S$350,000 for failing to screen customers, establish source of wealth/funds for politically exposed persons (PEPs) and higher-risk customers, and include originator wire data. Atlantic Partners Asia (SG) Pte. Ltd. (S$190,000), ATT Remit Pte Ltd (S$140,000), OFX Singapore Pte. Limited (S$120,000), and Payoutt Frontier Pte. Ltd. (S$90,000) were compounded for similar screening, enhanced due diligence, and wire-originator lapses. Although each Notice PSN01 breach carries up to a S$1,000,000 statutory fine under the MAS Act 1970 and FSMA 2022, MAS compounded the offences administratively with no admission of guilt and zero executives charged or sanctioned.",
+    "street_equivalent": "Operating six licensed cross-border money transfer counters for up to three and a half years without checking customer addresses, beneficial owners, politically exposed persons' source of wealth, or who sent the wire transfers",
+    "street_sentence": "S$90,000 to S$430,000 administrative composition check per firm (S$1.32M total), an upcoming MAS industry guidance paper, and zero executives charged or barred"
+  },
+  "sources": [
+    {
+      "title": "MAS Imposes Composition Penalties against Six Major Payment Institutions",
+      "agency": "Monetary Authority of Singapore (MAS)",
+      "url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalties-against-six-major-payment-institutions",
+      "date": "2026-12-23"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "sage",
+    "theme": "newsprint",
+    "caption": "The Monetary Authority of Singapore (MAS) Building at 10 Shenton Way in Singapore, where regulators on Dec. 23 announced S$1.32 million in composition penalties against six licensed cross-border payment institutions for anti-money-laundering breaches.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

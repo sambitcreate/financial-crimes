@@ -1,0 +1,69 @@
+{
+  "id": "fc-2026-172",
+  "slug": "nyag-attending-home-care-4m-medicaid-wage-settlement",
+  "publish_date": "2026-12-23T06:00:00-05:00",
+  "edition_date": "2026-12-23",
+  "city": "New York",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "New York Office of the Attorney General / U.S. District Court for the Eastern District of New York"
+  },
+  "category": "Healthcare & Medicaid Fraud",
+  "agencies": [
+    "NYAG",
+    "USAO-EDNY"
+  ],
+  "docket_number": "2017 E.D.N.Y. Qui Tam Action / NYAG Settlement (Dec. 22, 2026)",
+  "legal_stage": "settlement",
+  "template": "news",
+  "eyebrow": "MEDICAID & WAGE PARITY · BROOKLYN HOME CARE",
+  "headline": "Brooklyn Home Care Agency Counted Insider ‘Stop-Loss’ Insurance Dividends as Worker Benefits — Settles Medicaid & Wage Claims for $4 Million",
+  "deck": "New York Attorney General Letitia James resolved a 2017 qui tam investigation into Attending Home Care Services LLC, which billed Medicaid for nearly eight years while millions in employer stop-loss insurance payouts flowed back to company-affiliated insiders instead of home health aides.",
+  "byline": "By The Healthcare & Labor Desk",
+  "dateline": "NEW YORK",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "7.8 Yrs of Wage Parity Underpayments & Insider 'Stop-Loss' Dividends (2012–2019)",
+    "fine_usd": 4000000,
+    "fine_display": "$4.0M Civil Settlement ($2.1M Back Wages + $1.9M Medicaid FCA + $75K Admin)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Civil Qui Tam & Labor Settlement; 0 Individuals Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 73,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-23T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 28,
+      "no_admission": 15,
+      "accountability_gap": 30
+    },
+    "rationale": "Attending Home Care Services resolved nearly eight years of Wage Parity violations and Medicaid False Claims Act allegations for $4.0M ($2.1M simply returning unpaid wages plus $1.9M to Medicaid and $75K admin) with no admission of liability and zero executives or insider dividend recipients named or charged."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 22, 2026, New York Attorney General Letitia James announced a $4 million civil settlement with Brooklyn-based Attending Home Care Services LLC resolving federal and state False Claims Act and New York Wage Parity Act claims stemming from a 2017 qui tam lawsuit in the Eastern District of New York. An OAG investigation found that from March 2012 through December 2019, Attending failed to pay home health aides their required Wage Parity compensation while falsely certifying compliance to obtain Medicaid reimbursements. Attending counted employer medical 'stop loss' insurance as an employee benefit, but OAG discovered that payouts generated millions of dollars in dividend payments to individuals and entities associated with Attending rather than going to aides. Under the settlement, Attending will repay $2.1 million in unpaid wages (plus $75,000 for an independent administrator), pay $1.9 million to Medicaid ($1,140,000 to New York State and $760,000 to the federal government), and submit to three years of OAG reporting. Zero executives or insider recipients were named or charged.",
+    "street_equivalent": "Counting an employer insurance policy whose dividend checks pay millions back to company insiders as 'benefits' for minimum-wage home health aides for nearly eight years while billing Medicaid as fully compliant",
+    "street_sentence": "$2.1M returned in overdue back wages, $1.9M civil Medicaid settlement, $75K administrator fee, three years of compliance reporting, and zero individuals named or charged"
+  },
+  "sources": [
+    {
+      "title": "Attorney General James Secures $4 Million From Home Health Agency for Underpaying Aides and Defrauding Medicaid",
+      "agency": "Office of the New York State Attorney General",
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-4-million-home-health-agency-underpaying-aides",
+      "date": "2026-12-22"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "New York Attorney General Letitia James, whose office on Dec. 22 announced a $4 million Medicaid False Claims Act and Wage Parity settlement with Brooklyn home care agency Attending Home Care Services LLC.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

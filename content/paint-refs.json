@@ -319,6 +319,22 @@
     "toySubtext": "≈ 9 HRS NET INCOME",
     "alt": "Monochrome impressionist oil painting of the Frankfurt am Main banking-district skyline, accompanying an Opinion column on BaFin's record €45 million administrative fine against J.P. Morgan SE."
   },
+  "bafin-redcare-pharmacy-mar-ad-hoc-fine": {
+    "refImage": "/paint-refs/bafin-redcare-pharmacy-mar-ad-hoc-fine.jpg",
+    "subject": "Frankfurt Stock Exchange (Frankfurter Wertpapierbörse), Germany",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boerse_Frankfurt_front.JPG",
+    "sourceLicense": "Public Domain",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.46
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "stamp",
+    "toyText": "€140K PRESS FINE",
+    "toySubtext": "5.6% OF €2.5M CAP",
+    "alt": "Impressionist oil painting of the Frankfurt Stock Exchange facade, illustrating BaFin's €140,000 Market Abuse Regulation administrative fine against Redcare Pharmacy N.V."
+  },
   "bafin-state-street-germany-aml-order": {
     "refImage": "/paint-refs/bafin-state-street-germany-aml-order.jpg",
     "subject": "Federal Financial Supervisory Authority (BaFin) headquarters, Bonn",
@@ -462,6 +478,22 @@
     "toyText": "$40B COLLAPSE",
     "toySubtext": "15 YRS · $7.3M/DAY",
     "alt": "Impressionist oil portrait of Terraform Labs co-founder Do Kwon, who was sentenced to 15 years in federal prison following the $40 billion TerraUSD and LUNA collapse."
+  },
+  "doj-alexander-gurevich-nomad-bridge-crypto-plea": {
+    "refImage": "/paint-refs/doj-alexander-gurevich-nomad-bridge-crypto-plea.jpg",
+    "subject": "Phillip Burton Federal Building and U.S. Courthouse, San Francisco",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phillip_Burton_Federal_Building.jpg",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.52,
+      "v": 0.48
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "crash-line",
+    "toyText": "$2.89M BRIDGE PLEA",
+    "toySubtext": "SENTENCING MARCH 2027",
+    "alt": "Impressionist oil painting of the Phillip Burton Federal Building and U.S. Courthouse in San Francisco, where Alexander Gurevich pleaded guilty to laundering $2.89 million from the Nomad Bridge exploit."
   },
   "doj-alicia-hiller-lifeline-recruiting-medicare-dme-sentencing": {
     "refImage": "/paint-refs/doj-alicia-hiller-lifeline-recruiting-medicare-dme-sentencing.jpg",
@@ -1231,6 +1263,22 @@
     "toySubtext": "€10M PROBE · PENDING",
     "alt": "Impressionist oil painting of Varaždin's historic Stari Grad fortress in northern Croatia, illustrating the European Public Prosecutor's Office investigations into alleged hospital procurement bribery and police liaison leaks."
   },
+  "eppo-germany-bosnia-50m-china-customs-vat-extradition": {
+    "refImage": "/paint-refs/eppo-germany-bosnia-50m-china-customs-vat-extradition.jpg",
+    "subject": "Containerterminal Tollerort, Port of Hamburg, Germany",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamburg_Hafen_Containerterminal.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.46,
+      "v": 0.52
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "envelopes",
+    "toyText": "€50M CP42 PROBE",
+    "toySubtext": "EXTRADITED · PENDING TRIAL",
+    "alt": "Impressionist oil painting of Containerterminal Tollerort in the Port of Hamburg, illustrating the EPPO's extradition of a suspected ringleader in an alleged €50 million customs and import VAT evasion case."
+  },
   "eppo-investigation-autostrada-secondhand-car-vat-fraud": {
     "refImage": "/paint-refs/eppo-investigation-autostrada-secondhand-car-vat-fraud.jpg",
     "subject": "Palace of Justice along the Dâmbovița River, Bucharest",
@@ -1887,6 +1935,22 @@
     "toySubtext": "GUILTY PLEA · $341M LOAN",
     "alt": "Impressionist oil painting of SGX Centre in Singapore, illustrating the conviction and S$360,000 fine of former Eagle Hospitality REIT Management C.E.O. Salvatore Gregory Takoushian over reckless continuous-disclosure failures."
   },
+  "mas-six-payment-institutions-aml-penalties": {
+    "refImage": "/paint-refs/mas-six-payment-institutions-aml-penalties.jpg",
+    "subject": "Monetary Authority of Singapore (MAS) Building, 10 Shenton Way, Singapore",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MASBuilding-Singapore-20090914.jpg",
+    "sourceLicense": "CC BY-SA 2.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.54,
+      "v": 0.42
+    },
+    "paletteMood": "banknote-emerald",
+    "toyKind": "coins",
+    "toyText": "S$1.32M · 6 FIRMS",
+    "toySubtext": "0 EXECS CHARGED · MAS",
+    "alt": "Impressionist oil painting of the Monetary Authority of Singapore headquarters on Shenton Way, illustrating MAS composition penalties totaling S$1.32 million against six licensed payment institutions for AML/CFT control breaches."
+  },
   "michael-madigan-comed-bribery-appeal": {
     "refImage": "/paint-refs/michael-madigan-comed-bribery-appeal.jpg",
     "subject": "Michael J. Madigan, Former Illinois House Speaker",
@@ -1934,6 +1998,22 @@
     "toyText": "$0.81 PER RECORD",
     "toySubtext": "NO LIABILITY · 0 EXECS",
     "alt": "Impressionist oil portrait of AT&T chief executive officer John Stankey, illustrating the telecom company’s $59 million multistate data-breach settlement with 43 attorneys general without admitting liability."
+  },
+  "nyag-attending-home-care-4m-medicaid-wage-settlement": {
+    "refImage": "/paint-refs/nyag-attending-home-care-4m-medicaid-wage-settlement.jpg",
+    "subject": "Letitia James, Attorney General of New York",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swearing-In_of_the_119th_Congressional_Black_Caucus_(54244749826)_(cropped).jpg",
+    "sourceLicense": "CC BY 2.0",
+    "isPortrait": true,
+    "focalPoint": {
+      "u": 0.54,
+      "v": 0.27
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "gavel-ripple",
+    "toyText": "$4.0M SETTLEMENT",
+    "toySubtext": "0 EXECS CHARGED · NYAG",
+    "alt": "Impressionist oil portrait of New York Attorney General Letitia James, whose office announced a $4 million Medicaid False Claims Act and wage parity settlement with Brooklyn home care agency Attending Home Care Services LLC."
   },
   "nyag-novatechfx-petion-billion-crypto-judgment": {
     "refImage": "/paint-refs/nyag-novatechfx-petion-billion-crypto-judgment.jpg",
