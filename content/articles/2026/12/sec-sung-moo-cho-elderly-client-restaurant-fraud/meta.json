@@ -1,0 +1,69 @@
+{
+  "id": "fc-2026-177",
+  "slug": "sec-sung-moo-cho-elderly-client-restaurant-fraud",
+  "publish_date": "2026-12-24T06:00:00-05:00",
+  "edition_date": "2026-12-24",
+  "city": "Brooklyn",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Eastern District of New York"
+  },
+  "category": "Investment Adviser Fraud & Embezzlement",
+  "agencies": [
+    "SEC",
+    "USAO-EDNY"
+  ],
+  "docket_number": "SEC v. Sung Moo Cho, No. 26-cv-8249 (E.D.N.Y.) · LR-26729 (Dec. 22, 2026)",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "INVESTMENT ADVISER FRAUD · SEC & E.D.N.Y.",
+  "headline": "Adviser Promised an Elderly Client Safe Brokered CDs, Wired $3.5M Through a Friend’s Restaurant — Gets 41 Months and Zero Extra SEC Penalty",
+  "deck": "Former New Jersey investment adviser representative Sung Moo Cho spent his client’s retirement savings on credit cards, student loans, luxury goods, and travel while forging statements; his $3.5M SEC disgorgement is deemed satisfied by criminal forfeiture.",
+  "byline": "By The Wall Street & Courts Desk",
+  "dateline": "NEW YORK",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "financials": {
+    "amount_usd": 3500000,
+    "amount_display": "$3.5M Misappropriated From Elderly Advisory Client (6 Wires, 2023–2025)",
+    "fine_usd": 3500000,
+    "fine_display": "$3.5M Disgorgement (Satisfied by Criminal Forfeiture; $0 Extra SEC Penalty)",
+    "fine_ratio_pct": 100.0,
+    "prison_months": 41,
+    "prison_display": "41 Months Federal Prison (Sentenced Dec. 9, 2026 in E.D.N.Y.)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 16,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-24T06:05:00-05:00",
+    "components": {
+      "fine_ratio": 5,
+      "no_admission": 0,
+      "accountability_gap": 11
+    },
+    "rationale": "Former investment adviser Sung Moo Cho pleaded guilty to wire and investment adviser fraud for stealing $3.5M from an elderly client, receiving 41 months in federal prison and a full 100% ($3.5M) forfeiture/disgorgement clawback—real individual custody, though with zero incremental SEC civil penalty above simple return of the stolen funds."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 22, 2026, the SEC issued Litigation Release No. 26729 announcing settled civil fraud charges in the U.S. District Court for the Eastern District of New York (No. 26-cv-8249, filed Dec. 21) against New Jersey-based former investment adviser representative and registered representative Sung Moo Cho. According to the SEC complaint, from June 2023 through February 2026 Cho misappropriated approximately $3.5 million from an elderly advisory client by inducing the client to authorize six wire transfers supposedly for brokered certificates of deposit. Instead, Cho wired the $3.5 million into a bank account held in the name of a friend's restaurant business, which wired the majority of the funds back to Cho to cover credit card debt, student loans, luxury goods, meals, and travel. To conceal the theft, Cho entered false notations in his former advisory firm's records, fabricated account statements showing non-existent investments, and executed unauthorized trades on the client's margin account. In a parallel E.D.N.Y. criminal prosecution, Cho pleaded guilty on June 15, 2026 to one count of wire fraud and one count of investment adviser fraud, and was sentenced on Dec. 9, 2026 to 41 months in federal prison with a criminal forfeiture order. Subject to court approval, Cho consented to a permanent SEC injunction and $3.5 million disgorgement deemed satisfied by the criminal forfeiture order, with no separate SEC civil penalty.",
+    "street_equivalent": "Convincing an elderly client to wire $3.5 million for bank certificates of deposit, routing the cash through a friend’s restaurant account back to your own wallet for luxury goods and student loans, and printing fake account statements while trading on their margin line",
+    "street_sentence": "41 months in federal prison, a permanent SEC injunction, and $3.5 million in disgorgement deemed satisfied by his criminal forfeiture order, with $0 in additional SEC civil monetary penalties"
+  },
+  "sources": [
+    {
+      "title": "Litigation Release No. 26729: SEC Charges Former Investment Adviser Representative with Scheme to Defraud Advisory Client of $3.5 Million",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26729",
+      "date": "2026-12-22"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The Theodore Roosevelt United States Courthouse in Brooklyn, home of the U.S. District Court for the Eastern District of New York, where Sung Moo Cho was sentenced to 41 months in federal prison and where the SEC filed its settled civil action on Dec. 21.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

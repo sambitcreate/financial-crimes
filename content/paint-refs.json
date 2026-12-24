@@ -1327,6 +1327,22 @@
     "toySubtext": "8 REMANDED · ALLEGED",
     "alt": "Impressionist oil painting of cobalt container gantry cranes at the Baltic Hub deepwater terminal in Gdańsk, Poland, accompanying coverage of EPPO Investigation 'Ebb Tide' arrests over an alleged Chinese textile customs and VAT fraud scheme."
   },
+  "eppo-investigation-emily-luxury-car-vat-arrest": {
+    "refImage": "/paint-refs/eppo-investigation-emily-luxury-car-vat-arrest.jpg",
+    "subject": "Ferrari 488 GTB Spider (Italian Luxury Sports Car)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Ferrari_488_GTB_Spider_S-A_3.9_Front.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.46,
+      "v": 0.56
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "envelopes",
+    "toyText": "€3.48M CAR VAT",
+    "toySubtext": "ARRESTED · ALLEGED SCHEME",
+    "alt": "Impressionist oil painting of a red Italian luxury sports car, illustrating EPPO's Investigation Emily arrest in Italy over allegedly fictitious cross-border German luxury car VAT transactions."
+  },
   "eppo-investigation-mela-electronics-vat-indictment": {
     "refImage": "/paint-refs/eppo-investigation-mela-electronics-vat-indictment.jpg",
     "subject": "Regional Court of Würzburg (Landgericht Würzburg), Germany",
@@ -1455,6 +1471,22 @@
     "toySubtext": "€1.1M PROBE · 14 RAIDS",
     "alt": "Impressionist oil study of the illuminated Palace of Culture in Iași at twilight, accompanying coverage of E.P.P.O. searches in Romania and Belgium over an alleged €1.1 million smart-buildings IoT grant probe."
   },
+  "eppo-romania-oravita-deputy-mayor-eu-bribe-usb": {
+    "refImage": "/paint-refs/eppo-romania-oravita-deputy-mayor-eu-bribe-usb.jpg",
+    "subject": "Piața Victoriei, Timișoara, Romania",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pia%C8%9Ba_Victoriei_Timi%C8%99oara.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.46,
+      "v": 0.34
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "envelopes",
+    "toyText": "8% BRIBE · USB",
+    "toySubtext": "DETAINED · TRIAL PENDING",
+    "alt": "Impressionist oil painting of Piața Victoriei in Timișoara, Romania, where the EPPO regional office led an undercover investigation into alleged EU procurement bribery in Oravița."
+  },
   "eppo-spain-150-shell-companies-vat-fraud-raids": {
     "refImage": "/paint-refs/eppo-spain-150-shell-companies-vat-fraud-raids.jpg",
     "subject": "Palace of Justice (Tribunal Supremo), Madrid",
@@ -1566,6 +1598,22 @@
     "toyText": "ASSETS FROZEN",
     "toySubtext": "INTERIM ORDER · UNPROVEN",
     "alt": "Impressionist oil painting of the Royal Courts of Justice on the Strand in London, where the High Court granted an interim asset freeze against Osborne Baldwin Limited trading as Hunter Jones pending trial."
+  },
+  "fca-raymond-fieldhouse-investment-scam-laundering-plea": {
+    "refImage": "/paint-refs/fca-raymond-fieldhouse-investment-scam-laundering-plea.jpg",
+    "subject": "Southwark Crown Court, London",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:London_Southwark_Crown_Court_(50604622932).jpg",
+    "sourceLicense": "CC BY 2.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.44,
+      "v": 0.45
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "gavel-ripple",
+    "toyText": "£1.4M LAUNDERED",
+    "toySubtext": "GUILTY PLEA · FEB 2027",
+    "alt": "Impressionist oil painting of Southwark Crown Court in London, where Raymond Fieldhouse pleaded guilty to laundering £1.4 million stolen from over 100 investment-scam victims."
   },
   "fincen-aml-sanctions-whistleblower-bounty-final-rule": {
     "refImage": "/paint-refs/fincen-aml-sanctions-whistleblower-bounty-final-rule.jpg",
@@ -2047,6 +2095,22 @@
     "toySubtext": "16-MO DELAY · 0 CHARGED",
     "alt": "Impressionist oil painting of 28 Liberty Street in Lower Manhattan, headquarters of the New York Office of the Attorney General, illustrating the $550,000 data-breach settlement with accounting firm Sax LLP."
   },
+  "nyag-shutterstock-600k-subscription-trap-settlement": {
+    "refImage": "/paint-refs/nyag-shutterstock-600k-subscription-trap-settlement.jpg",
+    "subject": "Empire State Building, 350 Fifth Avenue, New York (Shutterstock HQ)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Empire_State_Building_(aerial_view).jpg",
+    "sourceLicense": "Public Domain",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.5,
+      "v": 0.38
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "stamp",
+    "toyText": "$600K SETTLEMENT",
+    "toySubtext": "NO ADMISSION · 0 EXECS",
+    "alt": "Impressionist oil painting of the Empire State Building at 350 Fifth Avenue in New York, Shutterstock's headquarters, illustrating its $600,000 subscription-practices settlement with the New York Attorney General."
+  },
   "pwc-hong-kong-evergrande-audit-sanctions": {
     "refImage": "/paint-refs/pwc-hong-kong-evergrande-audit-sanctions.jpg",
     "subject": "Prince's Building, Central, Hong Kong (PwC Hong Kong offices)",
@@ -2462,6 +2526,22 @@
     "toyText": "SOCKS & SHOES",
     "toySubtext": "$18.8M ALLEGED · PENDING",
     "alt": "Impressionist oil painting of Tiffany & Co.'s Fifth Avenue flagship store in New York, illustrating the SEC's amended civil insider-trading complaint against six international defendants."
+  },
+  "sec-sung-moo-cho-elderly-client-restaurant-fraud": {
+    "refImage": "/paint-refs/sec-sung-moo-cho-elderly-client-restaurant-fraud.jpg",
+    "subject": "Theodore Roosevelt United States Courthouse (E.D.N.Y.), Brooklyn",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Federal_Courthouse_Brooklyn.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.52,
+      "v": 0.44
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "coins",
+    "toyText": "41 MOS · $3.5M",
+    "toySubtext": "SENTENCED · $0 SEC PENALTY",
+    "alt": "Impressionist oil painting of the Theodore Roosevelt United States Courthouse in Brooklyn, where former adviser Sung Moo Cho was sentenced to 41 months in prison and settled a $3.5 million SEC fraud action."
   },
   "sfc-china-longevity-directors-disqualified": {
     "refImage": "/paint-refs/sfc-china-longevity-directors-disqualified.jpg",

@@ -1,0 +1,75 @@
+{
+  "id": "fc-2026-174",
+  "slug": "nyag-shutterstock-600k-subscription-trap-settlement",
+  "publish_date": "2026-12-24T06:00:00-05:00",
+  "edition_date": "2026-12-24",
+  "city": "New York",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "New York Office of the Attorney General (Bureau of Internet and Technology)"
+  },
+  "category": "Consumer Protection & Corporate Enforcement",
+  "agencies": [
+    "NYAG",
+    "FTC"
+  ],
+  "docket_number": "NY OAG Assurance of Discontinuance No. 26-074 (Dec. 23, 2026)",
+  "legal_stage": "settlement",
+  "template": "news",
+  "eyebrow": "SUBSCRIPTION TRAPS · NEW YORK ATTORNEY GENERAL",
+  "headline": "Shutterstock Billed ‘Free Month’ Users Days Early and Charged a $180 ‘Savings’ Fee to Cancel — Settles With New York for $600,000",
+  "deck": "Under Assurance of Discontinuance No. 26-074, the stock-media company neither admitted nor denied Attorney General Letitia James’s findings covering nearly five years of fine-print annual traps and undisclosed cancellation clawbacks, with zero executives charged.",
+  "byline": "By The New York & Consumer Finance Desk",
+  "dateline": "NEW YORK",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "5-Yr Deceptive Trial & Cancellation Scheme ($35M Separate FTC Restitution Pool)",
+    "fine_usd": 600000,
+    "fine_display": "$600,000 NYAG Monetary Relief (Plus Notice of $35M FTC Refund Pool)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Assurance of Discontinuance; 0 Executives Named or Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 85,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-24T06:05:00-05:00",
+    "components": {
+      "fine_ratio": 40,
+      "no_admission": 15,
+      "accountability_gap": 30
+    },
+    "rationale": "Publicly traded Shutterstock resolved nearly five years of deceptive free-trial billing and undisclosed retroactive cancellation-fee findings under New York Assurance No. 26-074 for $600,000 in state monetary relief (directing eligible subscribers to a separate $35M FTC refund pool), neither admitting nor denying the findings with zero executives named or charged."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 23, 2026, New York Attorney General Letitia James announced Assurance of Discontinuance No. 26-074 resolving an investigation by OAG's Bureau of Internet and Technology into Shutterstock, Inc., headquartered at 350 Fifth Avenue in Manhattan, under New York Executive Law § 63(12), General Business Law §§ 349, 350, and 527-a, and the federal Restore Online Shoppers' Confidence Act (15 U.S.C. § 8403). Investigators found that between July 2019 and May 2024, Shutterstock advertised 'Try Shutterstock for free for 1 month' in large bold font while burying annual subscription commitments in small print, billed free-trial users for annual plans two to four days before the free month actually ended, failed to obtain affirmative consent for automatic renewals or send statutory post-purchase acknowledgments, and imposed an undisclosed retroactive cancellation fee calculated from supposed monthly 'savings' (such as charging $180 to cancel in month nine of a $29/month annual plan compared to a $49/month rate). Shutterstock agreed to pay $600,000 to New York, overhaul disclosures and cancellation flows, and email eligible New York subscribers about a separate $35 million FTC restitution fund, while neither admitting nor denying OAG's findings (¶83) and with zero executives charged.",
+    "street_equivalent": "Advertising a 'free month' on a storefront billboard, charging customers' credit cards four days before the free month is over, and billing anyone who tries to leave $180 to claw back the 'savings' they never asked to lock in",
+    "street_sentence": "$600,000 paid to New York State, required disclosure and cancellation updates, an email pointing eligible subscribers to a separate $35M FTC refund pool, neither admitting nor denying findings, and zero executives charged"
+  },
+  "sources": [
+    {
+      "title": "Attorney General James Secures $600,000 from Shutterstock for Deceiving New Yorkers",
+      "agency": "Office of the New York State Attorney General",
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-600000-shutterstock-deceiving-new-yorkers",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Assurance of Discontinuance No. 26-074: In the Matter of Investigation of Shutterstock, Inc.",
+      "agency": "Office of the New York State Attorney General",
+      "url": "https://ag.ny.gov/sites/default/files/settlements-agreements/shutterstock-inc-assurance-of-discontinuance-2026.pdf",
+      "date": "2026-12-23"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The Empire State Building at 350 Fifth Avenue in Manhattan, Shutterstock, Inc.’s principal place of business as listed in Assurance of Discontinuance No. 26-074. On Dec. 23, New York Attorney General Letitia James announced a $600,000 settlement over the company’s free-trial and subscription cancellation practices.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

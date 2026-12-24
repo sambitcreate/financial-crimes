@@ -1,0 +1,57 @@
+{
+  "id": "fc-2026-176",
+  "slug": "fca-raymond-fieldhouse-investment-scam-laundering-plea",
+  "publish_date": "2026-12-24T06:00:00-05:00",
+  "edition_date": "2026-12-24",
+  "city": "London",
+  "edition": "uk",
+  "jurisdiction": {
+    "country_iso": "GB",
+    "venue": "Southwark Crown Court, London"
+  },
+  "category": "Money Laundering & Investment Fraud",
+  "agencies": [
+    "FCA"
+  ],
+  "docket_number": "Southwark Crown Court (FCA Prosecution, POCA 2002 s. 327, Dec. 22, 2026)",
+  "legal_stage": "guilty_plea",
+  "template": "news",
+  "eyebrow": "FCA CRIMINAL PROSECUTION · SOUTHWARK CROWN COURT",
+  "headline": "Man Who Fled Britain After Laundering £1.4M From Over 100 Scam Victims Flies Back Eight Years Later — and Pleads Guilty",
+  "deck": "British-Venezuelan national Raymond Fieldhouse opened six company bank accounts to disguise stolen retail retirement savings before leaving for abroad in 2018; arrested immediately upon returning from Albania in November, he faces sentencing in February 2027.",
+  "byline": "By The London & Financial Crime Desk",
+  "dateline": "LONDON",
+  "read_time_min": 3,
+  "layout_slot": "lead-right",
+  "financials": {
+    "amount_usd": 1778000,
+    "amount_display": "£1.4M (~$1.78M) Laundered From 100+ Investment Scam Victims",
+    "fine_usd": null,
+    "fine_display": "Pending Sentencing (Feb. 19, 2027 at Southwark Crown Court)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Sentencing Set Feb. 19, 2027 (Up to 14 Yrs Max Under POCA 2002 s. 327)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 22, 2026, the UK Financial Conduct Authority (FCA) announced that Raymond Fieldhouse, a British/Venezuelan national born April 29, 1982, pleaded guilty at Southwark Crown Court to money laundering contrary to section 327 of the Proceeds of Crime Act 2002, an offence carrying a maximum penalty of 14 years' imprisonment. Between 2017 and 2018, Fieldhouse opened six company bank accounts used to receive, transfer, and disguise approximately £1.4 million (~$1.78 million) stolen from more than 100 retail investors—many of whom lost retirement savings—in fraudulent investment schemes operated by an international organized crime group. Fieldhouse left the UK in 2018 and was most recently residing in Albania; upon returning to the UK on Nov. 15, 2026, he was immediately arrested. His guilty plea follows the FCA's earlier prosecution of a more senior facilitator in the same network, Richard Faithfull, who was sentenced to over five years' imprisonment in September 2021. Fieldhouse will be sentenced at Southwark Crown Court on Feb. 19, 2027.",
+    "street_equivalent": "Opening six shell-company bank accounts to wash £1.4 million in retirement savings stolen from over 100 retail investors, spending eight years abroad including in Albania, and walking straight into an arrest upon flying back to Britain",
+    "street_sentence": "Pending — pleaded guilty under section 327 of the Proceeds of Crime Act 2002 (max 14 years); sentencing scheduled for Feb. 19, 2027 at Southwark Crown Court"
+  },
+  "sources": [
+    {
+      "title": "Raymond Fieldhouse pleads guilty to laundering money stolen from over 100 scam victims",
+      "agency": "UK Financial Conduct Authority (FCA)",
+      "url": "https://www.fca.org.uk/news/press-releases/raymond-fieldhouse-pleads-guilty-laundering-money-stolen-over-100-scam-victims",
+      "date": "2026-12-22"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Southwark Crown Court in London, where Raymond Fieldhouse pleaded guilty on Dec. 22 to laundering approximately £1.4 million in criminal proceeds from over 100 investment-scam victims following a prosecution by the Financial Conduct Authority.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
