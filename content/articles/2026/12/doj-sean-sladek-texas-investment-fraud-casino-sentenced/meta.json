@@ -1,0 +1,80 @@
+{
+  "id": "fc-2026-181",
+  "slug": "doj-sean-sladek-texas-investment-fraud-casino-sentenced",
+  "publish_date": "2026-12-25T06:04:00-05:00",
+  "edition_date": "2026-12-25",
+  "city": "Austin",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Western District of Texas (Austin Division)"
+  },
+  "category": "Investment & Wire Fraud",
+  "agencies": [
+    "DOJ",
+    "USAO-WDTX",
+    "FBI"
+  ],
+  "docket_number": "U.S. v. Sean Christopher Sladek (W.D. Tex., Sentenced Dec. 2026)",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "REPEAT FRAUD SENTENCING · W.D. TEX.",
+  "headline": "Texas Repeat Fraudster Gets Above-Guidelines 10-Year Prison Term After Gambling Away $2.7 Million Investor Pitch at Casinos",
+  "deck": "U.S. District Judge Robert Pitman rejected a lighter guidelines term and sentenced Burnet resident Sean Christopher Sladek to 120 months in federal prison plus over $2.3 million in restitution for running a $2.7 million investment fraud while concealing a prior federal conviction for the exact same scam.",
+  "byline": "By The Courts & White-Collar Desk",
+  "dateline": "AUSTIN, Texas",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "live_updates": [
+    {
+      "text": "On Dec. 22, the U.S. Attorney’s Office for the Western District of Texas announced that Judge Robert Pitman sentenced Sean Christopher Sladek, 50, to 120 months in federal prison, three years of supervised release, and over $2.3 million in restitution.",
+      "ago": "Dec 22"
+    },
+    {
+      "text": "Sladek pleaded guilty June 29 to wire fraud after taking over $2.7 million from victims, gambling hundreds of thousands at casinos, and hiding a prior Nevada federal conviction for a nearly identical investment scheme.",
+      "ago": "Dec 22"
+    }
+  ],
+  "financials": {
+    "amount_usd": 2700000,
+    "amount_display": "$2.7M+ Defrauded from Victims",
+    "fine_usd": 2300000,
+    "fine_display": "$2.3M+ Federal Restitution Ordered",
+    "fine_ratio_pct": 85.2,
+    "prison_months": 120,
+    "prison_display": "120 Months (10 Years) Federal Prison + 3 Years Supervised Release",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 9,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-25T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 7,
+      "no_admission": 0,
+      "accountability_gap": 2
+    },
+    "rationale": "After pleading guilty to wire fraud for taking over $2.7 million from victims while concealing a prior federal fraud conviction, repeat offender Sean Christopher Sladek received an above-guidelines 120-month federal prison sentence and over $2.3 million in restitution (85.2% recovery), delivering a genuine custodial deterrent rather than a wrist-slap."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 22, 2026, the U.S. Attorney's Office for the Western District of Texas announced that Sean Christopher Sladek, 50, of Burnet, Texas, was sentenced in Austin by U.S. District Judge Robert Pitman to 120 months (10 years) in federal prison, three years of supervised release, and over $2.3 million in restitution. Sladek had pleaded guilty on June 29, 2026 to one count of wire fraud after posing as a successful, experienced investor to extract more than $2.7 million from multiple victims. Instead of investing the funds, Sladek spent hundreds of thousands of dollars gambling at casinos and paying personal expenses, all while intentionally concealing a prior federal prison conviction in Nevada for a virtually identical investment fraud scheme. Judge Pitman rejected a lighter guidelines recommendation and imposed the full 10-year term following an FBI investigation prosecuted by Assistant U.S. Attorney Keith Henneke.",
+    "street_equivalent": "Finishing a federal prison sentence for investment fraud, hiding that conviction from a fresh set of investors, raising another $2.7 million on promises of investment acumen, and taking hundreds of thousands of dollars straight to the casino floor",
+    "street_sentence": "120 months (10 years) in federal prison—exceeding the guidelines recommendation—plus three years of supervised release and over $2.3 million in restitution"
+  },
+  "sources": [
+    {
+      "title": "Texas Man Sentenced to 10 Years in Federal Prison for $2.7M Fraud Scheme",
+      "agency": "U.S. Attorney’s Office, Western District of Texas (DOJ)",
+      "url": "https://www.justice.gov/usao-wdtx/pr/texas-man-sentenced-10-years-federal-prison-27m-fraud-scheme",
+      "date": "2026-12-22"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "The United States Courthouse in Austin, Texas, where U.S. District Judge Robert Pitman rejected a lighter guidelines term and sentenced repeat wire-fraud offender Sean Christopher Sladek to 120 months in federal prison and over $2.3 million in restitution.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

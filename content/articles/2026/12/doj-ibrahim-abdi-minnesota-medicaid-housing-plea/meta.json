@@ -1,0 +1,70 @@
+{
+  "id": "fc-2026-180",
+  "slug": "doj-ibrahim-abdi-minnesota-medicaid-housing-plea",
+  "publish_date": "2026-12-25T06:02:00-05:00",
+  "edition_date": "2026-12-25",
+  "city": "Minneapolis",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the District of Minnesota"
+  },
+  "category": "Healthcare & Medicaid Fraud",
+  "agencies": [
+    "DOJ",
+    "USAO-MN",
+    "HHS-OIG",
+    "FBI"
+  ],
+  "docket_number": "United States v. Ibrahim Bashir Abdi, Case No. 26-cr-92 (D. Minn.)",
+  "legal_stage": "guilty_plea",
+  "template": "news",
+  "eyebrow": "MEDICAID HOUSING FRAUD · D. MINN.",
+  "headline": "Minneapolis Provider Pleads Guilty to $3.4 Million Medicaid Housing Fraud That Billed for Hospitalized Clients and Helped Collapse the Program",
+  "deck": "Ibrahim Bashir Abdi, co-owner of North Home Health Care LLC, admitted submitting $3.4 million in fabricated Housing Stabilization Services claims—collecting $3.2 million and pocketing $380,839—marking the 19th federal conviction of 2026 in Minnesota’s shut-down Medicaid benefit.",
+  "byline": "By The Healthcare & Justice Desk",
+  "dateline": "MINNEAPOLIS",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 23, the U.S. Attorney’s Office for the District of Minnesota announced that 26-year-old Ibrahim Bashir Abdi pleaded guilty Dec. 22 before U.S. District Judge Katherine M. Menendez (Case No. 26-cr-92).",
+      "ago": "Dec 23"
+    },
+    {
+      "text": "North Home Health Care LLC billed Minnesota Medicaid for roughly $3.4 million—including housing services supposedly delivered to hospitalized clients—marking the 19th federal conviction in 2026 under the Health Care Fraud Strike Force crackdown.",
+      "ago": "Dec 23"
+    }
+  ],
+  "financials": {
+    "amount_usd": 3400000,
+    "amount_display": "$3.4M Fraudulent Medicaid Claims ($3.2M Paid; $380,839 Pocketed by Abdi)",
+    "fine_usd": null,
+    "fine_display": "Pending Sentencing (Restitution & Forfeiture to Be Determined)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Sentencing (Up to 10 Years Statutory Maximum)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 23, 2026, the U.S. Attorney's Office for the District of Minnesota announced that Ibrahim Bashir Abdi, 26, of Minneapolis, pleaded guilty on Dec. 22 before U.S. District Judge Katherine M. Menendez in Case No. 26-cr-92 to a conspiracy to defraud Minnesota's Medicaid Housing Stabilization Services (HSS) program. Abdi and co-owner Muhammad Abdulquadir Omar operated North Home Health Care LLC, ostensibly to help people with disabilities and addictions secure and keep housing. Instead, Abdi admitted submitting approximately $3.4 million in fraudulent Medicaid claims—collecting roughly $3.2 million, of which Abdi personally pocketed $380,839—by fabricating records, inflating hours, billing identical time increments regardless of services performed, and claiming housing services for clients who were hospitalized at the time. The plea marked the 19th conviction in 2026 brought by USAO-MN and the federal Health Care Fraud Strike Force targeting fraud that grew so widespread it forced Minnesota to shut down the entire statewide HSS program. Abdi faces up to 10 years in federal prison at sentencing.",
+    "street_equivalent": "Setting up a Medicaid housing-assistance LLC, fabricating service logs for identical hours every day—including for vulnerable clients who were lying in a hospital bed at the time—and collecting $3.2 million in taxpayer reimbursements",
+    "street_sentence": "Pending — pleaded guilty Dec. 22, 2026 in federal court in Minneapolis to conspiracy to defraud Medicaid; faces up to 10 years in federal prison at sentencing"
+  },
+  "sources": [
+    {
+      "title": "Minnesota Man Pleads Guilty to $3.4 Million Conspiracy to Defraud Medicaid Housing Services",
+      "agency": "U.S. Attorney’s Office, District of Minnesota (DOJ)",
+      "url": "https://www.justice.gov/usao-mn/pr/minnesota-man-pleads-guilty-34-million-conspiracy-defraud-medicaid-housing-services",
+      "date": "2026-12-23"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The Diana E. Murphy United States Courthouse in Minneapolis, where Ibrahim Bashir Abdi pleaded guilty on Dec. 22 before Judge Katherine M. Menendez to a $3.4 million Medicaid Housing Stabilization Services fraud conspiracy.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

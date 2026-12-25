@@ -79,6 +79,22 @@
     "toySubtext": "NO FIRM LICENSE · REP 848",
     "alt": "Monochrome impressionist oil study of Sydney's central business district skyline, accompanying an Opinion column on ASIC Report 848 reviewing internal audit complaints at Deloitte, EY, KPMG, and PwC."
   },
+  "asic-cdpp-discontinues-members-alliance-ramsden-charges": {
+    "refImage": "/paint-refs/asic-cdpp-discontinues-members-alliance-ramsden-charges.jpg",
+    "subject": "Queen Elizabeth II Courts of Law, Brisbane, Queensland",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_Courts_of_Law,_Brisbane,_2024.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.5,
+      "v": 0.46
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "gavel-ripple",
+    "toyText": "10 COUNTS DROPPED",
+    "toySubtext": "CDPP DISCONTINUANCE",
+    "alt": "Impressionist oil painting of the Queen Elizabeth II Courts of Law in Brisbane, illustrating the Australian CDPP's discontinuance of all 10 criminal charges against solicitor Shanan John Ramsden."
+  },
   "asic-cofco-international-wheat-futures-benchmark-manipulation": {
     "refImage": "/paint-refs/asic-cofco-international-wheat-futures-benchmark-manipulation.jpg",
     "subject": "Wheat grain silos in Yealering, Western Australia",
@@ -815,6 +831,22 @@
     "toySubtext": "50-YR BAN · 0 EXECS",
     "alt": "Impressionist oil portrait of Centers for Medicare & Medicaid Services Administrator Dr. Mehmet Oz, illustrating the Justice Department's $525 million False Claims Act settlement and 50-year Medicare exclusion with Global Wound Care Medical Group."
   },
+  "doj-harold-porter-treasury-check-rolls-royce-vegas-plea": {
+    "refImage": "/paint-refs/doj-harold-porter-treasury-check-rolls-royce-vegas-plea.jpg",
+    "subject": "Rolls-Royce Cullinan luxury automobile",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Cullinan_002.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.62
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "coins",
+    "toyText": "$433K VEGAS SPREE",
+    "toySubtext": "GUILTY PLEA · 9 COUNTS",
+    "alt": "Impressionist oil painting of a dark Rolls-Royce luxury automobile, illustrating the vehicle purchased with proceeds of a stolen $433,530.94 U.S. Treasury check in Harold Radford Porter's federal guilty plea."
+  },
   "doj-huawei-sanctions-bank-fraud-conviction": {
     "refImage": "/paint-refs/doj-huawei-sanctions-bank-fraud-conviction.jpg",
     "subject": "Theodore Roosevelt U.S. Courthouse, Eastern District of New York, Brooklyn",
@@ -830,6 +862,22 @@
     "toyText": "10 OF 12 COUNTS",
     "toySubtext": "CONVICTED · E.D.N.Y. JURY",
     "alt": "Impressionist oil study of the Theodore Roosevelt United States Courthouse in Brooklyn, where a federal jury convicted Huawei Technologies Co., Ltd. and three subsidiaries on 10 of 12 criminal counts."
+  },
+  "doj-ibrahim-abdi-minnesota-medicaid-housing-plea": {
+    "refImage": "/paint-refs/doj-ibrahim-abdi-minnesota-medicaid-housing-plea.jpg",
+    "subject": "Diana E. Murphy United States Courthouse, Minneapolis, Minnesota",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diana_E._Murphy_United_States_Courthouse_-_Minneapolis.jpg",
+    "sourceLicense": "CC BY 2.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.44,
+      "v": 0.62
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "envelopes",
+    "toyText": "$3.4M PHANTOM BILLS",
+    "toySubtext": "GUILTY PLEA · 19TH IN 2026",
+    "alt": "Impressionist oil painting of the Diana E. Murphy United States Courthouse in Minneapolis, where Ibrahim Bashir Abdi pleaded guilty to a $3.4 million Medicaid Housing Stabilization Services fraud conspiracy."
   },
   "doj-innovage-pace-false-claims-settlement": {
     "refImage": "/paint-refs/doj-innovage-pace-false-claims-settlement.jpg",
@@ -1134,6 +1182,22 @@
     "toyText": "$15M ESCROW PONZI",
     "toySubtext": "12 WIRE FRAUD CONVICTIONS",
     "alt": "Impressionist oil painting of the historic Argo Gold Mine and Mill in Idaho Springs, Colorado, illustrating the 12-count wire-fraud conviction of Sandra Pierce Bacon in a $15 million advance-fee escrow Ponzi scheme that defrauded the Mighty Argo Cable Car project."
+  },
+  "doj-sean-sladek-texas-investment-fraud-casino-sentenced": {
+    "refImage": "/paint-refs/doj-sean-sladek-texas-investment-fraud-casino-sentenced.jpg",
+    "subject": "United States Courthouse, Austin, Texas",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Federal_Courthouse_Austin_Texas_South_Elevation_2020.jpg",
+    "sourceLicense": "CC BY 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.46
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "gavel-ripple",
+    "toyText": "10 YRS · $2.3M DUE",
+    "toySubtext": "ABOVE-GUIDELINES TERM",
+    "alt": "Impressionist oil painting of the United States Courthouse in Austin, Texas, where repeat wire-fraud offender Sean Christopher Sladek was sentenced to 120 months in federal prison and over $2.3 million in restitution."
   },
   "doj-sec-shishi-trade-group-deep-learning-ponzi": {
     "refImage": "/paint-refs/doj-sec-shishi-trade-group-deep-learning-ponzi.jpg",
@@ -1742,6 +1806,22 @@
     "toyText": "₹147 CR RESTORED",
     "toySubtext": "₹1,202 CR ALLEGED LOSS",
     "alt": "Impressionist oil painting of raw Indian basmati rice, illustrating the Delhi High Court order restoring ₹147 crore in confiscated Amira Pure Foods properties to the liquidator while PMLA proceedings remain pending."
+  },
+  "india-ed-azam-khan-jauhar-university-pmla-complaint": {
+    "refImage": "/paint-refs/india-ed-azam-khan-jauhar-university-pmla-complaint.jpg",
+    "subject": "Mohammad Azam Khan, Chancellor of Mohammad Ali Jauhar University and former Uttar Pradesh Minister",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohammad_Azam_Khan_1.jpg",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": true,
+    "focalPoint": {
+      "u": 0.34,
+      "v": 0.25
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "stamp",
+    "toyText": "₹426 CR ATTACHED",
+    "toySubtext": "PMLA COMPLAINT · PENDING",
+    "alt": "Impressionist oil portrait of Mohammad Azam Khan, former Uttar Pradesh minister and Chancellor of Mohammad Ali Jauhar University, illustrating the Enforcement Directorate's Dec. 23 PMLA prosecution complaint; allegations remain unproven pending trial."
   },
   "india-ed-brahm-alloys-consortium-bank-fraud-raids": {
     "refImage": "/paint-refs/india-ed-brahm-alloys-consortium-bank-fraud-raids.jpg",

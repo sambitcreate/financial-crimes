@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-179",
+  "slug": "india-ed-azam-khan-jauhar-university-pmla-complaint",
+  "publish_date": "2026-12-25T06:00:00-05:00",
+  "edition_date": "2026-12-25",
+  "city": "Ghaziabad",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Special PMLA Court, Ghaziabad, Uttar Pradesh"
+  },
+  "category": "Political Corruption & Money Laundering",
+  "agencies": [
+    "ED",
+    "UP Police"
+  ],
+  "docket_number": "ED Lucknow Prosecution Complaint (Special PMLA Court, Ghaziabad, Dec. 23, 2026)",
+  "legal_stage": "indicted",
+  "template": "news",
+  "eyebrow": "PMLA PROSECUTION COMPLAINT · INDIA",
+  "headline": "India’s E.D. Seeks Confiscation of ₹426 Crore University Campus Built on Allegedly Diverted Public Works, Citing ‘Nominal’ Trustees",
+  "deck": "In a Dec. 23 prosecution complaint filed in Ghaziabad, the Enforcement Directorate alleges former Uttar Pradesh minister Mohammad Azam Khan directed public contract funds, materials, and land into Mohammad Ali Jauhar University, whose attached campus carries an estimated ₹1,170 crore market value.",
+  "byline": "By The South Asia & Enforcement Desk",
+  "dateline": "LUCKNOW / GHAZIABAD",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "live_updates": [
+    {
+      "text": "On Dec. 23, the Enforcement Directorate’s Lucknow Zonal Office filed a PMLA prosecution complaint before the Special PMLA Court in Ghaziabad against Mohammad Azam Khan and the Maulana Mohammad Ali Jauhar Trust.",
+      "ago": "Dec 23"
+    },
+    {
+      "text": "The agency seeks formal confiscation of university land and buildings provisionally attached on Oct. 28 at ₹426.46 crore (~$50.1M), with a current estimated market value of ₹1,170 crore (~$137.3M); Khan remains on interim bail from the Allahabad High Court.",
+      "ago": "Dec 23"
+    }
+  ],
+  "financials": {
+    "amount_usd": 50053991,
+    "amount_display": "₹426.46 Cr (~$50.1M) Alleged Proceeds of Crime (Est. ₹1,170 Cr Market Value)",
+    "fine_usd": null,
+    "fine_display": "Pending Trial (₹426.46 Cr Campus Land & Buildings Provisionally Attached)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial (Arrested Oct. 31; On Interim Bail via Allahabad High Court)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 23, 2026, India's Directorate of Enforcement (ED), Lucknow Zonal Office, filed a Prosecution Complaint before the Special PMLA Court in Ghaziabad against former Uttar Pradesh cabinet minister Mohammad Azam Khan and the Maulana Mohammad Ali Jauhar Trust under the Prevention of Money Laundering Act (PMLA), 2002. The complaint seeks confiscation of land and buildings of Mohammad Ali Jauhar University in Rampur that were provisionally attached on Oct. 28, 2026 at a quantified value of Rs. 426.46 crore (~$50.1 million USD at Rs. 85.2/USD), carrying a current market value of approximately Rs. 1,170 crore (~$137.3 million). Triggered by 26 charge-sheeted Uttar Pradesh Police FIRs alleging farmers were pressured to execute sale deeds and land was forcibly occupied—plus a subsequent FIR registered on ED Section 66(2) information regarding diversion of public funds—the probe alleges government contractors diverted contract funds and construction materials to the private campus, public assets built with government funds were transferred to the university by altering sanction conditions, and funds were routed as donations. Trustees reportedly told investigators their roles were nominal and all decisions were made by Khan alone. Arrested Oct. 31, 2026, Khan is currently on interim bail granted by the Allahabad High Court; allegations remain unproven pending trial.",
+    "street_equivalent": "Allegedly building a private university campus on government-funded works, diverted public-contract materials, and pressured farmer land deeds—quantified at ₹426.46 crore in unexplained cost—while keeping trust office-bearers in purely nominal seats",
+    "street_sentence": "Pending trial — PMLA prosecution complaint filed Dec. 23, 2026 seeking confiscation of the provisionally attached campus; Mohammad Azam Khan is on interim bail granted by the Allahabad High Court and is presumed innocent"
+  },
+  "sources": [
+    {
+      "title": "ED Lucknow Press Release (23.12.2026): Prosecution Complaint filed against Mohammad Azam Khan and Maulana Mohammad Ali Jauhar Trust in Mohammad Ali Jauhar University PMLA case",
+      "agency": "Directorate of Enforcement, Government of India (ED)",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/a9bbb40a-82f6-4dc6-be6e-01a5ac08c22f_13.pdf",
+      "date": "2026-12-23"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "Mohammad Azam Khan, founder of the Maulana Mohammad Ali Jauhar Trust and Chancellor of Mohammad Ali Jauhar University. On Dec. 23, India’s Enforcement Directorate filed a PMLA prosecution complaint in Ghaziabad seeking confiscation of ₹426.46 crore in provisionally attached campus properties; Khan is on interim bail and presumed innocent pending trial.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

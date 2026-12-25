@@ -1,0 +1,71 @@
+{
+  "id": "fc-2026-182",
+  "slug": "doj-harold-porter-treasury-check-rolls-royce-vegas-plea",
+  "publish_date": "2026-12-25T06:06:00-05:00",
+  "edition_date": "2026-12-25",
+  "city": "Pensacola",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Northern District of Florida (Pensacola Division)"
+  },
+  "category": "Treasury Theft & Money Laundering",
+  "agencies": [
+    "DOJ",
+    "USAO-NDFL",
+    "IRS-CI",
+    "USPIS",
+    "FBI"
+  ],
+  "docket_number": "U.S. v. Harold Radford Porter (N.D. Fla., Plea Announced Dec. 23, 2026)",
+  "legal_stage": "guilty_plea",
+  "template": "news",
+  "eyebrow": "TREASURY CHECK LAUNDERING · N.D. FLA.",
+  "headline": "Former Pensacola Resident Pleads Guilty After Turning Stolen $433,531 U.S. Treasury Check Into a Rolls-Royce and Two-Day Vegas Casino Spree",
+  "deck": "Harold Radford Porter, 45, admitted one count of theft of government money and eight counts of money laundering after depositing an altered Treasury check and racing through Las Vegas hotels and casinos ahead of a March 11, 2027 sentencing.",
+  "byline": "By The Federal Courts & Treasury Desk",
+  "dateline": "PENSACOLA, Fla.",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "live_updates": [
+    {
+      "text": "On Dec. 23, the U.S. Attorney’s Office for the Northern District of Florida announced that Harold Radford Porter, 45, pleaded guilty to one count of theft of government money and eight counts of money laundering.",
+      "ago": "Dec 23"
+    },
+    {
+      "text": "Prosecutors said Porter deposited a stolen, altered $433,530.94 U.S. Treasury check, bought a Rolls-Royce, and went on a two-day Las Vegas casino spending spree; sentencing is set for March 11, 2027 before Judge T. Kent Wetherell, II.",
+      "ago": "Dec 23"
+    }
+  ],
+  "financials": {
+    "amount_usd": 433531,
+    "amount_display": "$433,530.94 Stolen & Altered U.S. Treasury Check",
+    "fine_usd": null,
+    "fine_display": "Pending Sentencing (March 11, 2027)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Sentencing Set March 11, 2027 (Up to 10 Years Max Per Count; 9 Counts)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 23, 2026, the U.S. Attorney's Office for the Northern District of Florida announced that Harold Radford Porter, 45, formerly of Pensacola, pleaded guilty in federal court to one count of theft of government money and eight counts of money laundering. According to the DOJ release—brought under the National Fraud Enforcement Division and the Task Force to Eliminate Fraud following a joint investigation by IRS-Criminal Investigation, the U.S. Postal Inspection Service, and the FBI—Porter deposited a stolen and altered U.S. Treasury check worth $433,530.94 and rapidly transferred nearly all of the funds into his personal bank account. He then used the stolen federal proceeds to purchase a luxury Rolls-Royce automobile and embark on a two-day high-roller cash-withdrawal and spending spree across multiple Las Vegas hotels and casinos. Porter faces up to 10 years in federal prison on each of the nine counts at sentencing on March 11, 2027 before U.S. District Judge T. Kent Wetherell, II.",
+    "street_equivalent": "Stealing and altering a $433,530.94 U.S. Treasury check, wiring the proceeds straight into a personal bank account, buying a Rolls-Royce, and burning through the rest on a 48-hour Las Vegas casino bender",
+    "street_sentence": "Pending — pleaded guilty to nine federal theft and money-laundering counts in Pensacola; faces up to 10 years per count at March 11, 2027 sentencing"
+  },
+  "sources": [
+    {
+      "title": "Former Pensacola Resident Pleads Guilty to Stealing and Laundering Federal Funds",
+      "agency": "U.S. Attorney’s Office, Northern District of Florida (DOJ)",
+      "url": "https://www.justice.gov/usao-ndfl/pr/former-pensacola-resident-pleads-guilty-stealing-laundering-federal-funds",
+      "date": "2026-12-23"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "A Rolls-Royce Cullinan SUV, illustrating the luxury marque purchased by Harold Radford Porter with proceeds of a stolen and altered $433,530.94 U.S. Treasury check before a two-day Las Vegas casino spending spree.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

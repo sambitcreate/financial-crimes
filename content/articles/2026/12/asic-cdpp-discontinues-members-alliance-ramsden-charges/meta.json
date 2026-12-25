@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-183",
+  "slug": "asic-cdpp-discontinues-members-alliance-ramsden-charges",
+  "publish_date": "2026-12-25T06:08:00-05:00",
+  "edition_date": "2026-12-25",
+  "city": "Brisbane",
+  "edition": "apac",
+  "jurisdiction": {
+    "country_iso": "AU",
+    "venue": "Commonwealth Director of Public Prosecutions / Queensland Courts"
+  },
+  "category": "Corporate Insolvency & Directors’ Duties",
+  "agencies": [
+    "ASIC",
+    "CDPP"
+  ],
+  "docket_number": "ASIC Media Release 26-325MR (Members Alliance & Benchmark Groups)",
+  "legal_stage": "dismissed",
+  "template": "news",
+  "eyebrow": "CHARGES DISCONTINUED · AUSTRALIA",
+  "headline": "Australia’s C.D.P.P. Drops All 10 Criminal Charges Against Members Alliance Solicitor Five Years After Serious Financial Crime Taskforce Probe",
+  "deck": "In a Dec. 23 notice (26-325MR), ASIC confirmed federal prosecutors discontinued every Corporations Act count against lawyer Shanan John Ramsden—alongside eight counts against former directors Richard Marlborough and Liam Young—leaving narrowed proceedings against remaining defendants.",
+  "byline": "By The Asia-Pacific & Courts Desk",
+  "dateline": "BRISBANE / SYDNEY",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "live_updates": [
+    {
+      "text": "On Dec. 23, ASIC (26-325MR) reported that the Commonwealth Director of Public Prosecutions discontinued all 10 criminal charges against solicitor Shanan John Ramsden stemming from the 2016–2017 Members Alliance and Benchmark collapses.",
+      "ago": "Dec 23"
+    },
+    {
+      "text": "The CDPP also dropped five Corporations Act section 184 director-duty counts against Richard Marlborough and three against Liam Young, while other criminal charges against remaining defendants continue before the courts.",
+      "ago": "Dec 23"
+    }
+  ],
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "2016–2017 Members Alliance & Benchmark Corporate Collapses",
+    "fine_usd": null,
+    "fine_display": "All 10 Charges Against Ramsden Discontinued by CDPP",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "0 Days (All 10 Counts Discontinued Against Ramsden)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 23, 2026, the Australian Securities and Investments Commission (ASIC) published Media Release 26-325MR confirming that the Commonwealth Director of Public Prosecutions (CDPP) formally discontinued all 10 criminal charges against Queensland solicitor Shanan John Ramsden. The charges had been laid in September 2021 following an ASIC-led Serious Financial Crime Taskforce investigation into the 2016–2017 collapse of the Members Alliance and Benchmark groups of companies, originally alleging Ramsden aided, abetted, counselled, or procured breaches of directors' duties under section 184 of the Corporations Act 2001. In the same release, ASIC reported that the CDPP also discontinued five charges against former director Richard Marlborough and three charges against Liam Young, while other remaining criminal charges against Marlborough, Young, and co-defendants remain before the courts.",
+    "street_equivalent": "Bringing 10 Serious Financial Crime Taskforce charges against a corporate group’s solicitor in September 2021 over a 2016–2017 insolvency, spending more than five years in pre-trial litigation, and discontinuing every single count two days before Christmas",
+    "street_sentence": "All 10 criminal charges against Shanan John Ramsden formally discontinued by the CDPP on Dec. 23, 2026; eight additional director-duty counts dropped against two former officers while other charges continue"
+  },
+  "sources": [
+    {
+      "title": "26-325MR: CDPP discontinues charges against lawyer in Members Alliance matter",
+      "agency": "Australian Securities and Investments Commission (ASIC)",
+      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-325mr-cdpp-discontinues-charges-against-lawyer-in-members-alliance-matter",
+      "date": "2026-12-23"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "sage",
+    "theme": "newsprint",
+    "caption": "The Queen Elizabeth II Courts of Law in Brisbane. On Dec. 23, ASIC confirmed in release 26-325MR that Australia’s Commonwealth Director of Public Prosecutions formally discontinued all 10 criminal charges against solicitor Shanan John Ramsden arising from the Members Alliance and Benchmark collapses.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
