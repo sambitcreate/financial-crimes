@@ -1,34 +1,39 @@
 {
-  "edition_date": "2026-12-25",
-  "volume": "Vol. I, No. 34",
-  "display_date": "Friday, December 25, 2026",
+  "edition_date": "2026-12-26",
+  "volume": "Vol. I, No. 35",
+  "display_date": "Saturday, December 26, 2026",
   "tagline": "All the Crimes Fit to Fine.",
-  "published_at": "2026-12-25T06:10:00-05:00",
+  "published_at": "2026-12-26T06:10:00-05:00",
   "slots": {
-    "lead_hero": "india-ed-azam-khan-jauhar-university-pmla-complaint",
-    "lead_live": "doj-ibrahim-abdi-minnesota-medicaid-housing-plea",
-    "lead_right": "doj-sean-sladek-texas-investment-fraud-casino-sentenced",
+    "lead_hero": "india-ed-galaxy-enterprises-madurai-granite-pmla-attachment",
+    "lead_live": "doj-michelle-simmons-why-not-prosper-nonprofit-plea",
+    "lead_right": "doj-sharon-jackson-indianapolis-daycare-downspout-sentenced",
     "lead_grid": [
-      "doj-harold-porter-treasury-check-rolls-royce-vegas-plea",
-      "asic-cdpp-discontinues-members-alliance-ramsden-charges",
-      "nyag-shutterstock-600k-subscription-trap-settlement",
-      "eppo-romania-oravita-deputy-mayor-eu-bribe-usb"
+      "sebi-magnox-infraprojects-jyotiranjan-panda-final-order",
+      "india-ed-azam-khan-jauhar-university-pmla-complaint",
+      "doj-ibrahim-abdi-minnesota-medicaid-housing-plea",
+      "doj-sean-sladek-texas-investment-fraud-casino-sentenced"
     ],
-    "secondary_1": "fca-raymond-fieldhouse-investment-scam-laundering-plea",
-    "secondary_2": "sec-sung-moo-cho-elderly-client-restaurant-fraud",
+    "secondary_1": "doj-harold-porter-treasury-check-rolls-royce-vegas-plea",
+    "secondary_2": "asic-cdpp-discontinues-members-alliance-ramsden-charges",
     "rail_feature": "sebi-jane-street-mumbai-options-manipulation",
     "rail_mini": [
+      "nyag-shutterstock-600k-subscription-trap-settlement",
+      "eppo-romania-oravita-deputy-mayor-eu-bribe-usb",
+      "fca-raymond-fieldhouse-investment-scam-laundering-plea",
+      "sec-sung-moo-cho-elderly-client-restaurant-fraud"
+    ],
+    "rail_opinion": [
+      "asic-holiday-cyber-shutdown-online-registers-opinion",
+      "fincen-aml-sanctions-whistleblower-bounty-final-rule",
+      "fca-abandons-motor-finance-compensation-scheme"
+    ],
+    "ledger": [
       "eppo-investigation-emily-luxury-car-vat-arrest",
       "mas-six-payment-institutions-aml-penalties",
       "eppo-germany-bosnia-50m-china-customs-vat-extradition",
-      "bafin-redcare-pharmacy-mar-ad-hoc-fine"
-    ],
-    "rail_opinion": [
-      "fincen-aml-sanctions-whistleblower-bounty-final-rule",
-      "fca-abandons-motor-finance-compensation-scheme",
-      "asic-private-credit-200b-governance-consultation"
-    ],
-    "ledger": [
+      "bafin-redcare-pharmacy-mar-ad-hoc-fine",
+      "asic-private-credit-200b-governance-consultation",
       "doj-alexander-gurevich-nomad-bridge-crypto-plea",
       "nyag-attending-home-care-4m-medicaid-wage-settlement",
       "doj-global-wound-care-525m-medicare-fca-settlement",
@@ -197,22 +202,27 @@
     ]
   },
   "article_slugs": [
+    "india-ed-galaxy-enterprises-madurai-granite-pmla-attachment",
+    "doj-michelle-simmons-why-not-prosper-nonprofit-plea",
+    "doj-sharon-jackson-indianapolis-daycare-downspout-sentenced",
+    "sebi-magnox-infraprojects-jyotiranjan-panda-final-order",
     "india-ed-azam-khan-jauhar-university-pmla-complaint",
     "doj-ibrahim-abdi-minnesota-medicaid-housing-plea",
     "doj-sean-sladek-texas-investment-fraud-casino-sentenced",
     "doj-harold-porter-treasury-check-rolls-royce-vegas-plea",
     "asic-cdpp-discontinues-members-alliance-ramsden-charges",
+    "sebi-jane-street-mumbai-options-manipulation",
     "nyag-shutterstock-600k-subscription-trap-settlement",
     "eppo-romania-oravita-deputy-mayor-eu-bribe-usb",
     "fca-raymond-fieldhouse-investment-scam-laundering-plea",
     "sec-sung-moo-cho-elderly-client-restaurant-fraud",
-    "sebi-jane-street-mumbai-options-manipulation",
+    "asic-holiday-cyber-shutdown-online-registers-opinion",
+    "fincen-aml-sanctions-whistleblower-bounty-final-rule",
+    "fca-abandons-motor-finance-compensation-scheme",
     "eppo-investigation-emily-luxury-car-vat-arrest",
     "mas-six-payment-institutions-aml-penalties",
     "eppo-germany-bosnia-50m-china-customs-vat-extradition",
     "bafin-redcare-pharmacy-mar-ad-hoc-fine",
-    "fincen-aml-sanctions-whistleblower-bounty-final-rule",
-    "fca-abandons-motor-finance-compensation-scheme",
     "asic-private-credit-200b-governance-consultation",
     "doj-alexander-gurevich-nomad-bridge-crypto-plea",
     "nyag-attending-home-care-4m-medicaid-wage-settlement",

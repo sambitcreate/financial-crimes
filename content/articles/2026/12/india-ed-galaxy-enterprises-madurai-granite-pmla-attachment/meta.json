@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-184",
+  "slug": "india-ed-galaxy-enterprises-madurai-granite-pmla-attachment",
+  "publish_date": "2026-12-26T06:00:00-05:00",
+  "edition_date": "2026-12-26",
+  "city": "Madurai",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Directorate of Enforcement (ED), Madurai Sub-Zonal Office · Melur Taluk, Tamil Nadu"
+  },
+  "category": "Natural Resources & Money Laundering",
+  "agencies": [
+    "ED",
+    "Tamil Nadu Police"
+  ],
+  "docket_number": "ED Madurai Provisional Attachment Order (PMLA, 2002 · Dec. 23, 2026)",
+  "legal_stage": "interim_order",
+  "template": "news",
+  "eyebrow": "PMLA ASSET ATTACHMENT · TAMIL NADU",
+  "headline": "Forged Lease, Adjoining Public Land, 19,067 Cubic Metres of Granite: India’s E.D. Attaches ₹35.93 Crore in Madurai Quarrying Probe",
+  "deck": "The Enforcement Directorate’s Madurai office provisionally attached 28 properties and 12 fixed deposits tied to M/s Galaxy Enterprises and proprietor S.R. Kumar, alleging four years of illicit granite extraction worth ₹38.13 crore from government poramboke land.",
+  "byline": "By The South Asia & Enforcement Desk",
+  "dateline": "MADURAI",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "live_updates": [
+    {
+      "text": "On Dec. 23, ED’s Madurai Sub-Zonal Office provisionally attached 28 immovable properties worth ₹34.26 crore and 12 fixed deposits worth ₹1.67 crore—totaling ₹35.93 crore (~$4.22M)—under the Prevention of Money Laundering Act.",
+      "ago": "Dec 23"
+    },
+    {
+      "text": "Investigators allege M/s Galaxy Enterprises registered an 8.57-acre Navinipatti lease using a false affidavit and forged contract, then extracted 19,066.77 cubic metres of granite worth ₹38.13 crore (~$4.48M) from adjoining government poramboke land and without transport permits.",
+      "ago": "Dec 23"
+    }
+  ],
+  "financials": {
+    "amount_usd": 4475352,
+    "amount_display": "₹38.13 Cr (~$4.48M) Alleged Illegal Granite Proceeds",
+    "fine_usd": null,
+    "fine_display": "Pending Trial (₹35.93 Cr / ~$4.22M Provisionally Attached)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial (Melur Police Chargesheet Against Firm, Proprietor & 10 Others)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In a Dec. 23, 2026 press release, India's Directorate of Enforcement (ED), Madurai Sub-Zonal Office, announced the provisional attachment of movable and immovable assets worth Rs. 35.93 crore (~$4.22M at Rs. 85.2/USD) under the Prevention of Money Laundering Act (PMLA), 2002 against M/s Galaxy Enterprises, its proprietor S.R. Kumar, and his family members. The attached assets comprise 28 immovable properties—agricultural lands, house plots, and residential flats across Chennai and other Tamil Nadu districts—valued at Rs. 34.26 crore alongside 12 fixed deposits worth Rs. 1.67 crore. Stemming from a Melur Police Station FIR lodged on a complaint by the Navinipatti Village Administrative Officer and a subsequent chargesheet against M/s Galaxy Enterprises, S.R. Kumar, and ten others alleging conspiracy, cheating, forgery, and Explosive Substances Act offences, ED alleges the firm obtained an 8.57-acre Navinipatti Village quarrying lease via a false affidavit and forged contract document and, between August 2008 and August 2012, illegally extracted 19,066.77 cubic metres of granite worth Rs. 38.13 crore (~$4.48M) from adjoining government poramboke lands and without transport permits. All allegations remain untested in court pending adjudication and trial.",
+    "street_equivalent": "Registering an 8.57-acre quarry lease with allegedly forged paperwork, then digging 19,066.77 cubic metres of state-owned granite—worth ₹38.13 crore—off neighboring government land without transport permits over four years before storing the alleged returns in 28 properties and 12 fixed deposits",
+    "street_sentence": "Provisional PMLA attachment of ₹35.93 crore pending Adjudicating Authority confirmation and trial on the underlying Melur Police chargesheet; all named parties remain presumed innocent"
+  },
+  "sources": [
+    {
+      "title": "ED Madurai Press Release (23.12.2026): Provisional attachment of movable and immovable properties worth ₹35.93 Crore in illegal granite quarrying case involving M/s Galaxy Enterprises",
+      "agency": "Directorate of Enforcement, Government of India (ED)",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/32086658-db87-4d60-93c7-1853f4c5ab1d_11.pdf",
+      "date": "2026-12-23"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The Yanai Malai granite massif outside Madurai, Tamil Nadu. On Dec. 23, the Enforcement Directorate’s Madurai office provisionally attached ₹35.93 crore in real estate and fixed deposits tied to M/s Galaxy Enterprises and S.R. Kumar in an alleged ₹38.13 crore illegal granite quarrying case in Melur Taluk; allegations remain pending trial.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

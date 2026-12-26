@@ -1,0 +1,85 @@
+{
+  "id": "fc-2026-187",
+  "slug": "sebi-magnox-infraprojects-jyotiranjan-panda-final-order",
+  "publish_date": "2026-12-26T06:06:00-05:00",
+  "edition_date": "2026-12-26",
+  "city": "Mumbai",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Securities and Exchange Board of India (SEBI), Mumbai"
+  },
+  "category": "India & Securities Regulation",
+  "agencies": [
+    "SEBI",
+    "SAT"
+  ],
+  "docket_number": "QJA/MN/IMD/DoF-1/32904/2026-27 (Dec. 24, 2026)",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "SEBI FINAL ORDER · MUMBAI",
+  "headline": "Thirteen Years After Unregistered ₹2.31 Crore Share Sale, SEBI’s Christmas Eve Remand Order Re-Imposes 15% Interest Refund and 4-Year Market Ban",
+  "deck": "After the Securities Appellate Tribunal set aside a 2018 order for lack of service, SEBI Quasi-Judicial Authority N. Murugan issued a Dec. 24 final order holding former Magnox Infraprojects director Jyotiranjan Panda jointly and severally liable to repay investors—with ₹0 standalone civil penalty.",
+  "byline": "By The South Asia Bureau",
+  "dateline": "MUMBAI",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "live_updates": [
+    {
+      "text": "On Dec. 24, SEBI Quasi-Judicial Authority N. Murugan issued Final Order QJA/MN/IMD/DoF-1/32904/2026-27 against former Magnox Infraprojects Limited director Jyotiranjan Panda following an Oct. 15 remand from the Securities Appellate Tribunal.",
+      "ago": "Dec 24"
+    },
+    {
+      "text": "SEBI ordered Panda—jointly and severally with the company and other directors for collections during his tenure—to refund unregistered FY 2012–13 Redeemable Preference Share funds (part of ₹2.31 crore / ~$271K raised from 2,110 investors) with 15% annual interest, froze asset sales outside a nationalized-bank escrow, and imposed a 4-year post-refund market ban.",
+      "ago": "Dec 24"
+    }
+  ],
+  "financials": {
+    "amount_usd": 271127,
+    "amount_display": "₹2.31 Cr (~$271K) Unregistered Share Issuance (2,110 Investors)",
+    "fine_usd": 0,
+    "fine_display": "₹0 Standalone Civil Penalty (Joint & Several Refund + 15% Annual Interest Ordered)",
+    "fine_ratio_pct": 0.0,
+    "prison_months": 0,
+    "prison_display": "0 Days (Securities Market Ban Until 4 Years Post-Refund)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 77,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-26T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 42,
+      "no_admission": 15,
+      "accountability_gap": 20
+    },
+    "rationale": "More than 13 years after Magnox Infraprojects raised ₹2.31 crore (~$271K) from 2,110 investors in unregistered preference shares, SEBI’s post-remand Christmas Eve order imposed ₹0 in standalone civil penalties (0.0% fine ratio) and zero criminal custody alongside joint-and-several refund with 15% interest and a four-year post-refund market ban."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In Final Order QJA/MN/IMD/DoF-1/32904/2026-27 dated Dec. 24, 2026, SEBI Quasi-Judicial Authority N. Murugan issued fresh remedial directions against Jyotiranjan Panda, a former director of Magnox Infraprojects Limited (MIL), after the Securities Appellate Tribunal (SAT) on Oct. 15, 2026 set aside SEBI's Feb. 20, 2018 order against Panda because neither the show-cause notice nor the 2018 order had been served on him. MIL had mobilized Rs. 2.31 crore (~$271,127 at Rs. 85.2/USD) from 2,110 investors in FY 2012-13 through an unregistered public issue of Redeemable Preference Shares violating the Companies Act, 1956 and SEBI Act, 1992. Rejecting Panda's contention that mere directorship did not establish liability, SEBI held him to be an officer in default under Section 5(g) and Section 73(2) of the Companies Act, 1956, directing him jointly and severally with MIL and other directors to refund monies collected during his tenure with 15% annual interest, barring asset sales except into a nationalized-bank escrow account, mandating national newspaper notices within 15 days and a repayment report certified by two peer-reviewed Chartered Accountants within three months, and debarring him from the securities market until four years after refunds complete—with no separate adjudication monetary penalty or criminal referral in the order.",
+    "street_equivalent": "Participating as a board director while a company collects ₹2.31 crore from 2,110 small investors without a prospectus or exchange listing, winning a service-of-process remand eight years after SEBI’s 2018 order, and receiving a fresh refund-plus-15%-interest directive with ₹0 standalone punitive fine",
+    "street_sentence": "Joint-and-several refund of tenure-period collections plus 15% annual interest, asset-disposal restraint outside a nationalized-bank escrow, and a four-year securities market ban beginning only after full repayment—with zero standalone civil penalty and zero prison time"
+  },
+  "sources": [
+    {
+      "title": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited (QJA/MN/IMD/DoF-1/32904/2026-27)",
+      "agency": "Securities and Exchange Board of India (SEBI)",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-mr-jyotiranjan-panda-in-the-matter-of-magnox-infraprojects-limited_106490.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "SEBI Final Order PDF (ORDER_1798116428.pdf — QJA/MN/IMD/DoF-1/32904/2026-27)",
+      "agency": "Securities and Exchange Board of India (SEBI)",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/ORDER_1798116428.pdf",
+      "date": "2026-12-24"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "SEBI Bhavan in Mumbai’s Bandra Kurla Complex, where Quasi-Judicial Authority N. Murugan signed Final Order QJA/MN/IMD/DoF-1/32904/2026-27 on Dec. 24 ordering former Magnox Infraprojects director Jyotiranjan Panda to refund FY 2012–13 preference-share proceeds with 15% annual interest and barring him from the securities market for four years post-refund.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

@@ -159,6 +159,22 @@
     "toySubtext": "A$0 FINE · 0 EXECS BARRED",
     "alt": "Impressionist oil painting of the Barangaroo waterfront financial towers in Sydney at sunset, illustrating ASIC's cancellation of AFS Licence 398104 held by CFD issuer GFA Capital Markets Ltd."
   },
+  "asic-holiday-cyber-shutdown-online-registers-opinion": {
+    "refImage": "/paint-refs/asic-holiday-cyber-shutdown-online-registers-opinion.jpg",
+    "subject": "Martin Place in Sydney's financial district",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sydney_Martin_Place_seen_from_Pitt_Street_to_the_east.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.5,
+      "v": 0.52
+    },
+    "paletteMood": "monochrome-noir",
+    "toyKind": "redaction",
+    "toyText": "12-DAY BLACKOUT",
+    "toySubtext": "REGISTERS OFFLINE · 0 FEES",
+    "alt": "Monochrome impressionist oil study of Martin Place in Sydney's central financial district, accompanying an Opinion column on ASIC's 12-day holiday cyber-defence shutdown of its online registers and filing portals."
+  },
   "asic-noumi-freedom-foods-rory-macleod-penalty": {
     "refImage": "/paint-refs/asic-noumi-freedom-foods-rory-macleod-penalty.jpg",
     "subject": "Law Courts Building foyer at Queens Square, Sydney",
@@ -1103,6 +1119,22 @@
     "toySubtext": "JURY VERDICT · 7 YRS",
     "alt": "Impressionist oil study of a glossy black contactless payment smart ring on a finger, illustrating the seven-year federal prison sentence of ESOS Rings chief executive Michelle Bisnoff."
   },
+  "doj-michelle-simmons-why-not-prosper-nonprofit-plea": {
+    "refImage": "/paint-refs/doj-michelle-simmons-why-not-prosper-nonprofit-plea.jpg",
+    "subject": "James A. Byrne United States Courthouse, Philadelphia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_A._Byrne_United_States_Courthouse_(53590173061).jpg",
+    "sourceLicense": "CC BY 2.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.56,
+      "v": 0.42
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "stamp",
+    "toyText": "GUILTY PLEA",
+    "toySubtext": "$1.1M CHARITY TO CASINO",
+    "alt": "Impressionist oil study of the James A. Byrne United States Courthouse in Philadelphia, illustrating the wire-fraud guilty plea of Why Not Prosper founder Michelle Anne Simmons."
+  },
   "doj-philips-respironics-335m-recalled-cpap-dpa": {
     "refImage": "/paint-refs/doj-philips-respironics-335m-recalled-cpap-dpa.jpg",
     "subject": "Philips global headquarters at Prinses Irenestraat 59, Amsterdam",
@@ -1230,6 +1262,22 @@
     "toyText": "$275M REPORTED",
     "toySubtext": "$131M ACTUAL · INDICTED",
     "alt": "Impressionist oil painting of a burnished copper whiskey pot still at Nearest Green Distillery in Shelbyville, Tennessee, accompanying coverage of the S.D.N.Y. indictment and SEC complaint against Uncle Nearest co-founders Fawn and Keith Weaver."
+  },
+  "doj-sharon-jackson-indianapolis-daycare-downspout-sentenced": {
+    "refImage": "/paint-refs/doj-sharon-jackson-indianapolis-daycare-downspout-sentenced.jpg",
+    "subject": "Birch Bayh Federal Building and U.S. Courthouse, Indianapolis",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birch_Bayh_U.S._Courthouse_and_Post_Office.jpg",
+    "sourceLicense": "Public Domain",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.46,
+      "v": 0.48
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "envelopes",
+    "toyText": "8 MOS PRISON",
+    "toySubtext": "$664K · CASH BY DOWNSPOUT",
+    "alt": "Impressionist oil study of the Birch Bayh Federal Building and United States Courthouse in Indianapolis, illustrating the federal sentencing of former daycare operator Sharon Jackson."
   },
   "doj-theodore-woo-hedge-fund-cfo-sentenced": {
     "refImage": "/paint-refs/doj-theodore-woo-hedge-fund-cfo-sentenced.jpg",
@@ -1855,6 +1903,22 @@
     "toySubtext": "1,198 KG PROBE · ALLEGED",
     "alt": "Impressionist oil still life of gold bangles, illustrating India’s Directorate of Enforcement PMLA investigation into an alleged 1,198-kilogram duty-free gold diversion in Chennai, Rajkot, and Kolkata."
   },
+  "india-ed-galaxy-enterprises-madurai-granite-pmla-attachment": {
+    "refImage": "/paint-refs/india-ed-galaxy-enterprises-madurai-granite-pmla-attachment.jpg",
+    "subject": "Yanai Malai granite massif outside Madurai, Tamil Nadu",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_hill_with_lotus_pond_Yanai_Malai_Madurai.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.56,
+      "v": 0.38
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "coins",
+    "toyText": "₹35.93CR ATTACHED",
+    "toySubtext": "19,067M³ GRANITE ALLEGED",
+    "alt": "Impressionist oil painting of the Yanai Malai granite massif near Madurai, Tamil Nadu, illustrating the Enforcement Directorate's provisional PMLA attachment of ₹35.93 crore in the M/s Galaxy Enterprises quarrying probe."
+  },
   "india-ed-idfc-first-bank-public-funds-attachment": {
     "refImage": "/paint-refs/india-ed-idfc-first-bank-public-funds-attachment.jpg",
     "subject": "Secretariat Building, Chandigarh Capitol Complex",
@@ -2286,6 +2350,22 @@
     "toyText": "₹10L OATH PENALTY",
     "toySubtext": "FRONT-RUNNING DROPPED · ₹0",
     "alt": "Impressionist oil study of the National Stock Exchange of India headquarters in Mumbai, accompanying coverage of SEBI's adjudication order dropping front-running charges against Kanodia Stock Broking while fining a client dealer ₹10 lakh for false testimony."
+  },
+  "sebi-magnox-infraprojects-jyotiranjan-panda-final-order": {
+    "refImage": "/paint-refs/sebi-magnox-infraprojects-jyotiranjan-panda-final-order.jpg",
+    "subject": "SEBI Bhavan headquarters at Bandra Kurla Complex, Mumbai",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_New_SEBI_building_in_BKC_(305802417).jpg",
+    "sourceLicense": "CC BY-SA 2.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.46,
+      "v": 0.38
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "gavel-ripple",
+    "toyText": "13-YR REMAND ORDER",
+    "toySubtext": "15% INTEREST · 4-YR BAN",
+    "alt": "Impressionist oil painting of SEBI Bhavan in Mumbai at night, illustrating SEBI's December 24 post-remand final order against former Magnox Infraprojects director Jyotiranjan Panda."
   },
   "sec-abshier-weimar-republic-bond-fraud": {
     "refImage": "/paint-refs/sec-abshier-weimar-republic-bond-fraud.jpg",

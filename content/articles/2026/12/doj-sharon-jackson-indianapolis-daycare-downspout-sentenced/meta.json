@@ -1,0 +1,79 @@
+{
+  "id": "fc-2026-186",
+  "slug": "doj-sharon-jackson-indianapolis-daycare-downspout-sentenced",
+  "publish_date": "2026-12-26T06:04:00-05:00",
+  "edition_date": "2026-12-26",
+  "city": "Indianapolis",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of Indiana (Indianapolis)"
+  },
+  "category": "Government Program & Tax Fraud",
+  "agencies": [
+    "DOJ",
+    "USAO-SDIN"
+  ],
+  "docket_number": "U.S. v. Sharon Jackson (S.D. Ind., Sentenced Dec. 2026)",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "PROGRAM FRAUD SENTENCING · S.D. IND.",
+  "headline": "Daycare Operator Who Hid Parent Kickbacks Behind a Downspout Gets 8 Months in Prison for $664,296 Subsidy and Tax Scheme",
+  "deck": "Sharon Jackson pleaded guilty to wire fraud and failing to file federal tax returns after swiping Hoosier Works cards for phantom children across three Indianapolis centers; she was ordered to pay $664,296.07 in restitution.",
+  "byline": "By The Courts & White-Collar Desk",
+  "dateline": "INDIANAPOLIS",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "live_updates": [
+    {
+      "text": "On Dec. 23, the U.S. Attorney’s Office for the Southern District of Indiana announced that Sharon Jackson, 61, of Pendleton, Ind., was sentenced to 8 months in federal prison, 1 year of supervised release, and $664,296.07 in restitution.",
+      "ago": "Dec 23"
+    },
+    {
+      "text": "Jackson pleaded guilty to wire fraud and failure to file federal income tax returns after defrauding the Child Care and Development Fund (~$352,880), the Child and Adult Care Food Program, and the IRS (~$287,000 in unpaid taxes).",
+      "ago": "Dec 23"
+    }
+  ],
+  "financials": {
+    "amount_usd": 664296,
+    "amount_display": "$664,296 Government Subsidy & Tax Fraud",
+    "fine_usd": 664296,
+    "fine_display": "$664,296.07 Federal Restitution Ordered",
+    "fine_ratio_pct": 100.0,
+    "prison_months": 8,
+    "prison_display": "8 Months Federal Prison + 1 Year Supervised Release",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 21,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-26T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 5,
+      "no_admission": 0,
+      "accountability_gap": 16
+    },
+    "rationale": "After pleading guilty to wire fraud and failing to file federal tax returns across an eight-year childcare-voucher and tax-evasion scheme totaling $664,296.07, Sharon Jackson was ordered to pay full restitution (100.0% recovery) with no separate punitive fine and received an eight-month federal prison term."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 23, 2026, the U.S. Attorney's Office for the Southern District of Indiana announced that Sharon Jackson, 61, of Pendleton, Indiana, was sentenced to eight months in federal prison followed by one year of supervised release and ordered to pay $664,296.07 in restitution after pleading guilty to wire fraud and failure to file a tax return. Between 2016 and 2024, Jackson operated three Indianapolis childcare facilities—Precious Hearts of Solid Rock, Greater St. Mark Five-Star Ministry, and Little Angels of Precious Hearts—where she used parents' Hoosier Works Child Care cards and hundreds of automated phone entries to bill the Child Care and Development Fund (~$352,880) and the Child and Adult Care Food Program for absent children and non-existent meals, splitting proceeds with participating parents via Cash App or cash hidden behind a downspout at the facility. She also failed to file federal income tax returns for 2018 and 2020 through 2023, leaving nearly $287,000 in unpaid federal taxes.",
+    "street_equivalent": "Operating three childcare centers for eight years, clocking nonexistent children in and out on state voucher cards, leaving kickback cash tucked behind a rain downspout, and skipping five years of federal tax returns to the tune of $664,296.07",
+    "street_sentence": "Eight months in federal prison, one year of supervised release, and $664,296.07 in restitution—an effective custodial rate of roughly $83,037 per month served"
+  },
+  "sources": [
+    {
+      "title": "Former Indianapolis Daycare Operator Sentenced to Federal Prison for Government Program Fraud",
+      "agency": "U.S. Attorney’s Office, Southern District of Indiana (DOJ)",
+      "url": "https://www.justice.gov/usao-sdin/pr/former-indianapolis-daycare-operator-sentenced-federal-prison-government-program-fraud",
+      "date": "2026-12-23"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "The Birch Bayh Federal Building and United States Courthouse in downtown Indianapolis, where former childcare operator Sharon Jackson was sentenced to eight months in federal prison and ordered to pay $664,296.07 in restitution for wire fraud and failing to file federal tax returns.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

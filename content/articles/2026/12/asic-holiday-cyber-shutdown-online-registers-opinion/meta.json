@@ -1,0 +1,58 @@
+{
+  "id": "fc-2026-188",
+  "slug": "asic-holiday-cyber-shutdown-online-registers-opinion",
+  "publish_date": "2026-12-26T06:08:00-05:00",
+  "edition_date": "2026-12-26",
+  "city": "Sydney",
+  "edition": "apac",
+  "jurisdiction": {
+    "country_iso": "AU",
+    "venue": "Australian Securities and Investments Commission (ASIC), Sydney"
+  },
+  "category": "Opinion",
+  "agencies": [
+    "ASIC",
+    "ASD"
+  ],
+  "docket_number": "ASIC Statement: Temporary Changes to ASIC Online Services (Dec. 23, 2026)",
+  "legal_stage": "interim_order",
+  "template": "opinion",
+  "eyebrow": "OPINION",
+  "headline": "Australia’s Corporate Watchdog Unplugged Its Own Registers for Twelve Days — and Waived Late Fees for the Holidays",
+  "deck": "Acting on Australian Signals Directorate cyber-threat advice, ASIC suspended its online company registers, portals, and filing systems from Dec. 23 through Jan. 4, offering a revealing portrait of how brittle public corporate-transparency infrastructure remains.",
+  "byline": "By The Editorial Board",
+  "dateline": "SYDNEY",
+  "read_time_min": 3,
+  "layout_slot": "rail-opinion",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "12-Day Corporate Registry & Portal Blackout",
+    "fine_usd": null,
+    "fine_display": "A$0 (Late Fees & Lodgement Enforcement Waived)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "None (Precautionary Cyber-Defence Suspension)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In a statement published Dec. 23, 2026, the Australian Securities and Investments Commission (ASIC) announced it was temporarily suspending its online registers, portals, and transactional filing services from 5:00 p.m. on Dec. 23, 2026 until 9:00 a.m. on Jan. 4, 2027, citing advice from the Australian Signals Directorate (ASD) and the Australian Government to reduce its cyber attack surface and protect system data. During the 12-day shutdown, businesses, financial institutions, and the public cannot search ASIC's online registers, register companies or business names, update corporate details, or lodge regulatory reports, while ASIC pledged not to pursue late fees or take regulatory action for lodgements or annual reviews delayed by the outage.",
+    "street_equivalent": "Telling every licensed company in a G20 economy that cyber resilience and statutory filing deadlines are non-negotiable, then switching off the entire national corporate registry for twelve days over Christmas and New Year on signals-intelligence advice",
+    "street_sentence": "Late fees and regulatory enforcement waived for affected holiday lodgements while ASIC hardens its systems through Jan. 4, 2027"
+  },
+  "sources": [
+    {
+      "title": "ASIC Statement — Temporary changes to ASIC online services",
+      "agency": "Australian Securities and Investments Commission (ASIC)",
+      "url": "https://www.asic.gov.au/about-asic/news-centre/news-items/asic-statement-temporary-changes-to-asic-online-services",
+      "date": "2026-12-23"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "monochrome",
+    "caption": "Martin Place in Sydney’s central financial district. Acting on Australian Signals Directorate cyber-threat advice, the Australian Securities and Investments Commission suspended its online registers, portals, and filing systems for twelve days from Dec. 23 through Jan. 4, 2027, waiving late fees for delayed lodgements.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

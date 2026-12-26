@@ -1,0 +1,69 @@
+{
+  "id": "fc-2026-185",
+  "slug": "doj-michelle-simmons-why-not-prosper-nonprofit-plea",
+  "publish_date": "2026-12-26T06:02:00-05:00",
+  "edition_date": "2026-12-26",
+  "city": "Philadelphia",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Eastern District of Pennsylvania (Philadelphia)"
+  },
+  "category": "Nonprofit Embezzlement & Wire Fraud",
+  "agencies": [
+    "DOJ",
+    "USAO-EDPA",
+    "FBI"
+  ],
+  "docket_number": "U.S. v. Michelle Anne Simmons (E.D. Pa., Guilty Plea Dec. 21, 2026)",
+  "legal_stage": "guilty_plea",
+  "template": "news",
+  "eyebrow": "NONPROFIT EMBEZZLEMENT · E.D. PA.",
+  "headline": "Founder of Philadelphia Reentry Nonprofit Pleads Guilty to Embezzling $1.1 Million for Casinos, Sportsbooks, and an Alaska Cruise",
+  "deck": "Michelle Anne Simmons, founder and C.E.O. of Why Not Prosper—a charity serving formerly incarcerated women—admitted diverting grants and donations for nearly seven years and handing forged contractor receipts to the F.B.I.",
+  "byline": "By The Courts & White-Collar Desk",
+  "dateline": "PHILADELPHIA",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 21 (announced Dec. 22 by U.S. Attorney David Metcalf), Michelle Anne Simmons, 58, of Norristown, Pa., pleaded guilty before U.S. District Judge Joel H. Slomsky to two counts of wire fraud.",
+      "ago": "Dec 22"
+    },
+    {
+      "text": "Prosecutors say Simmons embezzled roughly $1.1 million from Why Not Prosper between August 2019 and April 2026 to fund casino gambling, online sportsbooks, and an 8-day $4,060 Alaska cruise; sentencing is set for April 2, 2027.",
+      "ago": "Dec 22"
+    }
+  ],
+  "financials": {
+    "amount_usd": 1100000,
+    "amount_display": "$1.1M Embezzled From Reentry Nonprofit",
+    "fine_usd": null,
+    "fine_display": "Pending Sentencing (Apr. 2, 2027)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Sentencing (Up to 20 Years Per Count)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 22, 2026, U.S. Attorney David Metcalf for the Eastern District of Pennsylvania announced that Michelle Anne Simmons, 58, of Norristown, Pa., founder and CEO of the Philadelphia nonprofit Why Not Prosper, pleaded guilty before U.S. District Judge Joel H. Slomsky to two counts of wire fraud. Between August 2019 and April 2026, Simmons embezzled approximately $1.1 million in grants, donations, and loans intended for incarcerated and formerly incarcerated women, funneling the money into ATM withdrawals and cash advances at regional and out-of-state casinos including Valley Forge Casino, online sportsbook accounts, and an 8-day $4,060 Alaskan cruise. To conceal the theft, Simmons fabricated false receipts characterizing casino and personal expenses as payments to employees and contractors and submitted the falsified paperwork to the FBI. Each wire fraud count carries a statutory maximum of 20 years in prison; sentencing is scheduled for April 2, 2027.",
+    "street_equivalent": "Taking $1.1 million in grants and charitable donations raised to help formerly incarcerated women rebuild their lives, routing it into casino ATMs, online sportsbooks, and an Alaskan cruise, and handing fabricated contractor invoices to federal investigators",
+    "street_sentence": "Pleaded guilty to two counts of wire fraud before Judge Joel H. Slomsky; sentencing set for April 2, 2027 with up to 20 years statutory maximum per count"
+  },
+  "sources": [
+    {
+      "title": "Founder and CEO of Philadelphia Non-Profit Pleads Guilty to Defrauding the Organization of More Than $1 Million",
+      "agency": "U.S. Attorney’s Office, Eastern District of Pennsylvania (DOJ)",
+      "url": "https://www.justice.gov/usao-edpa/pr/founder-and-ceo-philadelphia-non-profit-pleads-guilty-defrauding-organization-more",
+      "date": "2026-12-22"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The James A. Byrne United States Courthouse in Philadelphia, where Why Not Prosper founder and C.E.O. Michelle Anne Simmons pleaded guilty before U.S. District Judge Joel H. Slomsky to two counts of wire fraud for embezzling roughly $1.1 million from her reentry charity.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
