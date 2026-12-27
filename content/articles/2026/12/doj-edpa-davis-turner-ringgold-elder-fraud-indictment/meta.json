@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-193",
+  "slug": "doj-edpa-davis-turner-ringgold-elder-fraud-indictment",
+  "publish_date": "2026-12-27T06:08:00-05:00",
+  "edition_date": "2026-12-27",
+  "city": "Philadelphia",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Eastern District of Pennsylvania (Philadelphia)"
+  },
+  "category": "Wire Fraud & Identity Theft",
+  "agencies": [
+    "DOJ",
+    "USAO-EDPA"
+  ],
+  "docket_number": "U.S. v. Detoine Davis, Michael Turner & Anthony Ringgold (E.D. Pa., Indicted Dec. 2026)",
+  "legal_stage": "indicted",
+  "template": "news",
+  "eyebrow": "FEDERAL INDICTMENT · E.D. PA.",
+  "headline": "Spoofed Bank and Utility Calls, Doorstep Debit-Card Couriers, and Business-Account Money Orders: Three Philadelphia Men Indicted in $600,000+ Senior Fraud Ring",
+  "deck": "Federal prosecutors charged Detoine Davis, Michael Turner, and Anthony Ringgold across 11 wire-fraud counts, alleging a two-year impersonation scheme that used credit reports and utility names like PECO and PGW to target over 150 elderly residents.",
+  "byline": "By The Courts & Financial Crime Desk",
+  "dateline": "PHILADELPHIA",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "live_updates": [
+    {
+      "text": "On Dec. 23, the U.S. Attorney’s Office for the Eastern District of Pennsylvania announced a federal grand jury indictment charging Detoine Davis, 42, Michael Turner, 45, and Anthony Ringgold, 44, with 11 counts of wire fraud.",
+      "ago": "Dec 23"
+    },
+    {
+      "text": "Prosecutors allege the two-year operation (May 2024–May 20, 2026) targeted more than 150 seniors in their 70s and 80s for over $600,000, with Davis and Turner also facing multiple counts of aggravated identity theft.",
+      "ago": "Dec 23"
+    }
+  ],
+  "financials": {
+    "amount_usd": 600000,
+    "amount_display": "$600,000+ Alleged Losses Across 150+ Elderly Victims",
+    "fine_usd": null,
+    "fine_display": "Pending Trial (11 Wire Fraud Counts + Aggravated Identity Theft)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial (Up to 20 Years Statutory Max per Wire Fraud Count)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 23, 2026, the U.S. Attorney's Office for the Eastern District of Pennsylvania announced a federal grand jury indictment charging three Philadelphia men—Detoine Davis (42), Michael Turner alias 'Mizz' (45), and Anthony Ringgold alias 'Spark' (44)—with 11 counts of wire fraud, plus multiple counts of aggravated identity theft against Davis and Turner. Prosecutors allege that from roughly May 2024 through May 20, 2026, the trio targeted more than 150 elderly Philadelphia-area residents, mostly in their 70s and 80s, stealing over $600,000. According to the indictment, Davis used online databases and credit reports to identify seniors and their banks or public utilities (including PECO, PGW, and the water department), spoofed caller IDs to claim an account issue required a debit-card replacement, extracted PINs, dispatched couriers such as Turner to victims' homes to pick up their cards, and relied on Ringgold to purchase money orders, deposit them into a business bank account, and withdraw cash to launder the proceeds. All charges remain allegations pending trial.",
+    "street_equivalent": "Mining credit reports to find seniors in their 70s and 80s, spoofing bank and utility caller IDs to send doorstep couriers to swap out their debit cards and PINs, and washing more than $600,000 through money orders and a business bank account",
+    "street_sentence": "Federal grand jury indictment on 11 counts of wire fraud plus aggravated identity theft counts; all three defendants remain presumed innocent unless proven otherwise at trial"
+  },
+  "sources": [
+    {
+      "title": "Three Philadelphia Men Indicted in Elder Fraud Scheme That Targeted More Than 150 Area Victims",
+      "agency": "U.S. Attorney’s Office, Eastern District of Pennsylvania (DOJ)",
+      "url": "https://www.justice.gov/usao-edpa/pr/three-philadelphia-men-indicted-elder-fraud-scheme-targeted-more-150-area-victims",
+      "date": "2026-12-23"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Philadelphia City Hall rising at the end of Broad Street. On Dec. 23, federal prosecutors in the Eastern District of Pennsylvania announced an 11-count wire-fraud indictment accusing three Philadelphia men of running a $600,000+ bank and utility impersonation ring targeting over 150 seniors; all defendants are presumed innocent pending trial.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

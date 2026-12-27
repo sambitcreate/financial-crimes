@@ -751,6 +751,22 @@
     "toySubtext": "STATUTORY MAX · W.D. TEX.",
     "alt": "Impressionist oil painting of the Hipolito F. Garcia Federal Building and U.S. Courthouse in San Antonio, Texas, illustrating the 20-year statutory maximum prison sentence handed to DJE Texas Management Group CEO Devin Ward Elder."
   },
+  "doj-edpa-davis-turner-ringgold-elder-fraud-indictment": {
+    "refImage": "/paint-refs/doj-edpa-davis-turner-ringgold-elder-fraud-indictment.jpg",
+    "subject": "Philadelphia City Hall, Broad Street, Philadelphia",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:City_Hall,_Philadelphia_PA.jpg",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.44
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "envelopes",
+    "toyText": "$600K+ ALLEGED",
+    "toySubtext": "INDICTED · PENDING TRIAL",
+    "alt": "Impressionist oil study of Philadelphia City Hall rising down Broad Street, illustrating the federal wire-fraud indictment of three Philadelphia men in an alleged $600,000 elder impersonation scheme."
+  },
   "doj-el-bey-glasgow-21m-trust-tax-refund-indictment": {
     "refImage": "/paint-refs/doj-el-bey-glasgow-21m-trust-tax-refund-indictment.jpg",
     "subject": "Internal Revenue Service Building, Federal Triangle, Washington, D.C.",
@@ -1166,6 +1182,22 @@
     "toyText": "12 YRS · $352 BTC",
     "toySubtext": "$24M PONZI · 15 COUNTS",
     "alt": "Impressionist oil painting of the Lloyd D. George United States Courthouse in Las Vegas, where Brent C. Kovar was sentenced to 12 years in federal prison for a $24 million cryptocurrency Ponzi scheme."
+  },
+  "doj-rashid-naqvi-covid-test-kits-medicare-sentenced": {
+    "refImage": "/paint-refs/doj-rashid-naqvi-covid-test-kits-medicare-sentenced.jpg",
+    "subject": "Thomas F. Eagleton United States Courthouse, St. Louis",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_F._Eagleton_U.S._Courthouse_(2012).jpg",
+    "sourceLicense": "Public Domain",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.46,
+      "v": 0.36
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "gavel-ripple",
+    "toyText": "22,898 FAKE CLAIMS",
+    "toySubtext": "41 MOS PRISON · $1.97M",
+    "alt": "Impressionist oil study of the Thomas F. Eagleton United States Courthouse in St. Louis, illustrating the 41-month federal prison sentence of lab owner Rashid Naqvi in a $1.97 million Medicare COVID-19 test-kit fraud case."
   },
   "doj-richard-keech-medicare-hospice-94-percent-alive": {
     "refImage": "/paint-refs/doj-richard-keech-medicare-hospice-94-percent-alive.jpg",
@@ -1951,6 +1983,22 @@
     "toySubtext": "FRANCE REFERRAL · PMLA",
     "alt": "Impressionist oil study of the red Indo-Saracenic domes of the Madras High Court in Chennai, accompanying coverage of the Enforcement Directorate's ₹12.64 crore provisional attachment of Hotel Le Royale Palace in Karaikal."
   },
+  "india-ed-korvio-coin-atul-sood-crypto-ponzi-complaint": {
+    "refImage": "/paint-refs/india-ed-korvio-coin-atul-sood-crypto-ponzi-complaint.jpg",
+    "subject": "Viceregal Lodge (Rashtrapati Niwas), Shimla",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vice_Regal_Lodge(Rashtrapati_Niwas).jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.45
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "crash-line",
+    "toyText": "$219M TOKEN CHURN",
+    "toySubtext": "PMLA COMPLAINT · PENDING",
+    "alt": "Impressionist oil study of the historic Viceregal Lodge in Shimla, illustrating India's Enforcement Directorate filing a second supplementary PMLA prosecution complaint in the alleged ₹500 crore Korvio Coin cryptocurrency scheme."
+  },
   "india-ed-mehul-choksi-pnb-fugitive-economic-offender": {
     "refImage": "/paint-refs/india-ed-mehul-choksi-pnb-fugitive-economic-offender.jpg",
     "subject": "Punjab National Bank Headquarters, New Delhi",
@@ -1998,6 +2046,22 @@
     "toyText": "₹48,000 CR PROBE",
     "toySubtext": "ARRESTED · 14-DAY REMAND",
     "alt": "Impressionist oil painting of the Supreme Court of India in New Delhi, illustrating the Enforcement Directorate PMLA arrest of Barinder Kaur in the PACL collective investment scheme investigation."
+  },
+  "india-ed-ravi-anand-epfo-commissioner-bribery-pmla": {
+    "refImage": "/paint-refs/india-ed-ravi-anand-epfo-commissioner-bribery-pmla.jpg",
+    "subject": "High Court of Himachal Pradesh, Shimla",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:High_Court_of_Himachal_Pradesh.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.54,
+      "v": 0.44
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "coins",
+    "toyText": "ZERO ATM TRAILS",
+    "toySubtext": "PMLA COMPLAINT · PENDING",
+    "alt": "Impressionist oil study of the High Court of Himachal Pradesh in Shimla, illustrating the Enforcement Directorate's PMLA prosecution complaint against former Baddi EPFO official Ravi Anand and two co-accused."
   },
   "india-ed-royal-twinkle-citrus-ponzi-attachment": {
     "refImage": "/paint-refs/india-ed-royal-twinkle-citrus-ponzi-attachment.jpg",
@@ -2526,6 +2590,22 @@
     "toyText": "$15M ESCROW SUIT",
     "toySubtext": "S.E.C. COMPLAINT · N.D. GA",
     "alt": "Impressionist oil study of the Richard B. Russell Federal Building and United States Courthouse in Atlanta, illustrating the S.E.C.'s civil complaint against Michael P. Hanlon and J. Streicher Financial, LLC."
+  },
+  "sec-leonela-duarte-mj-capital-ponzi-judgment": {
+    "refImage": "/paint-refs/sec-leonela-duarte-mj-capital-ponzi-judgment.jpg",
+    "subject": "Wilkie D. Ferguson Jr. United States Courthouse, Miami",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Federal_Courthouse_in_Miami.jpg",
+    "sourceLicense": "Public Domain",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.46
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "stamp",
+    "toyText": "$175K CIVIL FINE",
+    "toySubtext": "NO ADMISSION · 0 PRISON",
+    "alt": "Impressionist oil study of the Wilkie D. Ferguson Jr. United States Courthouse in the Southern District of Florida, illustrating the SEC's $1.29 million final civil judgment against unregistered sales agent Leonela M. Duarte without admission."
   },
   "sec-morgan-stanley-swap-reporting-zero-penalty": {
     "refImage": "/paint-refs/sec-morgan-stanley-swap-reporting-zero-penalty.jpg",

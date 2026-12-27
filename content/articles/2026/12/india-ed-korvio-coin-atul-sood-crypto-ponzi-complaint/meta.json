@@ -1,0 +1,69 @@
+{
+  "id": "fc-2026-189",
+  "slug": "india-ed-korvio-coin-atul-sood-crypto-ponzi-complaint",
+  "publish_date": "2026-12-27T06:00:00-05:00",
+  "edition_date": "2026-12-27",
+  "city": "Shimla",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Special Court (PMLA), Shimla · Directorate of Enforcement (ED), Shimla Sub-Zonal Office"
+  },
+  "category": "Crypto & Ponzi Schemes",
+  "agencies": [
+    "ED",
+    "Himachal Pradesh Police",
+    "Punjab Police"
+  ],
+  "docket_number": "ED Shimla 2nd Supplementary Prosecution Complaint (PMLA, 2002 · Dec. 22, 2026)",
+  "legal_stage": "indicted",
+  "template": "news",
+  "eyebrow": "CRYPTO PMLA COMPLAINT · SHIMLA",
+  "headline": "248,000 Investors, $219 Million in Token Churn, and Dubai Promotional Seminars After the FIRs: India’s E.D. Charges Associate in ₹500 Crore Korvio Coin Case",
+  "deck": "The Enforcement Directorate’s Shimla office filed a second supplementary PMLA prosecution complaint against Atul Sood, alleging he continued flying to Dubai to organize events for fugitive promoter Subhash Sharma even after police registered fraud FIRs.",
+  "byline": "By The South Asia & Crypto Desk",
+  "dateline": "SHIMLA",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "live_updates": [
+    {
+      "text": "On Dec. 22, ED’s Shimla Sub-Zonal Office filed its second supplementary prosecution complaint under the PMLA against Atul Sood, who has been in judicial custody since his Oct. 29 arrest.",
+      "ago": "Dec 22"
+    },
+    {
+      "text": "Recovered digital evidence points to more than 2.48 lakh (248,000+) affected users and transactions exceeding $219 million across Korvio, DGT, Hypenext, and A-Global, with estimated investor losses of roughly ₹500 crore (~$58.69M).",
+      "ago": "Dec 22"
+    }
+  ],
+  "financials": {
+    "amount_usd": 58685446,
+    "amount_display": "₹500 Cr (~$58.69M) Est. Investor Loss ($219M+ Token Transactions)",
+    "fine_usd": null,
+    "fine_display": "Pending Trial (₹63.79 Cr / ~$7.49M Attached + ₹2.2 Cr Seized)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial (Atul Sood & 5 Other Associates Arrested; Subhash Sharma in Dubai)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In a Dec. 22, 2026 press release, India's Directorate of Enforcement (ED), Shimla Sub-Zonal Office, announced the filing of a second supplementary prosecution complaint under the Prevention of Money Laundering Act (PMLA), 2002 before the Special Court (PMLA) in Shimla against Atul Sood, an alleged close associate of Dubai-based promoter Subhash Sharma. Based on Himachal Pradesh and Punjab police FIRs, ED alleges that starting in 2018 Sharma and co-accused—including Hem Raj, Milan Garg, Sukhdev Thakur, and Abhishek Sharma—operated multi-level marketing cryptocurrency schemes (Korvio Coin/KRO, DGT, Hypenext, and A-Global) via domains such as korvio.io and voscrow.com hosted on DigitalOcean servers, inducing more than 2.48 lakh investors into over $219 million in transactions and roughly Rs. 500 crore (~$58.69M at Rs. 85.2/USD) in estimated losses before deleting digital records. ED alleges Sood traveled to Dubai to meet Sharma and organize promotional conferences even after police FIRs were registered; he was arrested and produced before the Special Court on Oct. 29, 2026 and remains in judicial custody. Earlier actions yielded Rs. 2.2 crore in seized movable assets and a Nov. 25, 2026 Provisional Attachment Order covering 26 immovable properties and one movable property worth Rs. 63.79 crore (~$7.49M). All allegations remain pending trial.",
+    "street_equivalent": "Launching a multi-level cryptocurrency token scheme across four rotating platforms that draws 248,000 investors and $219 million in transactions, deleting domain records when losses hit ₹500 crore, and allegedly continuing to fly to Dubai to organize promotional conferences after police FIRs are filed",
+    "street_sentence": "Second supplementary PMLA prosecution complaint pending trial in Shimla, with ₹63.79 crore provisionally attached and ₹2.2 crore seized; all accused remain presumed innocent until proven otherwise in court"
+  },
+  "sources": [
+    {
+      "title": "ED Shimla Press Release (22.12.2026): 2nd Supplementary Prosecution Complaint filed against Atul Sood in ₹500 Crore Korvio Coin cryptocurrency fraud case",
+      "agency": "Directorate of Enforcement, Government of India (ED)",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/220e18c0-ceae-4e3b-8e90-c4617cd0f586_5.pdf",
+      "date": "2026-12-22"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The historic Viceregal Lodge (Rashtrapati Niwas) in Shimla, Himachal Pradesh, where the Enforcement Directorate’s Shimla Sub-Zonal Office filed its second supplementary PMLA prosecution complaint on Dec. 22 against Atul Sood in the alleged ₹500 crore Korvio Coin cryptocurrency scheme; charges remain pending trial.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

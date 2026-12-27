@@ -1,0 +1,78 @@
+{
+  "id": "fc-2026-190",
+  "slug": "sec-leonela-duarte-mj-capital-ponzi-judgment",
+  "publish_date": "2026-12-27T06:02:00-05:00",
+  "edition_date": "2026-12-27",
+  "city": "Fort Lauderdale",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of Florida"
+  },
+  "category": "Securities & Ponzi Schemes",
+  "agencies": [
+    "SEC"
+  ],
+  "docket_number": "No. 0:24-cv-61772-WPD (S.D. Fla.) · SEC LR-26728",
+  "legal_stage": "settlement",
+  "template": "news",
+  "eyebrow": "SEC FINAL JUDGMENT · S.D. FLA.",
+  "headline": "Sales Agent Who Allegedly Took $1.6 Million in Commissions on $1.8 Million Raised for $196 Million Ponzi Settles With $175,000 Penalty and Zero Prison",
+  "deck": "Without admitting the SEC’s allegations in the MJ Capital Funding merchant-cash-advance collapse, unregistered promoter Leonela M. Duarte consented to a $1.29 million final civil judgment covering disgorgement, interest, and a $175,000 fine.",
+  "byline": "By The Wall Street & Courts Desk",
+  "dateline": "FORT LAUDERDALE, Fla.",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 22, the SEC announced that the U.S. District Court for the Southern District of Florida entered a final civil judgment on Dec. 7 against sales agent Leonela M. Duarte in Litigation Release No. 26728.",
+      "ago": "Dec 22"
+    },
+    {
+      "text": "Without admitting the complaint’s allegations, Duarte was ordered to pay $854,279.09 in disgorgement, $257,806.04 in prejudgment interest, and a $175,000 civil penalty ($1,287,085.13 total) with permanent securities-registration injunctions.",
+      "ago": "Dec 22"
+    }
+  ],
+  "financials": {
+    "amount_usd": 1800000,
+    "amount_display": "$1.8M+ Raised by Duarte ($1.6M Alleged Commissions; $196M Overall Ponzi)",
+    "fine_usd": 1287085,
+    "fine_display": "$1.29M Total Civil Judgment ($854K Disgorgement + $258K Interest + $175K Penalty)",
+    "fine_ratio_pct": 71.5,
+    "prison_months": 0,
+    "prison_display": "0 Days (Civil SEC Consent Judgment · No Admission)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 57,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-27T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 14,
+      "no_admission": 15,
+      "accountability_gap": 28
+    },
+    "rationale": "Total monetary relief of $1,287,085.13 represents 71.5% of the at least $1.8 million Duarte allegedly raised (with a modest $175,000 standalone penalty alongside $854,279.09 in disgorgement and $257,806.04 in interest), but the civil consent judgment carries no admission of the allegations and zero prison time."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In Litigation Release No. 26728 published Dec. 22, 2026, the SEC announced that on Dec. 7, 2026 the U.S. District Court for the Southern District of Florida entered a final judgment against Leonela M. Duarte (Case No. 0:24-cv-61772-WPD), resolving registration-violation claims stemming from the $196 million MJ Capital Funding, LLC and MJ Taxes and More, Inc. merchant-cash-advance Ponzi scheme led by Johanna M. Garcia. The SEC’s Sept. 24, 2024 complaint alleged that Duarte solicited roughly 90 U.S. and foreign investors, raised at least $1.8 million in unregistered securities without being registered as a broker-dealer, and collected approximately $1.6 million in commissions individually and through her companies. Without admitting the complaint's allegations, Duarte consented to a July 2, 2025 bifurcated judgment permanently enjoining violations of Sections 5(a) and 5(c) of the Securities Act and Section 15(a)(1) of the Exchange Act, and the Dec. 7 final judgment ordered $854,279.09 in disgorgement, $257,806.04 in prejudgment interest, and a $175,000 civil penalty ($1,287,085.13 total) with zero custody.",
+    "street_equivalent": "Acting as an unregistered sales agent for a $196 million purported merchant-cash-advance pool, allegedly soliciting 90 investors for at least $1.8 million while collecting roughly $1.6 million in sales commissions, and resolving the SEC’s registration claims without admitting the allegations",
+    "street_sentence": "Permanent civil securities injunctions plus $854,279.09 in disgorgement, $257,806.04 in prejudgment interest, and a $175,000 civil penalty ($1.29 million total), with no admission and zero days in prison"
+  },
+  "sources": [
+    {
+      "title": "Litigation Release No. 26728: SEC Obtains Final Judgment Against Sales Agent Charged with Registration Violations in $196 Million South Florida Ponzi Scheme (SEC v. Leonela M. Duarte)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26728",
+      "date": "2026-12-22"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The Wilkie D. Ferguson Jr. United States Courthouse in the Southern District of Florida, where the court entered a $1.29 million final civil judgment against unregistered MJ Capital Funding sales agent Leonela M. Duarte without any admission of the SEC’s allegations.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

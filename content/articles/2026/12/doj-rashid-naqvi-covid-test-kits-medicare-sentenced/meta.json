@@ -1,0 +1,80 @@
+{
+  "id": "fc-2026-191",
+  "slug": "doj-rashid-naqvi-covid-test-kits-medicare-sentenced",
+  "publish_date": "2026-12-27T06:04:00-05:00",
+  "edition_date": "2026-12-27",
+  "city": "St. Louis",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Eastern District of Missouri (St. Louis)"
+  },
+  "category": "Healthcare & Medicare Fraud",
+  "agencies": [
+    "DOJ",
+    "USAO-EDMO",
+    "HHS-OIG"
+  ],
+  "docket_number": "U.S. v. Rashid Naqvi (E.D. Mo., Sentenced Dec. 22, 2026)",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "MEDICARE FRAUD SENTENCING · E.D. MO.",
+  "headline": "Lab Owner Who Billed Medicare 22,898 Times for Unwanted COVID Kits—Including for Deceased Patients—Gets 41 Months and $1.97 Million Restitution",
+  "deck": "Houston businessman Rashid Naqvi paid $488,435 in kickbacks for stolen beneficiary IDs across his Missouri and Texas laboratories, kept billing after complaints, and submitted falsified audit paperwork before pleading guilty to wire fraud.",
+  "byline": "By The Healthcare & Courts Desk",
+  "dateline": "ST. LOUIS",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "live_updates": [
+    {
+      "text": "On Dec. 22, U.S. District Judge Stephen R. Clark sentenced Rashid Naqvi, 53, of the Houston area, to 41 months in federal prison and ordered $1,974,479 in restitution.",
+      "ago": "Dec 22"
+    },
+    {
+      "text": "Between March and October 2023, Naqvi’s Elite Diagnostics Inc. and Astro Diagnostics Inc. submitted 22,898 fraudulent Medicare claims for unrequested COVID-19 test kits using beneficiary data purchased through $488,435 in kickbacks.",
+      "ago": "Dec 22"
+    }
+  ],
+  "financials": {
+    "amount_usd": 1974479,
+    "amount_display": "$1,974,479 Actual Medicare Loss (22,898 Fraudulent Claims)",
+    "fine_usd": 1974479,
+    "fine_display": "$1,974,479 Federal Restitution Ordered",
+    "fine_ratio_pct": 100.0,
+    "prison_months": 41,
+    "prison_display": "41 Months Federal Prison",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 14,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-27T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 5,
+      "no_admission": 0,
+      "accountability_gap": 9
+    },
+    "rationale": "After pleading guilty to wire fraud for orchestrating 22,898 fraudulent Medicare COVID-19 test-kit claims that caused $1,974,479 in actual losses, Rashid Naqvi received a 41-month federal prison term and full $1,974,479 restitution (100.0% recovery) with no separate punitive fine."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 22, 2026, the U.S. Attorney's Office for the Eastern District of Missouri announced that U.S. District Judge Stephen R. Clark sentenced Rashid Naqvi, 53, of the Houston, Texas area, to 41 months in federal prison and ordered him to repay $1,974,479 in restitution for actual losses after his November 2025 guilty plea to one count of wire fraud. Operating Elite Diagnostics Inc. in the Eastern District of Missouri and Astro Diagnostics Inc. in Texas between March and October 2023, Naqvi paid $488,435 in illegal kickbacks to co-conspirators for Medicare beneficiary identifiers obtained without patient consent, billed Medicare 22,898 times for unrequested COVID-19 test kits—including claims for patients who had already died—kept billing after beneficiary complaints arrived, and submitted falsified documents during Medicare audits to conceal the scheme.",
+    "street_equivalent": "Paying $488,435 in kickbacks for stolen Medicare IDs, billing the federal program 22,898 times across eight months for unwanted COVID-19 test kits—including for deceased beneficiaries—and handing Medicare auditors forged paperwork when questions started",
+    "street_sentence": "41 months in federal prison and $1,974,479 in full restitution—an effective custodial rate of roughly $48,158 per month served"
+  },
+  "sources": [
+    {
+      "title": "Texas Businessman Sentenced to 41 Months in Prison, Must Repay $1.9 Million Due to COVID Test Kit Fraud",
+      "agency": "U.S. Attorney’s Office, Eastern District of Missouri (DOJ)",
+      "url": "https://www.justice.gov/usao-edmo/pr/texas-businessman-sentenced-41-months-prison-must-repay-19-million-due-covid-test-kit",
+      "date": "2026-12-22"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "The Thomas F. Eagleton United States Courthouse in downtown St. Louis, where Chief U.S. District Judge Stephen R. Clark sentenced Texas lab operator Rashid Naqvi to 41 months in federal prison and $1,974,479 in restitution on Dec. 22.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-192",
+  "slug": "india-ed-ravi-anand-epfo-commissioner-bribery-pmla",
+  "publish_date": "2026-12-27T06:06:00-05:00",
+  "edition_date": "2026-12-27",
+  "city": "Shimla",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Special Court (PMLA), Shimla · Directorate of Enforcement (ED), Shimla Sub-Zonal Office"
+  },
+  "category": "Public Corruption & Bribery",
+  "agencies": [
+    "ED",
+    "CBI"
+  ],
+  "docket_number": "ED Shimla PMLA Prosecution Complaint (Filed Dec. 22, 2026 · PR Dec. 23, 2026)",
+  "legal_stage": "indicted",
+  "template": "news",
+  "eyebrow": "PUBLIC CORRUPTION · HIMACHAL PRADESH",
+  "headline": "₹23.50 Lakh Cash at Home, Zero ATM Withdrawals in the Bank Ledger: India’s E.D. Files PMLA Complaint Against Former EPFO Commissioner",
+  "deck": "After CBI investigators seized ₹23.50 lakh in cash from the residence of former Baddi Regional Provident Fund Commissioner-II Ravi Anand during a ₹10 lakh bribery probe, ED traced 20 months of bank statements and found no matching withdrawals.",
+  "byline": "By The South Asia & Anti-Corruption Desk",
+  "dateline": "SHIMLA",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "live_updates": [
+    {
+      "text": "On Dec. 23, ED’s Shimla Sub-Zonal Office announced it filed a PMLA prosecution complaint on Dec. 22 against former EPFO Regional Provident Fund Commissioner-II Ravi Anand, Madan Lal Bhatti, and Sanjay Kumar alias Sanjay Yadav.",
+      "ago": "Dec 23"
+    },
+    {
+      "text": "Following CBI searches that recovered ₹23.76 lakh and seized ₹23.50 lakh in cash, ED examined ITRs and bank statements from March/April 2023 to November 2024, found zero identifiable cash withdrawals, and quantified ₹19.67 lakh (~$23K) in alleged proceeds of crime.",
+      "ago": "Dec 23"
+    }
+  ],
+  "financials": {
+    "amount_usd": 23087,
+    "amount_display": "₹19.67 Lakh (~$23.1K) Quantified Proceeds (₹23.50 Lakh Cash Seized; ₹10 Lakh Alleged Bribe Demand)",
+    "fine_usd": null,
+    "fine_display": "Pending Trial (₹23.50 Lakh Seized by CBI)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial (CBI Chargesheet + ED PMLA Complaint Against 3 Accused)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In a Dec. 23, 2026 press release, India's Directorate of Enforcement (ED), Shimla Sub-Zonal Office, announced that on Dec. 22, 2026 it filed a Prosecution Complaint under the Prevention of Money Laundering Act (PMLA), 2002 before the Special Court (PMLA), Shimla against Ravi Anand (then Regional Provident Fund Commissioner-II at the Employees' Provident Fund Organisation, Baddi), Madan Lal Bhatti, and Sanjay Kumar alias Sanjay Yadav. The probe stemmed from two CBI Anti-Corruption Branch Shimla FIRs alleging a Rs. 10 lakh bribe demand to favorably settle a provident fund inquiry against M/s Satol Chemical Unique-II and disproportionate assets; CBI searched Anand's residence on Nov. 26, 2024, finding Rs. 23.76 lakh in cash and seizing Rs. 23.50 lakh, and filed a chargesheet against all three on Dec. 30, 2024. Examining income tax returns and bank statements of Anand and his family from March/April 2023 through November 2024, ED found no identifiable cash withdrawals despite his routine use of banking channels for day-to-day expenses, quantifying alleged proceeds of crime at approximately Rs. 19.67 lakh (~$23,087 at Rs. 85.2/USD) that he allegedly sought to pass off as legitimate family funds. All charges remain pending trial.",
+    "street_equivalent": "Serving as a regional federal provident-fund commissioner, allegedly demanding a ₹10 lakh bribe to settle a corporate compliance inquiry, keeping ₹23.76 lakh in cash at home while paying daily expenses electronically, and claiming the unwithdrawn cash pile came from legitimate family savings",
+    "street_sentence": "PMLA prosecution complaint filed alongside an earlier CBI chargesheet; all three named accused remain presumed innocent pending trial in Shimla"
+  },
+  "sources": [
+    {
+      "title": "ED Shimla Press Release (23.12.2026): Prosecution Complaint filed against Ravi Anand (then Regional Provident Fund Commissioner-II, EPFO Baddi) and two others under PMLA, 2002",
+      "agency": "Directorate of Enforcement, Government of India (ED)",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/9b1f8855-1576-40e8-8472-95e5fe17cb6c_10.pdf",
+      "date": "2026-12-23"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The High Court of Himachal Pradesh in Shimla. On Dec. 23, the Enforcement Directorate’s Shimla office announced a PMLA prosecution complaint against former Baddi EPFO Regional Provident Fund Commissioner-II Ravi Anand and two co-accused over alleged bribery and unexplained cash proceeds; charges remain untested at trial.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
