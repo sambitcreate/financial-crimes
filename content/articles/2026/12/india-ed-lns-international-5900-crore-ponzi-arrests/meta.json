@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-194",
+  "slug": "india-ed-lns-international-5900-crore-ponzi-arrests",
+  "publish_date": "2026-12-28T06:00:00-05:00",
+  "edition_date": "2026-12-28",
+  "city": "Chennai",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Special Court (PMLA), Chennai · Directorate of Enforcement (ED), Chennai Zonal Office-I"
+  },
+  "category": "Ponzi & Investment Fraud",
+  "agencies": [
+    "ED",
+    "Tamil Nadu Police EOW"
+  ],
+  "docket_number": "ED Chennai Zonal Office-I PMLA Arrest Release (Dec. 24, 2026) · Prosecution Complaint (June 3, 2024)",
+  "legal_stage": "arrested",
+  "template": "news",
+  "eyebrow": "PMLA ARRESTS · CHENNAI",
+  "headline": "Promising 6% to 10% a Month on a Brother’s Market Genius, LNS International Allegedly Collected ₹5,900 Crore Before India’s E.D. Made Formal Arrests",
+  "deck": "The Enforcement Directorate’s Chennai office formally arrested Mohanbabu and Janarthanan Sundaram under the PMLA, alleging their multi-entity network funded early payouts and family real estate out of fresh investor deposits between 2018 and 2022.",
+  "byline": "By The South Asia & Markets Desk",
+  "dateline": "CHENNAI",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "live_updates": [
+    {
+      "text": "On Dec. 24, ED’s Chennai Zonal Office-I announced the formal Section 19 PMLA arrests of Mohanbabu and Janarthanan Sundaram in the alleged ₹5,900 crore LNS International Financial Services Ponzi probe.",
+      "ago": "Dec 24"
+    },
+    {
+      "text": "The Special Court (PMLA), Chennai remanded both accused to three days of ED custody on Dec. 18 before returning them to judicial custody on Dec. 21; earlier actions froze ₹76.11 crore and attached ₹76.27 crore in assets.",
+      "ago": "Dec 21"
+    }
+  ],
+  "financials": {
+    "amount_usd": 692488263,
+    "amount_display": "₹5,900 Cr (~$692.49M) Alleged Public Deposits Collected",
+    "fine_usd": null,
+    "fine_display": "Pending Trial (₹76.27 Cr Attached + ₹76.11 Cr Frozen + ₹9.70 Lakh Cash Seized)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial (Mohanbabu & Janarthanan Sundaram in Judicial Custody)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In a Dec. 24, 2026 press release, India's Directorate of Enforcement (ED), Chennai Zonal Office-I, announced the formal arrests of Mohanbabu (son of Vijayan) and Janarthanan (son of Sundaram) under Section 19 of the Prevention of Money Laundering Act (PMLA), 2002 in connection with LNS International Financial Services Limited. Stemming from a Chennai Economic Offences Wing (EOW) FIR, ED alleges that between 2018 and 2022 Mohanbabu, Janarthanan Sundaram, and brother Lakshmi Narayanan Sundaram collected approximately Rs. 5,900 crore (~$692.49M at Rs. 85.2/USD) from public investors by promising monthly returns of 6% to 10% and portraying Lakshmi Narayanan Sundaram as a share-market expert. According to ED, investor funds were routed through a web of companies, LLPs, and partnership firms to pay agent commissions and monthly returns to earlier investors while layering remaining money among family members to purchase assets. Earlier ED searches across Tamil Nadu and Karnataka froze roughly Rs. 76.11 crore in assets, seized Rs. 9.70 lakh in cash, and led to three Provisional Attachment Orders totaling approximately Rs. 76.27 crore, alongside a Prosecution Complaint filed June 3, 2024 before the Special Judge, Chennai. Already in judicial custody from police arrests, Mohanbabu and Janarthanan were formally arrested by ED with court permission, remanded to three days of ED custody on Dec. 18, 2026, and returned to judicial custody on Dec. 21, 2026. All allegations remain pending trial.",
+    "street_equivalent": "Telling public investors across Tamil Nadu and Karnataka that a relative's stock-picking genius can generate 6% to 10% every single month, allegedly collecting ₹5,900 crore through a maze of shell firms, and recycling new deposits into early payouts and family properties",
+    "street_sentence": "Formal PMLA arrests and judicial custody pending trial in Chennai, with ₹76.27 crore provisionally attached and ₹76.11 crore frozen; all accused remain presumed innocent until proven otherwise in court"
+  },
+  "sources": [
+    {
+      "title": "ED Chennai Press Release (24.12.2026): Formal Arrest of Mohanbabu and Janarthanan Sundaram under PMLA in ₹5,900 Crore LNS International Financial Services Limited Case",
+      "agency": "Directorate of Enforcement, Government of India (ED)",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/b42ac530-5f50-4900-83c9-11548addaeaf_Press%20Release_LNS_2.pdf",
+      "date": "2026-12-24"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The Indo-Saracenic facade of the Madras High Court in Chennai, where India’s Enforcement Directorate announced the formal PMLA arrests of Mohanbabu and Janarthanan Sundaram in the alleged ₹5,900 crore LNS International Financial Services Ponzi investigation.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "fc-2026-198",
+  "slug": "treasury-genius-act-stablecoin-safe-harbor-opinion",
+  "publish_date": "2026-12-28T06:08:00-05:00",
+  "edition_date": "2026-12-28",
+  "city": "Washington",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. Department of the Treasury · Stablecoin Certification Review Committee"
+  },
+  "category": "Opinion",
+  "agencies": [
+    "Treasury",
+    "OCC",
+    "Federal Reserve",
+    "FDIC"
+  ],
+  "docket_number": "Treasury Press Release SB0721 · 12 CFR Ch. XV (RIN 1505-AC90 / 1505-AC95 · Dec. 23, 2026)",
+  "legal_stage": "interim_order",
+  "template": "opinion",
+  "eyebrow": "OPINION",
+  "headline": "Treasury Defines ‘De Minimis’ Stablecoin Minting as 200% of Last Year’s Volume — Before Its Review Committee Even Opens Its Inbox",
+  "deck": "Dropped two days before Christmas, Treasury’s 247-page GENIUS Act final rule hands existing state-licensed issuers a 12-month safe harbor to double their prior-year issuance under a $10 billion ceiling while states wait to learn when certifications can be submitted.",
+  "byline": "By The Editorial Board",
+  "dateline": "WASHINGTON",
+  "read_time_min": 4,
+  "layout_slot": "rail-opinion",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "$10B State Issuer Ceiling · 200% Prior-Year ‘De Minimis’ Safe Harbor",
+    "fine_usd": null,
+    "fine_display": "$0 (Final Federal Rulemaking Effective Jan. 18, 2027)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "None (Federal Regulatory Rulemaking)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 23, 2026, the U.S. Department of the Treasury published Press Release SB0721 and a 247-page final rule (12 CFR Chapter XV, RIN 1505-AC90 and 1505-AC95) implementing section 4(c) and a discrete portion of section 3 of the GENIUS Act (Pub. L. 119-27, enacted July 18, 2025). The rule sets broad-based principles for determining when a state-level payment stablecoin regulatory regime is 'substantially similar' to the federal framework for issuers with up to $10 billion in consolidated outstanding issuance. Crucially, under 12 CFR 1523.4(d)—effective Jan. 18, 2027—Treasury created a 12-month transitional safe harbor allowing issuers state-approved and active before Dec. 1, 2026 to keep operating while state certifications are pending, defining the statute's 'de minimis' transaction-volume cap as up to 200 percent of the new payment stablecoins the issuer minted in the 12 months before Dec. 1, 2026. In the same announcement, Treasury noted it will announce at a future date when the Stablecoin Certification Review Committee (chaired by the Treasury Secretary with the Federal Reserve and FDIC chairs) will actually begin accepting state certifications.",
+    "street_equivalent": "Passing a landmark federal stablecoin law with a strict 'de minimis' safe-harbor cap, then defining 'de minimis' two days before Christmas as permission to double last year's token printing for a full twelve months while the certification inbox remains unopened",
+    "street_sentence": "No enforcement penalties; 12-month transitional safe harbor under 12 CFR 1523.4(d) takes effect Jan. 18, 2027"
+  },
+  "sources": [
+    {
+      "title": "Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor (Press Release SB0721)",
+      "agency": "U.S. Department of the Treasury",
+      "url": "https://home.treasury.gov/news/press-releases/sb0721",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "12 CFR Chapter XV Final Rule: GENIUS Act Broad-Based Principles for Determining Whether a State-level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor (RIN 1505-AC90; 1505-AC95)",
+      "agency": "U.S. Department of the Treasury",
+      "url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf",
+      "date": "2026-12-23"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "monochrome",
+    "caption": "The bronze statue of Alexander Hamilton outside the South Entrance of the U.S. Treasury Building in Washington. On Dec. 23, Treasury issued its 247-page GENIUS Act final rule granting existing state-licensed stablecoin issuers a 12-month safe harbor capped at 200% of prior-year issuance.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

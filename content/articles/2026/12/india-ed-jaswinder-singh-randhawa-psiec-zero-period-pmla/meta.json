@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-197",
+  "slug": "india-ed-jaswinder-singh-randhawa-psiec-zero-period-pmla",
+  "publish_date": "2026-12-28T06:06:00-05:00",
+  "edition_date": "2026-12-28",
+  "city": "Jalandhar",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Directorate of Enforcement (ED), Jalandhar Zonal Office · PMLA Prosecution Complaint"
+  },
+  "category": "Public Corruption & Land Fraud",
+  "agencies": [
+    "ED",
+    "Punjab Vigilance Bureau"
+  ],
+  "docket_number": "ED Jalandhar Prosecution Complaint & PAO (Dec. 23–24, 2026)",
+  "legal_stage": "indicted",
+  "template": "news",
+  "eyebrow": "PUBLIC CORRUPTION · PUNJAB",
+  "headline": "Retired Punjab Industrial Official Accused of Failing Qualified Applicants, Inventing Interest-Free ‘Zero Periods,’ and Keeping Original State Registers at Home",
+  "deck": "India’s Enforcement Directorate filed a PMLA prosecution complaint against retired PSIEC General Manager Jaswinder Singh Randhawa and three co-accused, provisionally attaching ₹4.08 crore in properties tied to alleged industrial-plot rigging.",
+  "byline": "By The South Asia & Public Integrity Desk",
+  "dateline": "JALANDHAR",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "live_updates": [
+    {
+      "text": "On Dec. 24, ED’s Jalandhar Zonal Office announced a PMLA prosecution complaint against retired PSIEC General Manager Jaswinder Singh Randhawa and co-accused Binay Pratap Singh Chinna, Sukhchain Singh, and Parminder Kaur.",
+      "ago": "Dec 24"
+    },
+    {
+      "text": "ED also attached ₹4.08 crore in immovable properties via a Dec. 23 Provisional Attachment Order; earlier Aug. 4 searches at 12 sites recovered original PSIEC files and Estate Wing registers from Randhawa’s home.",
+      "ago": "Dec 23"
+    }
+  ],
+  "financials": {
+    "amount_usd": 478873,
+    "amount_display": "₹4.08 Cr (~$478.9K) Provisionally Attached Immovable Properties",
+    "fine_usd": null,
+    "fine_display": "Pending Trial (₹4.08 Cr Attached via Dec. 23 PAO)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial (Randhawa Arrested Oct. 29, 2026; In Judicial Custody)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In a Dec. 24, 2026 press release, India's Directorate of Enforcement (ED), Jalandhar Zonal Office, announced the filing of a Prosecution Complaint under the Prevention of Money Laundering Act (PMLA), 2002 against Jaswinder Singh Randhawa, Retired General Manager of the Punjab Small Industries & Export Corporation (PSIEC), along with Binay Pratap Singh Chinna, Sukhchain Singh, and Parminder Kaur. Stemming from a Punjab Vigilance Bureau FIR under the IPC and Prevention of Corruption Act against Randhawa and 17 others, ED alleges Randhawa conspired with private property dealers to fail technically qualified applicants in interviews while allotting industrial plots to relatives, friends, associates, and purported fake or benami firms in exchange for cash and layered bribes. ED further alleges possession of plots was deliberately delayed for years under pretexts such as debris or electrical wires so the interval could be classified as an interest-free 'zero period' pushing back payment dates, before plots were flipped to new buyers by inserting their names into the fake firms' partnership deeds and transferring partnership shares. Searches across 12 locations on Aug. 4, 2026 recovered original PSIEC files and Estate Wing registers directly from Randhawa's residence. Arrested on Oct. 29, 2026 under Section 19 of PMLA, Randhawa remains in judicial custody, and ED provisionally attached immovable properties valued at Rs. 4.08 crore (~$478,873 at Rs. 85.2/USD) via a Dec. 23, 2026 order. All allegations remain pending trial.",
+    "street_equivalent": "Running a state industrial-land agency by flunking technically qualified factory applicants in interviews, handing plots to shell firms on years-long interest-free 'debris' deferrals, flipping them through fake partnership deeds, and taking the original agency ledger books home for safekeeping",
+    "street_sentence": "PMLA prosecution complaint pending trial with Randhawa in judicial custody and ₹4.08 crore in immovable properties provisionally attached; all accused remain presumed innocent until proven otherwise in court"
+  },
+  "sources": [
+    {
+      "title": "ED Jalandhar Press Release (24.12.2026): Prosecution Complaint Filed Against Jaswinder Singh Randhawa (Retd. GM, PSIEC) and Three Others & ₹4.08 Crore Property Attachment",
+      "agency": "Directorate of Enforcement, Government of India (ED)",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/1bdb7d30-fbe3-4eff-a460-22fba7bfb2d6_Press%20Release%20Jaswinder%20Singh%20Randhawa_12.pdf",
+      "date": "2026-12-24"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "Le Corbusier’s Open Hand Monument at the Capitol Complex in Chandigarh, seat of Punjab’s state administration. India’s Enforcement Directorate filed a PMLA prosecution complaint against retired PSIEC General Manager Jaswinder Singh Randhawa and three co-accused on Dec. 24.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

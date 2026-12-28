@@ -1151,6 +1151,22 @@
     "toySubtext": "$1.1M CHARITY TO CASINO",
     "alt": "Impressionist oil study of the James A. Byrne United States Courthouse in Philadelphia, illustrating the wire-fraud guilty plea of Why Not Prosper founder Michelle Anne Simmons."
   },
+  "doj-oscar-castanos-garcia-dominican-elder-fraud-sentenced": {
+    "refImage": "/paint-refs/doj-oscar-castanos-garcia-dominican-elder-fraud-sentenced.jpg",
+    "subject": "John Joseph Moakley United States Courthouse, Boston",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Back_entry_of_Moakley_Courthouse,_Seaport_District,_Boston,_Massachusetts,_US_(PPL1-Corrected)_julesvernex2.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.56
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "gavel-ripple",
+    "toyText": "9 YRS · $5M+ SCAM",
+    "toySubtext": "108 MOS FEDERAL PRISON",
+    "alt": "Impressionist oil painting of the John Joseph Moakley United States Courthouse in Boston, where Oscar Manuel Castanos Garcia was sentenced to nine years in federal prison for a transnational elder fraud network."
+  },
   "doj-philips-respironics-335m-recalled-cpap-dpa": {
     "refImage": "/paint-refs/doj-philips-respironics-335m-recalled-cpap-dpa.jpg",
     "subject": "Philips global headquarters at Prinses Irenestraat 59, Amsterdam",
@@ -1887,6 +1903,22 @@
     "toySubtext": "₹1,202 CR ALLEGED LOSS",
     "alt": "Impressionist oil painting of raw Indian basmati rice, illustrating the Delhi High Court order restoring ₹147 crore in confiscated Amira Pure Foods properties to the liquidator while PMLA proceedings remain pending."
   },
+  "india-ed-angle-infrastructure-amit-katyal-krrish-florence-pmla": {
+    "refImage": "/paint-refs/india-ed-angle-infrastructure-amit-katyal-krrish-florence-pmla.jpg",
+    "subject": "High-rise residential apartment towers in Gurugram, Haryana",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apartmentingurgaon.JPG",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.34,
+      "v": 0.48
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "coins",
+    "toyText": "14 YRS UNFINISHED",
+    "toySubtext": "₹9.67 CR PMLA ATTACHED",
+    "alt": "Impressionist oil painting of residential apartment towers in Gurugram, illustrating India’s Enforcement Directorate provisional attachment of ₹9.67 crore in assets linked to Angle Infrastructure and promoter Amit Katyal."
+  },
   "india-ed-azam-khan-jauhar-university-pmla-complaint": {
     "refImage": "/paint-refs/india-ed-azam-khan-jauhar-university-pmla-complaint.jpg",
     "subject": "Mohammad Azam Khan, Chancellor of Mohammad Ali Jauhar University and former Uttar Pradesh Minister",
@@ -1967,6 +1999,22 @@
     "toySubtext": "PMLA INTERIM ORDER",
     "alt": "Impressionist oil painting of Le Corbusier's Secretariat Building in Chandigarh, illustrating the Enforcement Directorate's ₹184.43 crore provisional PMLA attachment in the ₹645 crore Haryana public-funds probe."
   },
+  "india-ed-jaswinder-singh-randhawa-psiec-zero-period-pmla": {
+    "refImage": "/paint-refs/india-ed-jaswinder-singh-randhawa-psiec-zero-period-pmla.jpg",
+    "subject": "Open Hand Monument, Capitol Complex, Chandigarh",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Open_Hand_monument,_Chandigarh.jpg",
+    "sourceLicense": "CC BY-SA 2.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.37,
+      "v": 0.42
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "envelopes",
+    "toyText": "ZERO-PERIOD PLOTS",
+    "toySubtext": "PMLA COMPLAINT · ₹4.08 CR",
+    "alt": "Impressionist oil painting of the Open Hand Monument in Chandigarh, illustrating India’s Enforcement Directorate PMLA prosecution complaint against retired PSIEC General Manager Jaswinder Singh Randhawa and three co-accused."
+  },
   "india-ed-karaikal-hotel-france-hawala-attachment": {
     "refImage": "/paint-refs/india-ed-karaikal-hotel-france-hawala-attachment.jpg",
     "subject": "High Court of Judicature at Madras, Chennai",
@@ -1998,6 +2046,22 @@
     "toyText": "$219M TOKEN CHURN",
     "toySubtext": "PMLA COMPLAINT · PENDING",
     "alt": "Impressionist oil study of the historic Viceregal Lodge in Shimla, illustrating India's Enforcement Directorate filing a second supplementary PMLA prosecution complaint in the alleged ₹500 crore Korvio Coin cryptocurrency scheme."
+  },
+  "india-ed-lns-international-5900-crore-ponzi-arrests": {
+    "refImage": "/paint-refs/india-ed-lns-international-5900-crore-ponzi-arrests.jpg",
+    "subject": "Madras High Court Indo-Saracenic facade, Chennai",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madras_High_Court_-_panoramio.jpg",
+    "sourceLicense": "CC BY 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.54,
+      "v": 0.52
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "crash-line",
+    "toyText": "₹5,900 CR ALLEGED",
+    "toySubtext": "PMLA ARRESTS · PENDING",
+    "alt": "Impressionist oil painting of the Madras High Court facade in Chennai, illustrating India’s Enforcement Directorate PMLA arrests of Mohanbabu and Janarthanan Sundaram in the alleged ₹5,900 crore LNS International Financial Services probe."
   },
   "india-ed-mehul-choksi-pnb-fugitive-economic-offender": {
     "refImage": "/paint-refs/india-ed-mehul-choksi-pnb-fugitive-economic-offender.jpg",
@@ -2974,6 +3038,22 @@
     "toyText": "50% D.P.A. DISCOUNT",
     "toySubtext": "NO COMPLIANCE MONITOR",
     "alt": "Impressionist oil portrait of U.S. Attorney General Todd Blanche, accompanying coverage of the Justice Department's post-Blanche Memo F.C.P.A. and F.E.P.A. bribery enforcement shift."
+  },
+  "treasury-genius-act-stablecoin-safe-harbor-opinion": {
+    "refImage": "/paint-refs/treasury-genius-act-stablecoin-safe-harbor-opinion.jpg",
+    "subject": "Bronze statue of Alexander Hamilton at the U.S. Treasury Building, Washington",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Alexander_Hamilton.jpg",
+    "sourceLicense": "Public Domain",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.44,
+      "v": 0.42
+    },
+    "paletteMood": "monochrome-noir",
+    "toyKind": "stamp",
+    "toyText": "200% DE MINIMIS",
+    "toySubtext": "12-MO STABLECOIN HARBOR",
+    "alt": "Monochrome oil painting of the Alexander Hamilton statue outside the U.S. Treasury Building in Washington, illustrating the editorial column on Treasury’s GENIUS Act transitional safe harbor for state-licensed stablecoin issuers."
   },
   "uk-bank-sepah-international-sanctions-administration": {
     "refImage": "/paint-refs/uk-bank-sepah-international-sanctions-administration.jpg",

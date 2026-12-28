@@ -1,0 +1,81 @@
+{
+  "id": "fc-2026-196",
+  "slug": "doj-oscar-castanos-garcia-dominican-elder-fraud-sentenced",
+  "publish_date": "2026-12-28T06:04:00-05:00",
+  "edition_date": "2026-12-28",
+  "city": "Boston",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the District of Massachusetts (Boston)"
+  },
+  "category": "Elder Fraud & Money Laundering",
+  "agencies": [
+    "DOJ",
+    "USAO-MA",
+    "FBI",
+    "HSI"
+  ],
+  "docket_number": "U.S. v. Oscar Manuel Castanos Garcia et al. (D. Mass. · Announced Dec. 22, 2026)",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "TRANSNATIONAL FRAUD SENTENCING · D. MASS.",
+  "headline": "Call-Center Operator Who Sent Uber Drivers to Collect $5 Million From 400 Octogenarians Gets Nine Years in Boston Federal Court",
+  "deck": "Extradited from the Dominican Republic, ringleader Oscar Manuel Castanos Garcia pleaded guilty to running scripted ‘grandparent scam’ call centers and laundering cash through structured vape-wholesaler deposits; co-conspirators drew three- to four-year terms.",
+  "byline": "By The Courts & Cross-Border Desk",
+  "dateline": "BOSTON",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "live_updates": [
+    {
+      "text": "On Dec. 21, U.S. District Judge Leo T. Sorokin sentenced Dominican call-center ringleader Oscar Manuel Castanos Garcia, 34, to 9 years (108 months) in federal prison and three years of supervised release, DOJ announced Dec. 22.",
+      "ago": "Dec 22"
+    },
+    {
+      "text": "Prosecutors linked the Santiago de los Caballeros operation to more than $5 million stolen from over 400 elderly Americans averaging 84 years old—laundered via unwitting rideshare couriers and sub-$10,000 structured deposits into wholesale vape accounts.",
+      "ago": "Dec 22"
+    }
+  ],
+  "financials": {
+    "amount_usd": 5000000,
+    "amount_display": "$5M+ Stolen From 400+ Elderly Victims (Average Age 84)",
+    "fine_usd": null,
+    "fine_display": "Restitution & Forfeiture Ordered (Individual Totals Not Publicly Detailed in Release)",
+    "fine_ratio_pct": null,
+    "prison_months": 108,
+    "prison_display": "108 Months (9 Years) Federal Prison (Ringleader); 36–48 Months for Co-Conspirators",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 16,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-28T06:09:00-05:00",
+    "components": {
+      "fine_ratio": 12,
+      "no_admission": 0,
+      "accountability_gap": 4
+    },
+    "rationale": "Following guilty pleas to mail/wire fraud and money laundering conspiracies over a $5 million-plus transnational elder fraud ring, ringleader Oscar Manuel Castanos Garcia drew 108 months (9 years) in federal prison alongside 36- to 48-month terms for co-conspirators, though no standalone punitive criminal fine beyond restitution and forfeiture was quantified."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In a Dec. 22, 2026 press release, the U.S. Attorney's Office for the District of Massachusetts announced federal prison sentences for operators of a transnational 'grandparent scam' call-center network run out of Santiago de los Caballeros, Dominican Republic that defrauded more than 400 elderly U.S. victims—average age 84, including at least 50 in Massachusetts—out of more than $5 million. On Dec. 21, 2026, U.S. District Judge Leo T. Sorokin sentenced ringleader Oscar Manuel Castanos Garcia, 34, to nine years (108 months) in federal prison followed by three years of supervised release after he pleaded guilty to conspiracy to commit mail and wire fraud and money laundering conspiracy. Callers worked a two-step script—'openers' posing as panicked grandchildren in car accidents followed by 'closers' posing as defense attorneys demanding urgent bail cash—collected by U.S. runners or unwitting rideshare drivers and laundered back to the Dominican Republic through structured sub-$10,000 deposits into accounts disguised as wholesale vape distributors. Co-conspirators Luis German Santos Burgos and Edward Jose Puello Garcia received 48-month prison sentences, Joel Francisco Mathilda Leon received 36 months, and Gerardo Heriberto Nunez Nunez also pleaded guilty to money laundering conspiracy.",
+    "street_equivalent": "Operating offshore call centers that impersonate grandchildren and defense attorneys to extract over $5 million in cash from 400 octogenarians via unwitting Uber drivers, then structuring the proceeds under $10,000 through wholesale vape accounts",
+    "street_sentence": "Nine years (108 months) in federal prison for the ringleader plus 36- to 48-month prison terms for key co-conspirators—roughly $46,296 in stolen victim funds per month of the lead sentence"
+  },
+  "sources": [
+    {
+      "title": "Operators of Transnational Elder Fraud Scheme Sentenced",
+      "agency": "U.S. Attorney’s Office, District of Massachusetts (DOJ)",
+      "url": "https://www.justice.gov/usao-ma/pr/operators-transnational-elder-fraud-scheme-sentenced",
+      "date": "2026-12-22"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "The John Joseph Moakley United States Courthouse in Boston’s Seaport District, where U.S. District Judge Leo T. Sorokin sentenced Dominican call-center ringleader Oscar Manuel Castanos Garcia to nine years in federal prison for a $5 million-plus elder fraud network.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

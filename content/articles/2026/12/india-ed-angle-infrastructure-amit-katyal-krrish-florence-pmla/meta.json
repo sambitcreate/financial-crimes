@@ -1,0 +1,69 @@
+{
+  "id": "fc-2026-195",
+  "slug": "india-ed-angle-infrastructure-amit-katyal-krrish-florence-pmla",
+  "publish_date": "2026-12-28T06:02:00-05:00",
+  "edition_date": "2026-12-28",
+  "city": "Gurugram",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Directorate of Enforcement (ED), Gurugram Zonal Office · PMLA Provisional Attachment"
+  },
+  "category": "Real Estate & Bank Fraud",
+  "agencies": [
+    "ED",
+    "Delhi Police EOW",
+    "Haryana Police"
+  ],
+  "docket_number": "ED Gurugram Provisional Attachment Order (Dec. 23, 2026 · Press Release Dec. 26, 2026)",
+  "legal_stage": "interim_order",
+  "template": "news",
+  "eyebrow": "PMLA ATTACHMENT · GURUGRAM",
+  "headline": "Fourteen Years After Promising Four-Year Delivery on ₹431 Crore Collected, Gurugram Developer Faces ₹9.67 Crore E.D. Asset Attachment",
+  "deck": "India’s Enforcement Directorate provisionally attached flats in Goa and New Delhi alongside land parcels and bank balances linked to Angle Infrastructure and promoter Amit Katyal, quantifying ₹255.32 crore in alleged Proceeds of Crime from the stalled Krrish Florence Estate project.",
+  "byline": "By The South Asia & Real Estate Desk",
+  "dateline": "GURUGRAM",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 26, ED’s Gurugram Zonal Office announced a Dec. 23 Provisional Attachment Order covering ₹9.67 crore in flats, land, bank balances, and shares tied to Angle Infrastructure Pvt. Ltd. and promoter Amit Katyal.",
+      "ago": "Dec 26"
+    },
+    {
+      "text": "ED alleges AIPL collected ~₹431 crore (₹341 crore from homebuyers and a ₹90 crore bank loan) for Krrish Florence Estate starting in 2012—two years before license transfer—leaving buyers waiting 14+ years as ₹255.32 crore in alleged proceeds were diverted.",
+      "ago": "Dec 26"
+    }
+  ],
+  "financials": {
+    "amount_usd": 29967136,
+    "amount_display": "₹255.32 Cr (~$29.97M) Alleged Proceeds of Crime (₹431 Cr Total Collected)",
+    "fine_usd": null,
+    "fine_display": "Pending Adjudication (₹9.67 Cr / ~$1.13M Provisionally Attached)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Investigation (Provisional Attachment Order Under PMLA)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "In a Dec. 26, 2026 press release, India's Directorate of Enforcement (ED), Gurugram Zonal Office, announced that on Dec. 23, 2026 it provisionally attached movable and immovable assets worth Rs. 9.67 crore (~$1.13M at Rs. 85.2/USD) under the Prevention of Money Laundering Act (PMLA), 2002 in its investigation of M/s Angle Infrastructure Private Limited (AIPL) and promoter Amit Katyal. Based on two FIRs registered by the Economic Offences Wing (EOW), New Delhi and Police Station Badshahpur, Gurugram, ED alleges AIPL launched the 'Krrish Florence Estate' housing project in Sector-70, Gurugram in 2012—collecting buyer funds before the requisite license was transferred in 2014—and promised handover within four years, yet left the project unfinished more than 14 years later, prompting NCLT Corporate Insolvency Resolution Proceedings on Dec. 19, 2024. According to ED, AIPL received approximately Rs. 431 crore (Rs. 341 crore from homebuyers and a Rs. 90 crore term loan from erstwhile Corporation Bank, now Union Bank of India), out of which substantial funds were allegedly diverted through group and shell companies for unrelated expenses, asset acquisitions, and overseas remittances disguised as foreign investments, with Proceeds of Crime quantified at roughly Rs. 255.32 crore (~$29.97M). Attached properties of equivalent value comprise a flat in Calangute, Goa, a portion of a flat in Anand Niketan, New Delhi, and land parcels in Gwal-Pahari (Gurugram) and Neemrana (Rajasthan) totaling Rs. 6,99,40,500, plus bank balances and shares worth Rs. 2,67,15,260. The attachment is provisional and subject to adjudication.",
+    "street_equivalent": "Launching a Gurugram apartment project two years before receiving the transferred project license, collecting ₹341 crore from homebuyers and ₹90 crore from a state bank on a four-year delivery pledge, leaving the towers incomplete for 14 years while allegedly routing ₹255.32 crore through group and shell firms",
+    "street_sentence": "Provisional PMLA attachment of ₹9.67 crore in flats, land, cash, and shares (roughly 3.8% of the ₹255.32 crore alleged proceeds); investigation remains ongoing and subject to adjudication"
+  },
+  "sources": [
+    {
+      "title": "ED Gurugram Press Release (26.12.2026): Provisional Attachment of ₹9.67 Crore Assets of Angle Infrastructure Private Limited (AIPL) and Promoter Amit Katyal in Krrish Florence Estate Case",
+      "agency": "Directorate of Enforcement, Government of India (ED)",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/6d54c7be-1f26-4d06-920d-595194c36785_Press%20Release%20PAO%20AIPL_13.pdf",
+      "date": "2026-12-26"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "High-rise residential apartment towers in Gurugram, Haryana. On Dec. 26, India’s Enforcement Directorate announced a ₹9.67 crore provisional PMLA attachment against Angle Infrastructure Pvt. Ltd. and promoter Amit Katyal over the 14-year-stalled Krrish Florence Estate housing project.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
