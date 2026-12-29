@@ -1,0 +1,71 @@
+{
+  "id": "fc-2026-199",
+  "slug": "doj-goga-danelia-operation-gold-rush-medicare-plea",
+  "publish_date": "2026-12-29T06:02:00-05:00",
+  "edition_date": "2026-12-29",
+  "city": "Miami",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of Florida (Transferred from D.N.H.)"
+  },
+  "category": "Healthcare & Medicare Fraud",
+  "agencies": [
+    "DOJ",
+    "USAO-DNH",
+    "FBI",
+    "HHS-OIG",
+    "VA-OIG"
+  ],
+  "docket_number": "DOJ Press Release 26-1534 (S.D. Fla. / D.N.H., Plea Dec. 28, 2026)",
+  "legal_stage": "guilty_plea",
+  "template": "news",
+  "eyebrow": "OPERATION GOLD RUSH · S.D. FLA. / D.N.H.",
+  "headline": "Georgian National Pleads Guilty to Laundering Medicare Proceeds in $3 Billion ‘Operation Gold Rush’ Fraud Ring",
+  "deck": "Goga Danelia admitted conspiring to move funds for a Russia-based organization that billed Medicare nearly $3 billion using stolen patient IDs, channeling $12.5 million through Centennial Med Supply LLC and nominee-owned bank accounts.",
+  "byline": "By The Healthcare & Courts Desk",
+  "dateline": "MIAMI",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "live_updates": [
+    {
+      "text": "On Dec. 28, Georgian national Goga Danelia, 37, pleaded guilty in the Southern District of Florida to one count of money laundering conspiracy in charges transferred from the District of New Hampshire.",
+      "ago": "Dec 28"
+    },
+    {
+      "text": "Medicare and supplemental insurers paid at least approximately $12.5 million to Centennial Med Supply LLC, part of a broader transnational scheme that submitted nearly $3 billion in fraudulent durable medical equipment claims.",
+      "ago": "Dec 28"
+    }
+  ],
+  "financials": {
+    "amount_usd": 3000000000,
+    "amount_display": "~$3B Fraudulent Medicare Claims ($12.5M Paid to Centennial)",
+    "fine_usd": null,
+    "fine_display": "Pending Sentencing",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Sentencing (Up to 20 Years Statutory Max)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 28, 2026, the Department of Justice announced that Goga Danelia, 37, of the country of Georgia, pleaded guilty in the Southern District of Florida to one count of money laundering conspiracy arising from charges brought in the District of New Hampshire. Danelia admitted laundering proceeds for a Russia-based transnational criminal organization uncovered by Operation Gold Rush that submitted nearly $3 billion in fraudulent Medicare claims for durable medical equipment using stolen identities of hundreds of thousands of elderly and disabled Americans. Medicare and Medicare Supplemental Insurers paid at least approximately $12.5 million to Centennial Med Supply LLC, a fraudulent DME firm linked to Danelia and a co-conspirator. The organization used nominee owners armed with falsified sale and corporate registration documents—and in some cases associates inside U.S. banks—to deposit reimbursement checks as seemingly clean money before siphoning funds to overseas shell companies. Danelia faces up to 20 years in prison at a later sentencing date.",
+    "street_equivalent": "Setting up nominee-owned storefronts with forged incorporation papers, billing Medicare nearly $3 billion in phantom medical-equipment orders under stolen seniors’ identities, and wiring $12.5 million in insurer checks through bank insiders to offshore shells",
+    "street_sentence": "Guilty plea to money laundering conspiracy; faces up to 20 years in federal prison at sentencing"
+  },
+  "sources": [
+    {
+      "title": "Georgian National Pleads Guilty to Money Laundering in Connection with Operation Gold Rush (Press Release 26-1534)",
+      "agency": "U.S. Department of Justice, Office of Public Affairs",
+      "url": "https://www.justice.gov/opa/pr/georgian-national-pleads-guilty-money-laundering-connection-operation-gold-rush",
+      "date": "2026-12-28"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The David W. Dyer Federal Building and U.S. Courthouse in downtown Miami. On Dec. 28, Georgian national Goga Danelia pleaded guilty in the Southern District of Florida to money laundering conspiracy tied to Operation Gold Rush’s nearly $3 billion Medicare fraud scheme.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

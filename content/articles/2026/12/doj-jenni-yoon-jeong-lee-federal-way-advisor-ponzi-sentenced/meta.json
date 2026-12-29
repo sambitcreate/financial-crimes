@@ -1,0 +1,80 @@
+{
+  "id": "fc-2026-202",
+  "slug": "doj-jenni-yoon-jeong-lee-federal-way-advisor-ponzi-sentenced",
+  "publish_date": "2026-12-29T06:06:00-05:00",
+  "edition_date": "2026-12-29",
+  "city": "Seattle",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Western District of Washington (Seattle)"
+  },
+  "category": "Affinity Fraud & Ponzi",
+  "agencies": [
+    "DOJ",
+    "USAO-WDWA",
+    "FBI"
+  ],
+  "docket_number": "U.S. v. Jenni Yoon Jeong Lee (W.D. Wash., Sentenced Dec. 28, 2026)",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "AFFINITY PONZI SENTENCING · W.D. WASH.",
+  "headline": "Phony Seattle-Area Financial Advisor Who Gambled Away Elderly Clients’ Retirement Funds Gets 63 Months in Federal Prison",
+  "deck": "Jenni Yoon Jeong Lee collected $3.5 million from at least 24 members of the Korean American community with promises of guaranteed 10% returns, leaving over $1.7 million in net losses after spending at least $900,000 at local casinos.",
+  "byline": "By The Securities & Courts Desk",
+  "dateline": "SEATTLE",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "live_updates": [
+    {
+      "text": "On Dec. 28, U.S. District Judge Ricardo S. Martinez sentenced Jenni Yoon Jeong Lee, 53, of Federal Way, Washington, to 63 months in federal prison after she pleaded guilty to three wire fraud counts and two bank fraud counts.",
+      "ago": "Dec 28"
+    },
+    {
+      "text": "FBI investigators traced $3.5 million collected from at least 24 victims—over $1.7 million in actual net losses after Ponzi-style lulling payments—including at least $900,000 spent at area casinos. A restitution hearing is set for March 2027.",
+      "ago": "Dec 28"
+    }
+  ],
+  "financials": {
+    "amount_usd": 3500000,
+    "amount_display": "$3.5M Gross Defrauded ($1.7M+ Net Loss)",
+    "fine_usd": null,
+    "fine_display": "Restitution Pending March 2027 Hearing",
+    "fine_ratio_pct": null,
+    "prison_months": 63,
+    "prison_display": "63 Months Federal Prison",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 26,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-29T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 20,
+      "no_admission": 0,
+      "accountability_gap": 6
+    },
+    "rationale": "Jenni Yoon Jeong Lee pleaded guilty to three wire fraud and two bank fraud counts and received a meaningful 63-month federal prison sentence for her $3.5 million ($1.7M+ net loss) affinity Ponzi scheme, though restitution was deferred to March 2027 with no punitive fine after at least $900,000 was gambled at casinos."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 28, 2026, the U.S. Attorney's Office for the Western District of Washington announced that U.S. District Judge Ricardo S. Martinez sentenced Jenni Yoon Jeong Lee, 53, of Federal Way, Washington, to 63 months in federal prison following her guilty plea to three counts of wire fraud and two counts of bank fraud. Over roughly a decade, Lee posed as a financial advisor through shell entities including Puget Sound Financial, LLC and Evergreen Property Developments LLC, promising members of the Korean American community—many of them elderly retirees with limited English proficiency—guaranteed, risk-free returns of up to 10%. An FBI investigation found she collected $3.5 million from at least 24 victims, returning a portion in classic Ponzi payouts while leaving more than $1.7 million in net losses and spending at least $900,000 at local casinos. Restitution will be determined at a March 2027 hearing.",
+    "street_equivalent": "Setting up official-sounding shell LLCs, promising elderly neighbors guaranteed 10% retirement returns, recycling half the cash as fake interest, and feeding at least $900,000 of their savings into area casinos",
+    "street_sentence": "63 months in federal prison, with restitution deferred to a March 2027 hearing"
+  },
+  "sources": [
+    {
+      "title": "Member of Korean American Community Who Held Herself Out as Financial Advisor Sentenced to Prison for Fraud",
+      "agency": "U.S. Attorney’s Office, Western District of Washington (DOJ)",
+      "url": "https://www.justice.gov/usao-wdwa/pr/member-korean-american-community-who-held-herself-out-financial-advisor-sentenced",
+      "date": "2026-12-28"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The United States Courthouse at 700 Stewart Street in Seattle, where U.S. District Judge Ricardo S. Martinez sentenced Federal Way resident Jenni Yoon Jeong Lee to 63 months in prison on Dec. 28 for running a $3.5 million affinity Ponzi scheme.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

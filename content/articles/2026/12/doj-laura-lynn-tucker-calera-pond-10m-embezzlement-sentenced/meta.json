@@ -1,0 +1,80 @@
+{
+  "id": "fc-2026-201",
+  "slug": "doj-laura-lynn-tucker-calera-pond-10m-embezzlement-sentenced",
+  "publish_date": "2026-12-29T06:05:00-05:00",
+  "edition_date": "2026-12-29",
+  "city": "Birmingham",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Northern District of Alabama (Birmingham)"
+  },
+  "category": "Corporate Embezzlement",
+  "agencies": [
+    "DOJ",
+    "USAO-NDAL",
+    "FBI"
+  ],
+  "docket_number": "U.S. v. Laura Lynn Tucker (N.D. Ala., Sentenced Dec. 28, 2026)",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "CORPORATE EMBEZZLEMENT · N.D. ALA.",
+  "headline": "Alabama Bookkeeper Who Charged Over $10 Million to Employer Credit Cards Sentenced to 9.5 Years and $9.66 Million Restitution",
+  "deck": "Laura Lynn Tucker, a 24-year office manager at a Calera pond management firm, used corporate cards assigned to herself and co-workers between 2020 and 2024 before pleading guilty to six wire fraud counts and aggravated identity theft.",
+  "byline": "By The National Courts Desk",
+  "dateline": "BIRMINGHAM, Ala.",
+  "read_time_min": 3,
+  "layout_slot": "lead-right",
+  "live_updates": [
+    {
+      "text": "On Dec. 28, U.S. District Judge Annemarie C. Axon sentenced Laura Lynn Tucker, 56, of Vance, Alabama, to 114 months (9.5 years) in federal prison and ordered $9,657,235 in restitution.",
+      "ago": "Dec 28"
+    },
+    {
+      "text": "Tucker pleaded guilty to six counts of wire fraud and one count of aggravated identity theft after embezzling more than $10 million from her Calera employer between February 2020 and December 2024.",
+      "ago": "Dec 28"
+    }
+  ],
+  "financials": {
+    "amount_usd": 10000000,
+    "amount_display": "$10M+ Embezzled Over Four Years",
+    "fine_usd": 9657235,
+    "fine_display": "$9,657,235 Federal Restitution Ordered",
+    "fine_ratio_pct": 96.6,
+    "prison_months": 114,
+    "prison_display": "114 Months (9.5 Years) Federal Prison",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 8,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-29T06:08:00-05:00",
+    "components": {
+      "fine_ratio": 6,
+      "no_admission": 0,
+      "accountability_gap": 2
+    },
+    "rationale": "After pleading guilty to six wire fraud counts and aggravated identity theft for embezzling over $10 million, Laura Lynn Tucker received a substantial 114-month (9.5-year) federal prison sentence and $9,657,235 in restitution (96.6% recovery) with no separate punitive fine."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 28, 2026, U.S. Attorney Phillip Williams Jr. for the Northern District of Alabama announced that U.S. District Judge Annemarie C. Axon sentenced Laura Lynn Tucker, 56, of Vance, Alabama, to 114 months (nine and a half years) in federal prison and ordered her to pay $9,657,235 in restitution. Tucker, who worked from 2000 to 2024 as office manager and bookkeeper for a pond management company headquartered in Calera, Alabama, pleaded guilty to six counts of wire fraud and one count of aggravated identity theft after using corporate credit cards assigned to herself, other employees, and the company to siphon more than $10 million for personal expenses between February 2020 and December 2024. The FBI Birmingham Field Office investigated the case.",
+    "street_equivalent": "Working as a small-business bookkeeper for 24 years, quietly swiping corporate cards issued to yourself and co-workers for over $10 million in personal purchases across four years—roughly $208,000 a month",
+    "street_sentence": "114 months (9.5 years) in federal prison and $9,657,235 in restitution—nearly a full decade behind bars"
+  },
+  "sources": [
+    {
+      "title": "Vance Woman Sentenced to Nine-and-a-Half Years in Prison for Embezzling More Than $10 Million From Her Employer",
+      "agency": "U.S. Attorney’s Office, Northern District of Alabama (DOJ)",
+      "url": "https://www.justice.gov/usao-ndal/pr/vance-woman-sentenced-nine-and-half-years-prison-embezzling-more-10-million-her",
+      "date": "2026-12-28"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The Hugo L. Black United States Courthouse in Birmingham, Alabama, where U.S. District Judge Annemarie C. Axon sentenced former bookkeeper Laura Lynn Tucker to 114 months in prison and $9,657,235 in restitution on Dec. 28.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

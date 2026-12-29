@@ -1,0 +1,57 @@
+{
+  "id": "fc-2026-203",
+  "slug": "fca-personal-ai-agents-investing-warning-opinion",
+  "publish_date": "2026-12-29T06:08:00-05:00",
+  "edition_date": "2026-12-29",
+  "city": "London",
+  "edition": "uk-eu",
+  "jurisdiction": {
+    "country_iso": "GB",
+    "venue": "Financial Conduct Authority (FCA), London"
+  },
+  "category": "Opinion",
+  "agencies": [
+    "FCA"
+  ],
+  "docket_number": "FCA Press Release: Personal AI Agents Consumer Research (Dec. 29, 2026)",
+  "legal_stage": "interim_order",
+  "template": "opinion",
+  "eyebrow": "OPINION",
+  "headline": "Britain’s Watchdog Warns 1 in 8 Adults Would Let an AI Agent Trade Unsupervised — While Conceding Recourse ‘Depends’",
+  "deck": "An FCA survey published Dec. 29 finds 12% of UK adults comfortable handing investment execution to a personal AI agent without per-trade approval, and 30% of 18-to-24-year-olds already using one, as the regulator offers good-habit tips instead of bright-line liability rules.",
+  "byline": "By The Editorial Board",
+  "dateline": "LONDON",
+  "read_time_min": 3,
+  "layout_slot": "rail-opinion",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "12% of UK Adults Open to Unsupervised AI Investing (30% of Ages 18–24 Using Agents)",
+    "fine_usd": null,
+    "fine_display": "£0 (Consumer Warning & Good-Habits Guidance)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "None (Regulatory Consumer Guidance)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 29, 2026, the UK Financial Conduct Authority (FCA) published consumer research conducted by Attest across 667 UK adults showing that 12% (1 in 8) would be comfortable letting a personal AI agent invest £100 on their behalf without approving every trade—8% within preset limits and 4% with no predefined limits or approval—while 30% of 18–24-year-olds report already using a personal AI agent versus 16% of all adults. Almost a third (32%) said they would expect no protection if an AI agent lost money on an investment, and 18% did not know what protection would apply. The FCA urged consumers not to share banking passwords and to 'stay in control,' while stating that consumer protections 'depend on the circumstances and firms involved.'",
+    "street_equivalent": "Publishing a survey showing millions of retail savers are ready to let autonomous bots click 'buy' on their brokerage accounts, reminding them not to hand over their bank passwords, and leaving loss-liability rules in the 'it depends' drawer",
+    "street_sentence": "No enforcement action; consumer guidance urging households to 'start small' and check protections heading into 2027"
+  },
+  "sources": [
+    {
+      "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
+      "agency": "Financial Conduct Authority (UK)",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+      "date": "2026-12-29"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "monochrome",
+    "caption": "The Royal Exchange in the City of London. On Dec. 29, Britain’s Financial Conduct Authority warned consumers to stay in control after finding 1 in 8 UK adults would allow a personal AI agent to invest without approving every trade.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

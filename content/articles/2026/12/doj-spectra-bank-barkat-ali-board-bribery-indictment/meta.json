@@ -1,0 +1,70 @@
+{
+  "id": "fc-2026-200",
+  "slug": "doj-spectra-bank-barkat-ali-board-bribery-indictment",
+  "publish_date": "2026-12-29T06:04:00-05:00",
+  "edition_date": "2026-12-29",
+  "city": "Dallas",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Northern District of Texas (Dallas)"
+  },
+  "category": "Banking & Bribery",
+  "agencies": [
+    "DOJ",
+    "USAO-NDTX",
+    "FBI",
+    "FDIC"
+  ],
+  "docket_number": "U.S. v. Barkat Ali, et al. (N.D. Tex., Indicted Dec. 28, 2026)",
+  "legal_stage": "indicted",
+  "template": "news",
+  "eyebrow": "BANK CORRUPTION INDICTMENT · N.D. TEX.",
+  "headline": "Former Spectra Bank Directors Indicted Over Alleged $785,000 Kickbacks for Voting Through $4 Million in Commercial Loans",
+  "deck": "An 11-count federal indictment in Dallas charges former board and loan-committee members Barkat Ali and Amar Ali, along with Nur Ali, with conspiring to accept bribes and route payments through family wholesale firms. All defendants are presumed innocent.",
+  "byline": "By The Banking & Courts Desk",
+  "dateline": "DALLAS",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 28, U.S. Attorney Ryan Raybould announced an 11-count federal grand jury indictment in Dallas charging Barkat Ali, Amar Ali, and Nur Ali with bank bribery conspiracy and related offenses.",
+      "ago": "Dec 28"
+    },
+    {
+      "text": "Prosecutors allege Barkat and Amar Ali sat on Spectra Bank’s board and loan committee and voted to approve roughly $4 million in commercial loans in exchange for approximately $785,000 in kickbacks; all defendants are presumed innocent.",
+      "ago": "Dec 28"
+    }
+  ],
+  "financials": {
+    "amount_usd": 4000000,
+    "amount_display": "~$4M Alleged Commercial Loans (~$785K Alleged Kickbacks)",
+    "fine_usd": null,
+    "fine_display": "Pending Trial",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 28, 2026, U.S. Attorney Ryan Raybould for the Northern District of Texas announced sweeping federal indictments charging 21 defendants across 44 felony counts in two separate financial-fraud and bank-corruption cases. In United States v. Barkat Ali, et al., an 11-count indictment charges former Spectra Bank board and loan-committee members Barkat Ali and his son Amar Ali, along with another son, Nur Ali, with conspiracy to commit bank bribery, receipt of commissions or gifts for procuring loans, and—for Amar Ali—money laundering charges. Prosecutors allege that between May and October 2019, Barkat and Amar Ali violated bank conflict-of-interest rules by voting to approve approximately $4 million in commercial loans and credit lines in exchange for roughly $785,000 in kickbacks routed through family-controlled entities or cash drops facilitated by Nur Ali. All defendants are presumed innocent unless proven otherwise in court.",
+    "street_equivalent": "If proven at trial, the indictment alleges sitting on an FDIC-insured bank’s loan committee and charging borrowers a nearly 20% under-the-table approval fee routed through family wholesale businesses",
+    "street_sentence": "Pending trial; all defendants are presumed innocent until proven otherwise"
+  },
+  "sources": [
+    {
+      "title": "Federal Grand Jury Charges 21 Defendants in Sweeping Financial Fraud and Bank Corruption Prosecutions",
+      "agency": "U.S. Attorney’s Office, Northern District of Texas (DOJ)",
+      "url": "https://www.justice.gov/usao-ndtx/pr/federal-grand-jury-charges-21-defendants-sweeping-financial-fraud-and-bank-corruption",
+      "date": "2026-12-28"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "The Earle Cabell Federal Building and U.S. Courthouse in downtown Dallas, where a federal grand jury returned an 11-count indictment charging former Spectra Bank board members Barkat Ali and Amar Ali, along with Nur Ali, in an alleged loan-kickback scheme.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

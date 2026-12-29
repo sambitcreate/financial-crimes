@@ -1,34 +1,39 @@
 {
-  "edition_date": "2026-12-28",
-  "volume": "Vol. I, No. 37",
-  "display_date": "Monday, December 28, 2026",
+  "edition_date": "2026-12-29",
+  "volume": "Vol. I, No. 38",
+  "display_date": "Tuesday, December 29, 2026",
   "tagline": "All the Crimes Fit to Fine.",
-  "published_at": "2026-12-28T06:10:00-05:00",
+  "published_at": "2026-12-29T06:10:00-05:00",
   "slots": {
-    "lead_hero": "india-ed-lns-international-5900-crore-ponzi-arrests",
-    "lead_live": "india-ed-angle-infrastructure-amit-katyal-krrish-florence-pmla",
-    "lead_right": "doj-oscar-castanos-garcia-dominican-elder-fraud-sentenced",
+    "lead_hero": "doj-goga-danelia-operation-gold-rush-medicare-plea",
+    "lead_live": "doj-spectra-bank-barkat-ali-board-bribery-indictment",
+    "lead_right": "doj-laura-lynn-tucker-calera-pond-10m-embezzlement-sentenced",
     "lead_grid": [
-      "india-ed-jaswinder-singh-randhawa-psiec-zero-period-pmla",
-      "india-ed-korvio-coin-atul-sood-crypto-ponzi-complaint",
-      "sec-leonela-duarte-mj-capital-ponzi-judgment",
-      "doj-rashid-naqvi-covid-test-kits-medicare-sentenced"
+      "doj-jenni-yoon-jeong-lee-federal-way-advisor-ponzi-sentenced",
+      "india-ed-lns-international-5900-crore-ponzi-arrests",
+      "india-ed-angle-infrastructure-amit-katyal-krrish-florence-pmla",
+      "doj-oscar-castanos-garcia-dominican-elder-fraud-sentenced"
     ],
-    "secondary_1": "india-ed-ravi-anand-epfo-commissioner-bribery-pmla",
-    "secondary_2": "doj-edpa-davis-turner-ringgold-elder-fraud-indictment",
+    "secondary_1": "india-ed-jaswinder-singh-randhawa-psiec-zero-period-pmla",
+    "secondary_2": "india-ed-korvio-coin-atul-sood-crypto-ponzi-complaint",
     "rail_feature": "sebi-jane-street-mumbai-options-manipulation",
     "rail_mini": [
+      "sec-leonela-duarte-mj-capital-ponzi-judgment",
+      "doj-rashid-naqvi-covid-test-kits-medicare-sentenced",
+      "india-ed-ravi-anand-epfo-commissioner-bribery-pmla",
+      "doj-edpa-davis-turner-ringgold-elder-fraud-indictment"
+    ],
+    "rail_opinion": [
+      "fca-personal-ai-agents-investing-warning-opinion",
+      "treasury-genius-act-stablecoin-safe-harbor-opinion",
+      "asic-holiday-cyber-shutdown-online-registers-opinion"
+    ],
+    "ledger": [
+      "fincen-aml-sanctions-whistleblower-bounty-final-rule",
       "india-ed-galaxy-enterprises-madurai-granite-pmla-attachment",
       "doj-michelle-simmons-why-not-prosper-nonprofit-plea",
       "doj-sharon-jackson-indianapolis-daycare-downspout-sentenced",
-      "sebi-magnox-infraprojects-jyotiranjan-panda-final-order"
-    ],
-    "rail_opinion": [
-      "treasury-genius-act-stablecoin-safe-harbor-opinion",
-      "asic-holiday-cyber-shutdown-online-registers-opinion",
-      "fincen-aml-sanctions-whistleblower-bounty-final-rule"
-    ],
-    "ledger": [
+      "sebi-magnox-infraprojects-jyotiranjan-panda-final-order",
       "fca-abandons-motor-finance-compensation-scheme",
       "india-ed-azam-khan-jauhar-university-pmla-complaint",
       "doj-ibrahim-abdi-minnesota-medicaid-housing-plea",
@@ -212,23 +217,28 @@
     ]
   },
   "article_slugs": [
+    "doj-goga-danelia-operation-gold-rush-medicare-plea",
+    "doj-spectra-bank-barkat-ali-board-bribery-indictment",
+    "doj-laura-lynn-tucker-calera-pond-10m-embezzlement-sentenced",
+    "doj-jenni-yoon-jeong-lee-federal-way-advisor-ponzi-sentenced",
     "india-ed-lns-international-5900-crore-ponzi-arrests",
     "india-ed-angle-infrastructure-amit-katyal-krrish-florence-pmla",
     "doj-oscar-castanos-garcia-dominican-elder-fraud-sentenced",
     "india-ed-jaswinder-singh-randhawa-psiec-zero-period-pmla",
     "india-ed-korvio-coin-atul-sood-crypto-ponzi-complaint",
+    "sebi-jane-street-mumbai-options-manipulation",
     "sec-leonela-duarte-mj-capital-ponzi-judgment",
     "doj-rashid-naqvi-covid-test-kits-medicare-sentenced",
     "india-ed-ravi-anand-epfo-commissioner-bribery-pmla",
     "doj-edpa-davis-turner-ringgold-elder-fraud-indictment",
-    "sebi-jane-street-mumbai-options-manipulation",
+    "fca-personal-ai-agents-investing-warning-opinion",
+    "treasury-genius-act-stablecoin-safe-harbor-opinion",
+    "asic-holiday-cyber-shutdown-online-registers-opinion",
+    "fincen-aml-sanctions-whistleblower-bounty-final-rule",
     "india-ed-galaxy-enterprises-madurai-granite-pmla-attachment",
     "doj-michelle-simmons-why-not-prosper-nonprofit-plea",
     "doj-sharon-jackson-indianapolis-daycare-downspout-sentenced",
     "sebi-magnox-infraprojects-jyotiranjan-panda-final-order",
-    "treasury-genius-act-stablecoin-safe-harbor-opinion",
-    "asic-holiday-cyber-shutdown-online-registers-opinion",
-    "fincen-aml-sanctions-whistleblower-bounty-final-rule",
     "fca-abandons-motor-finance-compensation-scheme",
     "india-ed-azam-khan-jauhar-university-pmla-complaint",
     "doj-ibrahim-abdi-minnesota-medicaid-housing-plea",
