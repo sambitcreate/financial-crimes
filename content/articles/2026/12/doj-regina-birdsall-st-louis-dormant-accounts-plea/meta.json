@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-208",
+  "slug": "doj-regina-birdsall-st-louis-dormant-accounts-plea",
+  "publish_date": "2026-12-30T06:04:00-05:00",
+  "edition_date": "2026-12-30",
+  "city": "St. Louis",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Eastern District of Missouri (St. Louis)"
+  },
+  "category": "Banking & Employee Embezzlement",
+  "agencies": [
+    "DOJ",
+    "USAO-EDMO"
+  ],
+  "docket_number": "U.S. v. Regina Birdsall (E.D. Mo., Plea Dec. 29, 2026)",
+  "legal_stage": "guilty_plea",
+  "template": "news",
+  "eyebrow": "BANK EMBEZZLEMENT PLEA · E.D. MO.",
+  "headline": "Bank Manager Admits Draining $406,973 From 12 Dormant Customer Accounts — Then Getting Hired at a Second Bank to Do It Twice as Fast",
+  "deck": "Regina Birdsall pleaded guilty in St. Louis federal court to two counts of bank employee embezzlement after forging account-closure signatures and cutting cashier’s checks to fabricated family members across two consecutive Missouri banks.",
+  "byline": "By The Banking & Courts Desk",
+  "dateline": "ST. LOUIS",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "live_updates": [
+    {
+      "text": "On Dec. 29, former Missouri bank manager Regina Birdsall, 41, now of Raleigh, North Carolina, pleaded guilty in U.S. District Court in St. Louis to two counts of embezzlement by a bank employee.",
+      "ago": "Dec 29"
+    },
+    {
+      "text": "Birdsall admitted stealing $406,973 across 12 customers’ dormant accounts—including ~$123,393 at one bank over three years and ~$277,580 in just six months at a second bank. Sentencing is set for March 30, 2027.",
+      "ago": "Dec 29"
+    }
+  ],
+  "financials": {
+    "amount_usd": 406973,
+    "amount_display": "$406,973 Stolen From 12 Dormant Accounts (2 Banks)",
+    "fine_usd": null,
+    "fine_display": "Pending Sentencing (Mandatory Restitution & Up to $1M Fine)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Sentencing Mar. 30, 2027 (Up to 30 Yrs Statutory Max)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 29, 2026, the U.S. Attorney's Office for the Eastern District of Missouri announced that Regina Birdsall, 41, formerly of Missouri and later residing in Raleigh, North Carolina, pleaded guilty in federal court in St. Louis to two counts of embezzlement by a bank employee. Birdsall admitted stealing a total of $406,973 from 12 customers across two separate banks where she held management roles—taking approximately $123,393 from her first employer between December 2020 and January 2024, and then moving to a second bank where she embezzled approximately $277,580 between April and October 2024. Targeting dormant and inactive accounts, Birdsall forged customer signatures, falsely claimed account holders were closing their accounts, and either cashed out balances or issued cashier's checks payable to fictitious family members. Sentencing is scheduled for March 30, 2027; each bank embezzlement count carries up to 30 years in federal prison, a $1 million fine, and mandatory restitution.",
+    "street_equivalent": "Working as a bank manager, forging closure slips on 12 customers’ dormant accounts to pay fake relatives with cashier’s checks—and after stealing $123,393 over three years at Bank One, taking a manager job at Bank Two and accelerating to $277,580 in six months",
+    "street_sentence": "Guilty plea to two counts of bank employee embezzlement; faces mandatory restitution and up to 30 years in prison at March 30, 2027 sentencing"
+  },
+  "sources": [
+    {
+      "title": "Bank Employee Admits Embezzling $406,000 From 12 Customers at Two Banks",
+      "agency": "U.S. Attorney’s Office, Eastern District of Missouri (DOJ)",
+      "url": "https://www.justice.gov/usao-edmo/pr/bank-employee-admits-embezzling-406000-12-customers-two-banks",
+      "date": "2026-12-29"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The Thomas F. Eagleton United States Courthouse in St. Louis, Missouri, where former bank manager Regina Birdsall pleaded guilty on Dec. 29 to embezzling $406,973 from 12 customers’ dormant accounts across two banks.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

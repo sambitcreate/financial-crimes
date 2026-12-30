@@ -1,0 +1,78 @@
+{
+  "id": "fc-2026-205",
+  "slug": "doj-walid-el-hage-venezuela-clap-pdvsa-laundering",
+  "publish_date": "2026-12-30T06:01:00-05:00",
+  "edition_date": "2026-12-30",
+  "city": "Miami",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Southern District of Florida (Miami)"
+  },
+  "category": "Foreign Bribery & Money Laundering",
+  "agencies": [
+    "DOJ",
+    "USAO-SDFL",
+    "HSI",
+    "FBI",
+    "DEA",
+    "IRS-CI"
+  ],
+  "docket_number": "Case No. 26-CR-20020-WILLIAMS/LETT (S.D. Fla., Unsealed Dec. 29, 2026)",
+  "legal_stage": "arrested",
+  "template": "news",
+  "eyebrow": "TRANSNATIONAL CORRUPTION · S.D. FLA.",
+  "headline": "Maduro-Linked Businessman Arrested in Unsealed Miami Indictment Over Venezuelan Food-Aid Bribes and Billions in PDVSA Oil",
+  "deck": "Walid Badih El Hage made his initial federal court appearance in Miami on an unsealed money laundering conspiracy indictment alongside Alex Nain Saab Moran—with three additional co-defendants still blacked out on the docket.",
+  "byline": "By The International Sanctions & Courts Desk",
+  "dateline": "MIAMI",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 29, Venezuelan businessman Walid Badih El Hage, 38, made his initial appearance in federal court in Miami following his arrest by the Homeland Security Task Force on an unsealed Jan. 14, 2026 indictment.",
+      "ago": "Dec 29"
+    },
+    {
+      "text": "Case No. 26-CR-20020-WILLIAMS/LETT charges El Hage, co-defendant Alex Nain Saab Moran, and three redacted defendants with conspiracy to launder monetary instruments tied to alleged CLAP food-contract bribery and PDVSA crude oil sales.",
+      "ago": "Dec 29"
+    }
+  ],
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Hundreds of Millions (CLAP) & Billions in Alleged PDVSA Oil",
+    "fine_usd": null,
+    "fine_display": "Pending Trial (Forfeiture Sought Under 18 U.S.C. § 982)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Trial (Up to 20 Years Statutory Max)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 29, 2026, the U.S. Department of Justice announced the arrest and Miami federal court initial appearance of Walid Badih El Hage, 38, a Venezuelan businessman with ties to the regime of Nicolás Maduro, following the unsealing of a federal indictment in the Southern District of Florida (Case No. 26-CR-20020-WILLIAMS/LETT, returned Jan. 14, 2026). Naming El Hage, Alex Nain Saab Moran, and three co-defendants whose names remain redacted, the indictment charges conspiracy to launder monetary instruments under 18 U.S.C. § 1956(h) spanning from at least October 2015 through January 2026. Prosecutors allege the conspirators bribed Venezuelan officials to obtain lucrative Comité Local de Abastecimiento y Producción (CLAP) public food-import contracts, used shell companies, false invoices, and fabricated shipping records from Colombia and Mexico to skim hundreds of millions of dollars meant for food aid, and—after U.S. sanctions strained Venezuela's finances beginning in 2019—exploited corrupt regime ties to obtain and sell billions of dollars' worth of state-owned Petróleos de Venezuela, S.A. (PDVSA) crude oil under false pretenses, routing proceeds through U.S. bank accounts. El Hage faces up to 20 years in prison and asset forfeiture if proven at trial; all defendants are presumed innocent.",
+    "street_equivalent": "Allegedly bribing state officials to win public food-welfare import contracts, skimming hundreds of millions of dollars via fabricated shipping invoices, and then pivoting to sell billions of dollars of state-owned crude oil through U.S. bank accounts",
+    "street_sentence": "Arrested and facing up to 20 years in federal prison plus forfeiture under 18 U.S.C. § 982; charges are allegations pending trial and all defendants are presumed innocent"
+  },
+  "sources": [
+    {
+      "title": "Venezuelan Businessman with Ties to Maduro Regime Arrested by Homeland Security Task Force on Money Laundering Charges Involving Venezuelan Food Contracts and Oil (Press Release 26-1536)",
+      "agency": "U.S. Department of Justice, Office of Public Affairs",
+      "url": "https://www.justice.gov/opa/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Unsealed Federal Indictment, United States v. Alex Nain Saab Moran, Walid Badih El Hage, et al. (Case No. 26-CR-20020-WILLIAMS/LETT)",
+      "agency": "U.S. District Court for the Southern District of Florida (via DOJ)",
+      "url": "https://www.justice.gov/opa/media/1480116/dl?inline",
+      "date": "2026-01-14"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "Edificio PDVSA 5 de Julio in Venezuela. On Dec. 29, federal prosecutors in Miami unsealed a Jan. 14 indictment charging Walid Badih El Hage, Alex Nain Saab Moran, and three redacted defendants with an alleged money laundering conspiracy involving CLAP food contracts and state-owned PDVSA oil; all defendants are presumed innocent.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "fc-2026-206",
+  "slug": "doj-paul-kroes-chanhassen-refrigeration-embezzlement-sentenced",
+  "publish_date": "2026-12-30T06:02:00-05:00",
+  "edition_date": "2026-12-30",
+  "city": "St. Paul",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the District of Minnesota (St. Paul)"
+  },
+  "category": "Corporate Embezzlement",
+  "agencies": [
+    "DOJ",
+    "USAO-MN",
+    "FBI"
+  ],
+  "docket_number": "Case No. 26-cr-136 (D. Minn., Sentenced Dec. 29, 2026)",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "INVENTORY EMBEZZLEMENT · D. MINN.",
+  "headline": "Minnesota Product Manager Who Ran a $4 Million Side Hustle Selling His Employer’s Truck Refrigeration Units Gets 41 Months",
+  "deck": "Paul Joseph Kroes spent more than five years quietly diverting transport temperature-control systems to outside buyers and masking the missing inventory in company software to buy a home, a luxury car, and brokerage shares.",
+  "byline": "By The National Courts Desk",
+  "dateline": "ST. PAUL, Minn.",
+  "read_time_min": 3,
+  "layout_slot": "lead-right",
+  "live_updates": [
+    {
+      "text": "On Dec. 29, U.S. District Judge Paul A. Magnuson sentenced Paul Joseph Kroes, 42, of Chanhassen and Shorewood, Minnesota, to 41 months in federal prison and ordered approximately $4 million in restitution.",
+      "ago": "Dec 29"
+    },
+    {
+      "text": "Kroes pleaded guilty on Aug. 27, 2026, to one count of wire fraud after admitting he stole and resold his employer’s transport temperature-control units from November 2019 through March 2025.",
+      "ago": "Dec 29"
+    }
+  ],
+  "financials": {
+    "amount_usd": 4000000,
+    "amount_display": "~$4M Embezzled Over Five Years",
+    "fine_usd": 4000000,
+    "fine_display": "~$4M Federal Restitution Ordered",
+    "fine_ratio_pct": 100.0,
+    "prison_months": 41,
+    "prison_display": "41 Months (3.4 Years) Federal Prison",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 15,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-30T06:06:00-05:00",
+    "components": {
+      "fine_ratio": 5,
+      "no_admission": 0,
+      "accountability_gap": 10
+    },
+    "rationale": "After pleading guilty to wire fraud for embezzling approximately $4 million in company refrigeration inventory over five years, Paul Joseph Kroes received a 41-month federal prison sentence and full ~$4 million restitution (100.0% recovery) plus asset forfeiture, with no separate punitive fine."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 29, 2026, the U.S. Attorney's Office for the District of Minnesota announced that U.S. District Judge Paul A. Magnuson sentenced Paul Joseph Kroes, 42, of Chanhassen and Shorewood, Minnesota, to 41 months in federal prison followed by supervised release and ordered him to pay approximately $4 million in restitution to his former employer. Kroes pleaded guilty on Aug. 27, 2026 (Case No. 26-cr-136) to one count of wire fraud. Between November 2019 and March 2025, while working as a product manager for a Minnesota retailer of transport temperature-control systems for refrigerated trucks and shipping containers, Kroes pulled inventory himself or directed co-workers to assemble orders, sold the equipment directly to unauthorized third-party buyers, disguised the missing units inside the company's internal inventory system, and funneled the ~$4 million proceeds into a personal brokerage account, real estate, and a luxury vehicle.",
+    "street_equivalent": "Using a product-manager badge for five and a half years to walk $4 million worth of truck-refrigeration equipment out the back door, coding the missing units away in warehouse software, and parking the proceeds in a brokerage account, a house, and a luxury car",
+    "street_sentence": "41 months (3.4 years) in federal prison, asset forfeiture, and approximately $4 million in restitution—roughly $97,561 embezzled per month of custody"
+  },
+  "sources": [
+    {
+      "title": "Chanhassen Man Sentenced to 41 Months in Prison for Wire Fraud and Embezzling $4 Million from Employer",
+      "agency": "U.S. Attorney’s Office, District of Minnesota (DOJ)",
+      "url": "https://www.justice.gov/usao-mn/pr/chanhassen-man-sentenced-41-months-prison-wire-fraud-and-embezzling-4-million-employer",
+      "date": "2026-12-29"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The lobby of the Warren E. Burger Federal Building and United States Courthouse in St. Paul, Minnesota, where U.S. District Judge Paul A. Magnuson sentenced former product manager Paul Joseph Kroes to 41 months in federal prison and ~$4 million in restitution on Dec. 29.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

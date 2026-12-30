@@ -1,0 +1,68 @@
+{
+  "id": "fc-2026-207",
+  "slug": "india-ed-shootspace-digital-terabyte-ponzi-attachment",
+  "publish_date": "2026-12-30T06:03:00-05:00",
+  "edition_date": "2026-12-30",
+  "city": "Ahmedabad",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Directorate of Enforcement (ED), Ahmedabad Zonal Office · Gandhinagar, Gujarat"
+  },
+  "category": "Investment Fraud & Money Laundering",
+  "agencies": [
+    "ED",
+    "Gujarat Police"
+  ],
+  "docket_number": "ED Ahmedabad Provisional Attachment Order (PMLA, 2002 · Dec. 29, 2026)",
+  "legal_stage": "interim_order",
+  "template": "news",
+  "eyebrow": "PMLA ASSET ATTACHMENT · GUJARAT",
+  "headline": "They Sold ‘Terabyte Space’ Rentals Out of GIFT City — and Allegedly Lost Over ₹5 Crore of Investor Cash in F&O Trading",
+  "deck": "India’s Enforcement Directorate provisionally attached eight properties worth ₹8.39 crore (~$985K) across GIFT City, Gandhinagar, Modasa, and Udaipur tied to M/s Shootspace Digital Pvt. Ltd. in an alleged digital-storage Ponzi probe.",
+  "byline": "By The South Asia & Enforcement Desk",
+  "dateline": "AHMEDABAD",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "live_updates": [
+    {
+      "text": "On Dec. 29, ED’s Ahmedabad Zonal Office issued a Provisional Attachment Order under the PMLA attaching eight immovable properties valued at approximately ₹8.39 crore (~$985K).",
+      "ago": "Dec 29"
+    },
+    {
+      "text": "Investigators allege M/s Shootspace Digital Pvt. Ltd., Utpal Ramabhai Patel, and Bhumi Utpal Patel solicited retail funds for purported ‘Terabyte (TB) Space’ rentals, diverted proceeds into Gujarat and Rajasthan real estate, and lost over ₹5 crore in Futures and Options trading.",
+      "ago": "Dec 29"
+    }
+  ],
+  "financials": {
+    "amount_usd": 984742,
+    "amount_display": "₹8.39 Cr (~$985K) Attached; >₹5 Cr Alleged F&O Losses",
+    "fine_usd": null,
+    "fine_display": "Pending Adjudication (8 Immovable Properties Attached)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Investigation & Trial (Dabhoda Police FIR · PMLA Probe)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 29, 2026, India's Directorate of Enforcement (ED), Ahmedabad Zonal Office, issued a Provisional Attachment Order under the Prevention of Money Laundering Act (PMLA), 2002, attaching eight immovable properties and property interests with an aggregate valuation of approximately Rs. 8.39 crore (~$984,742 at Rs. 85.2/USD) linked to M/s Shootspace Digital Pvt. Ltd. (SDPL), Utpal Ramabhai Patel, Bhumi Utpal Patel, and connected entities. Initiated on an FIR registered at Dabhoda Police Station in Gandhinagar under the Bharatiya Nyaya Sanhita, 2023, ED's investigation alleges that Shootspace Digital projected itself as a digital data-storage company and lured public investors to buy purported 'Terabyte (TB) Space' with promises of fixed monthly rental income and referral commissions. Instead, investigators allege the operation functioned as a Ponzi scheme, diverting investor funds into commercial premises at GIFT City (Gandhinagar), residential properties in Gandhinagar and Modasa, and four land parcels in Udaipur, Rajasthan—while losing more than Rs. 5 crore of investor money in Futures and Options (F&O) derivatives trading. All allegations remain untested in court pending PMLA adjudication and trial.",
+    "street_equivalent": "Selling retail investors fixed-return 'Terabyte Space' data-storage rentals from a GIFT City address, allegedly steering their deposits into eight Gujarat and Rajasthan properties and losing over ₹5 crore in options trading",
+    "street_sentence": "Provisional PMLA attachment of eight properties worth ₹8.39 crore pending Adjudicating Authority review and criminal trial; all named individuals remain presumed innocent"
+  },
+  "sources": [
+    {
+      "title": "ED Ahmedabad Press Release (29.12.2026): Provisional Attachment of Eight Immovable Properties Worth ₹8.39 Crore in M/s Shootspace Digital Pvt. Ltd. PMLA Case",
+      "agency": "Directorate of Enforcement, Government of India (ED)",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/71832ac4-59de-499f-a550-fc76e883d1b1_Press%20Release%20Shootspace%201.pdf",
+      "date": "2026-12-29"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "GIFT One and GIFT Two towers at Gujarat International Finance Tec-City (GIFT City) in Gandhinagar. On Dec. 29, the Enforcement Directorate provisionally attached eight properties worth ₹8.39 crore—including commercial premises at GIFT City—in its ongoing PMLA probe of M/s Shootspace Digital Pvt. Ltd.; allegations remain pending trial.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "fc-2026-204",
+  "slug": "mas-cimb-cgs-raffles-family-office-aml-penalties",
+  "publish_date": "2026-12-30T06:00:00-05:00",
+  "edition_date": "2026-12-30",
+  "city": "Singapore",
+  "edition": "asia-pacific",
+  "jurisdiction": {
+    "country_iso": "SG",
+    "venue": "Monetary Authority of Singapore (MAS)"
+  },
+  "category": "Money Laundering & Bank Compliance",
+  "agencies": [
+    "MAS"
+  ],
+  "docket_number": "MAS Enforcement Action (Notice 626 & SFA04-N02 Composition Penalties, Dec. 30, 2026)",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "SINGAPORE AML SWEEP · BANK, BROKER & FAMILY OFFICE",
+  "headline": "A Decade of Missed Suspicious Transactions, Unchecked Wealth, and One CEO Reprimand: MAS Compounds Three Firms for S$5.5 Million",
+  "deck": "Singapore’s central bank assessed S$5.5 million (~$4.13 million) in composition penalties across CIMB Bank Singapore, CGS International Securities, and Raffles Family Office for multi-year anti-money-laundering breaches—reprimanding one chief executive while filing zero charges.",
+  "byline": "By The Asia-Pacific Enforcement Desk",
+  "dateline": "SINGAPORE",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "live_updates": [
+    {
+      "text": "On Dec. 30, the Monetary Authority of Singapore imposed S$5.5 million (~$4.13M) in total composition penalties on CIMB Bank Berhad Singapore Branch (S$2.2M), CGS International Securities Singapore (S$1.9M), and Raffles Family Office (S$1.4M).",
+      "ago": "Dec 30"
+    },
+    {
+      "text": "MAS issued a formal reprimand to Raffles Family Office CEO Lee Yen Hui Kendrick for failing to ensure AML/CFT compliance; CGS International’s lapses spanned ten full years from March 2016 to April 2026.",
+      "ago": "Dec 30"
+    }
+  ],
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Up to 10-Yr AML/CFT Control Lapses Across 3 Licensed Firms",
+    "fine_usd": 4125000,
+    "fine_display": "S$5.5M (~$4.13M) Composition Penalties (S$2.2M / S$1.9M / S$1.4M)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Compounded Offences; 1 CEO Reprimanded, 0 Execs Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 79,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-30T06:06:00-05:00",
+    "components": {
+      "fine_ratio": 40,
+      "no_admission": 15,
+      "accountability_gap": 24
+    },
+    "rationale": "MAS compounded multi-year AML/CFT breaches—including a decade-long compliance breakdown at CGS International Securities—for S$5.5M total (~$4.13M across a regional bank branch, broker-dealer, and multi-family office) with no admission of liability, zero licences revoked, and only one non-monetary CEO reprimand."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 30, 2026, the Monetary Authority of Singapore (MAS) imposed S$5.5 million (~$4.13 million USD) in total composition penalties on three financial institutions for breaches of MAS Notice 626 and Notice SFA04-N02 anti-money-laundering and countering the financing of terrorism (AML/CFT) rules: S$2.2 million on CIMB Bank Berhad, Singapore Branch (CIMBS) for breaches from November 2019 to March 2023 including failing to adequately review unusually large transactions flagged as suspicious by its own system and establish source-of-wealth controls for higher-risk clients; S$1.9 million on CGS International Securities Singapore Pte. Ltd. (CGSI) for ten years of breaches from March 2016 to April 2026 including failing to promptly file suspicious transaction reports and obtain senior management approval for high-risk clients; and S$1.4 million on Raffles Family Office Pte. Ltd. (RFOPL) for breaches from March 2019 to November 2025 including onboarding clients before completing identity verification and screening. MAS issued a formal reprimand to RFOPL CEO Lee Yen Hui Kendrick, but compounded all institutional offences administratively with zero criminal prosecutions, zero personal fines, and zero licence revocations.",
+    "street_equivalent": "Operating a bank branch, a securities brokerage, and a wealth-management family office for three to ten years while leaving system-flagged large transactions unreviewed, skipping high-risk source-of-wealth checks, and onboarding clients before verifying who they are",
+    "street_sentence": "S$1.4M to S$2.2M administrative composition checks per firm (S$5.5M total), independent compliance reviewers, one public reprimand for the family office CEO, and zero charges or licence revocations"
+  },
+  "sources": [
+    {
+      "title": "MAS Imposes Composition Penalty on 3 Financial Institutions for AML/CFT Breaches",
+      "agency": "Monetary Authority of Singapore (MAS)",
+      "url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalty-on-3-financial-institutions-for-amlcft-breaches",
+      "date": "2026-12-30"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "sage",
+    "theme": "newsprint",
+    "caption": "Financial towers along Shenton Way in Singapore’s central business district. On Dec. 30, the Monetary Authority of Singapore announced S$5.5 million in composition penalties against CIMB Bank Singapore, CGS International Securities Singapore, and Raffles Family Office for multi-year anti-money-laundering breaches.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

@@ -1215,6 +1215,22 @@
     "toySubtext": "108 MOS FEDERAL PRISON",
     "alt": "Impressionist oil painting of the John Joseph Moakley United States Courthouse in Boston, where Oscar Manuel Castanos Garcia was sentenced to nine years in federal prison for a transnational elder fraud network."
   },
+  "doj-paul-kroes-chanhassen-refrigeration-embezzlement-sentenced": {
+    "refImage": "/paint-refs/doj-paul-kroes-chanhassen-refrigeration-embezzlement-sentenced.jpg",
+    "subject": "Warren E. Burger Federal Building and United States Courthouse, St. Paul, Minnesota",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Warren_E._Burger_Federal_Building,_St._Paul,_Minnesota_lobby.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.5,
+      "v": 0.54
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "gavel-ripple",
+    "toyText": "41 MOS · ~$4M",
+    "toySubtext": "SENTENCED · D. MINN.",
+    "alt": "Impressionist oil study of the lobby of the Warren E. Burger Federal Building and United States Courthouse in St. Paul, Minnesota, where U.S. District Judge Paul A. Magnuson sentenced Paul Joseph Kroes to 41 months in federal prison and approximately $4 million in restitution."
+  },
   "doj-philips-respironics-335m-recalled-cpap-dpa": {
     "refImage": "/paint-refs/doj-philips-respironics-335m-recalled-cpap-dpa.jpg",
     "subject": "Philips global headquarters at Prinses Irenestraat 59, Amsterdam",
@@ -1262,6 +1278,22 @@
     "toyText": "22,898 FAKE CLAIMS",
     "toySubtext": "41 MOS PRISON · $1.97M",
     "alt": "Impressionist oil study of the Thomas F. Eagleton United States Courthouse in St. Louis, illustrating the 41-month federal prison sentence of lab owner Rashid Naqvi in a $1.97 million Medicare COVID-19 test-kit fraud case."
+  },
+  "doj-regina-birdsall-st-louis-dormant-accounts-plea": {
+    "refImage": "/paint-refs/doj-regina-birdsall-st-louis-dormant-accounts-plea.jpg",
+    "subject": "Thomas F. Eagleton United States Courthouse, St. Louis, Missouri",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Eagleton_courthouse.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.45,
+      "v": 0.44
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "envelopes",
+    "toyText": "2 BANKS · $406.9K",
+    "toySubtext": "GUILTY PLEA · E.D. MO.",
+    "alt": "Impressionist oil study of the Thomas F. Eagleton United States Courthouse in St. Louis, Missouri, where former bank manager Regina Birdsall pleaded guilty to embezzling $406,973 from 12 dormant customer accounts across two banks."
   },
   "doj-richard-keech-medicare-hospice-94-percent-alive": {
     "refImage": "/paint-refs/doj-richard-keech-medicare-hospice-94-percent-alive.jpg",
@@ -1422,6 +1454,22 @@
     "toyText": "GOOGLED STATUTE",
     "toySubtext": "GUILTY PLEAS · $312K GAIN",
     "alt": "Impressionist oil painting of a Rivian R1T electric pickup truck, illustrating guilty pleas by former Volkswagen subsidiary engineers Michael Stamp and Marcus Plank to insider trading ahead of the Volkswagen-Rivian joint venture."
+  },
+  "doj-walid-el-hage-venezuela-clap-pdvsa-laundering": {
+    "refImage": "/paint-refs/doj-walid-el-hage-venezuela-clap-pdvsa-laundering.jpg",
+    "subject": "Edificio PDVSA 5 de Julio, Petróleos de Venezuela office building",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edificio_PDVSA_5_de_Julio.jpg",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.49,
+      "v": 0.44
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "redaction",
+    "toyText": "3 NAMES REDACTED",
+    "toySubtext": "ARRESTED · S.D. FLA.",
+    "alt": "Impressionist oil painting of the Edificio PDVSA 5 de Julio building in Venezuela, illustrating the unsealed Southern District of Florida money laundering indictment and arrest of Walid Badih El Hage involving alleged CLAP food contract bribery and PDVSA oil sales."
   },
   "elie-schwartz-nightingale-crowdstreet-fraud": {
     "refImage": "/paint-refs/elie-schwartz-nightingale-crowdstreet-fraud.jpg",
@@ -2223,6 +2271,22 @@
     "toySubtext": "87+ SHELLS · PMLA PROBE",
     "alt": "Impressionist oil study of the Supreme Court of India in New Delhi, accompanying coverage of the Enforcement Directorate's ₹556.72 crore provisional property attachment in the ₹8,852 crore Royal Twinkle Star Club and Citrus Check Inns investigation."
   },
+  "india-ed-shootspace-digital-terabyte-ponzi-attachment": {
+    "refImage": "/paint-refs/india-ed-shootspace-digital-terabyte-ponzi-attachment.jpg",
+    "subject": "GIFT One and GIFT Two towers at Gujarat International Finance Tec-City (GIFT City), Gandhinagar",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tallest_Building_in_Gujarat_Gift_One.jpg",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.62
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "crash-line",
+    "toyText": "₹8.39 CR ATTACHED",
+    "toySubtext": "PMLA ORDER · PENDING TRIAL",
+    "alt": "Impressionist oil painting of the GIFT City towers in Gandhinagar, Gujarat, illustrating the Enforcement Directorate’s provisional PMLA attachment of eight properties worth ₹8.39 crore tied to M/s Shootspace Digital Pvt. Ltd."
+  },
   "india-ed-style-o-safe-investment-plan-raids": {
     "refImage": "/paint-refs/india-ed-style-o-safe-investment-plan-raids.jpg",
     "subject": "Bahu Fort in Jammu, Jammu & Kashmir, India",
@@ -2318,6 +2382,22 @@
     "toyText": "4-MIN TRADE GAP",
     "toySubtext": "11 YRS COMBINED",
     "alt": "Impressionist oil painting of Southwark Crown Court in London, where Redinel and Oerta Korfuzi received a record 11 combined years in prison for work-from-home insider trading."
+  },
+  "mas-cimb-cgs-raffles-family-office-aml-penalties": {
+    "refImage": "/paint-refs/mas-cimb-cgs-raffles-family-office-aml-penalties.jpg",
+    "subject": "Financial towers along Shenton Way in Singapore’s central business district",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Singapore_-_Shenton_Way_IMG_9664.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.42,
+      "v": 0.46
+    },
+    "paletteMood": "banknote-emerald",
+    "toyKind": "stamp",
+    "toyText": "S$5.5M COMPOUNDED",
+    "toySubtext": "1 REPRIMAND · 0 CHARGED",
+    "alt": "Impressionist oil painting of financial towers along Shenton Way in Singapore, illustrating the Monetary Authority of Singapore’s S$5.5 million composition penalties against CIMB Bank Singapore, CGS International Securities Singapore, and Raffles Family Office."
   },
   "mas-eagle-hospitality-reit-ceo-takoushian-fine": {
     "refImage": "/paint-refs/mas-eagle-hospitality-reit-ceo-takoushian-fine.jpg",
