@@ -1,0 +1,74 @@
+{
+  "id": "fc-2026-212",
+  "slug": "india-ed-kalpana-financial-services-amit-mandal-pmla-arrest",
+  "publish_date": "2026-12-31T06:03:00-05:00",
+  "edition_date": "2026-12-31",
+  "city": "Bhubaneswar",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Special Court (PMLA), Bhubaneswar, Odisha · Directorate of Enforcement"
+  },
+  "category": "Investment Fraud & Money Laundering",
+  "agencies": [
+    "ED",
+    "Odisha Police EOW"
+  ],
+  "docket_number": "ECIR/BBZO/05/2026 (Special Court PMLA, Bhubaneswar · Remanded Dec. 30, 2026)",
+  "legal_stage": "arrested",
+  "template": "news",
+  "eyebrow": "PMLA ARREST · BHUBANESWAR, ODISHA",
+  "headline": "After Skipping Seven ED Summonses—Including Dates He Picked Himself—Proprietor Arrested in ₹120 Crore Odisha Deposit Probe",
+  "deck": "India’s Enforcement Directorate arrested Amit Mandal of M/s Kalpana Financial Services under the PMLA over an alleged share-market deposit scheme promising 3.5% to 7% monthly returns, post-dated cheques, and foreign-tour referral perks.",
+  "byline": "By The South Asia & Enforcement Desk",
+  "dateline": "BHUBANESWAR",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "live_updates": [
+    {
+      "text": "On Dec. 30, ED’s Bhubaneswar Zonal Office announced the Dec. 29 PMLA arrest of Amit Mandal, proprietor of M/s Kalpana Financial Services; the Special Court (PMLA) in Bhubaneswar remanded him to judicial custody until Jan. 12, 2027.",
+      "ago": "Dec 30"
+    },
+    {
+      "text": "ED investigators said Mandal failed to appear on seven Section 50 summonses—including adjournment dates he requested—following Nov. 4 searches across 11 premises that froze ₹4.56 crore across 36 bank accounts and a demat account.",
+      "ago": "Dec 30"
+    }
+  ],
+  "financials": {
+    "amount_usd": 14084507,
+    "amount_display": "₹120 Cr (~$14.1M) Alleged Credits; ₹4.56 Cr Frozen",
+    "fine_usd": null,
+    "fine_display": "Pending Trial (₹4.56 Cr Frozen Across 36 Accounts)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Judicial Custody Until Jan. 12, 2027 (PMLA Arrest)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 30, 2026, India's Directorate of Enforcement (ED), Bhubaneswar Zonal Office, announced the arrest of Amit Mandal—proprietor of M/s Kalpana Financial Services—on Dec. 29 under Section 19 of the Prevention of Money Laundering Act (PMLA), 2002 (ECIR/BBZO/05/2026, originating from an Economic Offences Wing, Bhubaneswar FIR under IPC Sections 406, 420, 467, 468, 471, and 120-B, the Banning of Unregulated Deposit Schemes Act, 2019, and the IT Act). On Dec. 30, the Special Court (PMLA) in Bhubaneswar remanded Mandal to judicial custody until Jan. 12, 2027. ED alleges that Mandal and local agents operated an unregulated investment scheme through M/s Kalpana Financial Services, M/s Kalpana Consultancy Services, M/s Murali Consultancy Services, and M/s Kalpamit Consultancy Private Limited, promising retail depositors fixed monthly returns of 3.5% to 7% under the guise of share-market trading via WhatsApp promotions, post-dated cheques, cheque-cum-loan agreements, and foreign-tour referral incentives—with approximately Rs. 120 crore (~$14.08 million at Rs. 85.2/USD) credited into suspected accounts before payouts allegedly halted around July 2024. Earlier searches on Nov. 4, 2026 across 11 premises in Odisha and West Bengal froze approximately Rs. 4.56 crore across 36 bank accounts and one demat account (and separately triggered a Wildlife Protection Act referral after suspected elephant jawbones and sambar deer antlers were found at an associate's residence). ED stated Mandal skipped seven Section 50 summonses, including adjournment dates he requested himself. All allegations remain pending investigation and trial.",
+    "street_equivalent": "Allegedly collecting ₹120 crore across Odisha and West Bengal with promises of 3.5% to 7% monthly stock-trading returns, post-dated cheques, and foreign-tour perks—then skipping seven consecutive federal PMLA summonses including dates requested by the accused",
+    "street_sentence": "Arrested under Section 19 of the PMLA and remanded to judicial custody until Jan. 12, 2027 alongside ₹4.56 crore in frozen bank balances; all accused remain presumed innocent pending trial"
+  },
+  "sources": [
+    {
+      "title": "ED Bhubaneswar Press Release (30.12.2026): Arrest of Amit Mandal Under PMLA in M/s Kalpana Financial Services and Others Case",
+      "agency": "Directorate of Enforcement, Government of India (ED)",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/5b524951-a55d-488b-b384-212b8c50c8ad_Draft%20Press%20Release-%20Amit%20Mandal%20Arrest.pdf",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "ED Bhubaneswar Press Release (06.11.2026): Search Operations and Freezing of ₹4.5 Crore Across 36 Accounts in Kalpana Financial Services Case",
+      "agency": "Directorate of Enforcement, Government of India (ED)",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/d2713cdf-3c16-4a56-b6c9-1fec8ca4dd56_Draft%20Press%20Release%20Search%20Kalpana%20Financial%20Services_5.pdf",
+      "date": "2026-11-06"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The High Court of Orissa in Cuttack, Odisha. On Dec. 30, the Special Court (PMLA) in neighboring Bhubaneswar remanded M/s Kalpana Financial Services proprietor Amit Mandal to judicial custody until Jan. 12, 2027 in an alleged ₹120 crore investment-scheme investigation; all charges remain pending.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

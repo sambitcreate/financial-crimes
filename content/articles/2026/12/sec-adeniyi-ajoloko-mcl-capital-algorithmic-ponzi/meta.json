@@ -1,0 +1,75 @@
+{
+  "id": "fc-2026-210",
+  "slug": "sec-adeniyi-ajoloko-mcl-capital-algorithmic-ponzi",
+  "publish_date": "2026-12-31T06:01:00-05:00",
+  "edition_date": "2026-12-31",
+  "city": "Albany",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the Northern District of New York"
+  },
+  "category": "Investment Fraud & Ponzi Schemes",
+  "agencies": [
+    "SEC",
+    "USAO-NDNY",
+    "FBI"
+  ],
+  "docket_number": "No. 1:26-cv-02671-AMN-CBF (N.D.N.Y. filed Dec. 29, 2026); SEC LR-26730",
+  "legal_stage": "civil_complaint",
+  "template": "news",
+  "eyebrow": "SEC ENFORCEMENT · NORTHERN DISTRICT OF NEW YORK",
+  "headline": "His Pitchbook Claimed a 14.6% Gain During the Covid Crash; the SEC Alleges His ‘Algorithmic’ Fund Barely Traded and Lost $4,033",
+  "deck": "The SEC charged former New York CPA Adeniyi Mayowa Ajoloko—and federal prosecutors brought parallel criminal charges—alleging he raised over $3.3 million from 57 church and community investors for MCL Capital while diverting nearly $1.2 million for personal use.",
+  "byline": "By The Securities Enforcement Desk",
+  "dateline": "ALBANY, N.Y.",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 30, the SEC published Litigation Release No. 26730 announcing civil antifraud charges filed Dec. 29 in the Northern District of New York against Monroe, N.Y., resident Adeniyi Mayowa Ajoloko, founder of MCL Capital LLC and MCL Investments, LP (MCL SV Fund).",
+      "ago": "Dec 30"
+    },
+    {
+      "text": "The U.S. Attorney’s Office for the Northern District of New York announced parallel criminal charges; all allegations remain unproven pending litigation and trial.",
+      "ago": "Dec 30"
+    }
+  ],
+  "financials": {
+    "amount_usd": 3300000,
+    "amount_display": "$3.3M+ Raised (~$1.2M Allegedly Diverted; >$2.1M Losses)",
+    "fine_usd": null,
+    "fine_display": "Pending Litigation (Disgorgement & Civil Penalties Sought)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Parallel USAO-NDNY Criminal Charges",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 29, 2026 (announced Dec. 30 via Litigation Release No. 26730), the U.S. Securities and Exchange Commission filed a civil enforcement complaint (No. 1:26-cv-02671-AMN-CBF, N.D.N.Y.) charging 44-year-old former New York CPA Adeniyi Mayowa Ajoloko—founder and operator of MCL Capital LLC (originally MyCreditLeverage LLC), MCL Capital Partners, LLC, and MCL Investments, LP (also known as MCL SV Fund)—with orchestrating an alleged $3.3 million fraudulent securities offering from September 2017 through September 2023. According to the SEC, Ajoloko solicited at least 57 investors, including retirees, church members, and members of the Nigerian community in New York, directing many to roll retirement savings into self-directed IRAs by touting a 'proprietary algorithmic trading strategy' and pitchbooks claiming +20.4% in Q4 2019 and +14.6% in Q1 2020. In reality, the SEC alleges Ajoloko lost money nearly every year (including at least $400,000 between Sept. 2017 and Sept. 2019 and virtually zero trading from Oct. 2019 to Feb. 2020), misappropriated nearly $1.2 million (~35% of funds raised) for personal and family expenses, made Ponzi-like payouts, and caused investor losses exceeding $2.1 million. The U.S. Attorney's Office for the Northern District of New York announced parallel criminal charges. All allegations remain untested in court.",
+    "street_equivalent": "Pitching a 'proprietary algorithmic' hedge fund claiming +14.6% Covid-crash returns to church congregants and retirees while allegedly executing almost zero trades for five months and diverting 35% of deposits to personal accounts",
+    "street_sentence": "Pending SEC civil enforcement lawsuit seeking permanent injunctions, disgorgement, and civil penalties alongside parallel USAO-NDNY criminal charges; defendant remains presumed innocent"
+  },
+  "sources": [
+    {
+      "title": "Litigation Release No. 26730: SEC Charges New York Investment Adviser Adeniyi Mayowa Ajoloko in Alleged Fraudulent Investment Scheme",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26730",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "SEC Complaint: SEC v. Adeniyi Mayowa Ajoloko, No. 1:26-cv-02671-AMN-CBF (N.D.N.Y.)",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/files/litigation/complaints/2026/comp26730.pdf",
+      "date": "2026-12-29"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "The James T. Foley U.S. Courthouse in Albany, New York, home to the Northern District of New York. On Dec. 29, the SEC filed a civil antifraud complaint alleging Adeniyi Mayowa Ajoloko raised over $3.3 million for an ‘algorithmic’ fund that lost money nearly every year; all claims remain pending.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

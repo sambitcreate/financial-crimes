@@ -671,6 +671,22 @@
     "toySubtext": "NO ADMISSION · CHINA RAILS",
     "alt": "Impressionist oil painting of a cobalt-blue BMW X7 sport-utility vehicle, illustrating BMW's $23.72 million False Claims Act settlement over alleged customs-duty evasion on Chinese-made roof rails."
   },
+  "doj-brian-enell-bme-trucking-cable-reels-plea": {
+    "refImage": "/paint-refs/doj-brian-enell-bme-trucking-cable-reels-plea.jpg",
+    "subject": "Fiber-optic cable reels staged along a roadway",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-10-06_-_Glasfaserausbau_-_Symbolfotos_(2).jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.56,
+      "v": 0.63
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "envelopes",
+    "toyText": "$4.75M GHOST REELS",
+    "toySubtext": "GUILTY PLEA · SENTENCING",
+    "alt": "Impressionist oil painting of industrial fiber-optic cable reels along a roadway, illustrating Brian Marshall Enell's guilty plea to a $4.75 million phantom cable-reel invoice and bankruptcy fraud scheme."
+  },
   "doj-creaghan-harry-784m-medicare-braces-conviction": {
     "refImage": "/paint-refs/doj-creaghan-harry-784m-medicare-braces-conviction.jpg",
     "subject": "Red Ferrari California (Rosso Corsa), luxury sports car model cited in DOJ filing",
@@ -1423,6 +1439,22 @@
     "toySubtext": "$785K KICKBACKS ALLEGED",
     "alt": "Impressionist oil painting of the Earle Cabell Federal Building and U.S. Courthouse in Dallas, illustrating the 11-count federal bank-bribery indictment involving former Spectra Bank directors."
   },
+  "doj-stephanie-hockridge-nathan-reis-blueacorn-ppp-appeal": {
+    "refImage": "/paint-refs/doj-stephanie-hockridge-nathan-reis-blueacorn-ppp-appeal.jpg",
+    "subject": "John Minor Wisdom U.S. Court of Appeals Building, New Orleans",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Minor_Wisdom_U.S._Courthouse.jpg",
+    "sourceLicense": "CC BY 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.56,
+      "v": 0.5
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "gavel-ripple",
+    "toyText": "APPEALS REJECTED",
+    "toySubtext": "10 YRS · $63.9M ORDERED",
+    "alt": "Impressionist oil painting of the John Minor Wisdom U.S. Court of Appeals Building in New Orleans, where the Fifth Circuit affirmed Stephanie Hockridge's 10-year prison sentence and $63.9 million restitution order in the Blueacorn PPP fraud case."
+  },
   "doj-theodore-woo-hedge-fund-cfo-sentenced": {
     "refImage": "/paint-refs/doj-theodore-woo-hedge-fund-cfo-sentenced.jpg",
     "subject": "U.S. District Judge Lewis A. Kaplan, Southern District of New York",
@@ -2143,6 +2175,22 @@
     "toySubtext": "PMLA COMPLAINT · ₹4.08 CR",
     "alt": "Impressionist oil painting of the Open Hand Monument in Chandigarh, illustrating India’s Enforcement Directorate PMLA prosecution complaint against retired PSIEC General Manager Jaswinder Singh Randhawa and three co-accused."
   },
+  "india-ed-kalpana-financial-services-amit-mandal-pmla-arrest": {
+    "refImage": "/paint-refs/india-ed-kalpana-financial-services-amit-mandal-pmla-arrest.jpg",
+    "subject": "High Court of Orissa, Cuttack, Odisha",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odisha_High_Court.JPG",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.56,
+      "v": 0.54
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "coins",
+    "toyText": "₹120 CR ALLEGED",
+    "toySubtext": "PMLA ARREST · REMANDED",
+    "alt": "Impressionist oil painting of the High Court of Orissa in Cuttack, accompanying coverage of the Enforcement Directorate's Bhubaneswar PMLA arrest of Amit Mandal in the M/s Kalpana Financial Services probe."
+  },
   "india-ed-karaikal-hotel-france-hawala-attachment": {
     "refImage": "/paint-refs/india-ed-karaikal-hotel-france-hawala-attachment.jpg",
     "subject": "High Court of Judicature at Madras, Chennai",
@@ -2686,6 +2734,22 @@
     "toyText": "$2.78M GYM TIP",
     "toySubtext": "SEC CIVIL COMPLAINT",
     "alt": "Impressionist oil painting of Blizzard Entertainment's campus entrance in Irvine, California, illustrating an SEC civil insider-trading complaint over $2.78 million in alleged pre-merger Activision options profits."
+  },
+  "sec-adeniyi-ajoloko-mcl-capital-algorithmic-ponzi": {
+    "refImage": "/paint-refs/sec-adeniyi-ajoloko-mcl-capital-algorithmic-ponzi.jpg",
+    "subject": "James T. Foley U.S. Courthouse, Albany, New York",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:James_T._Foley_United_States_Courthouse,_Albany,_New_York.jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.46,
+      "v": 0.48
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "crash-line",
+    "toyText": "$3.3M ALGO ALLEGED",
+    "toySubtext": "SEC COMPLAINT · PENDING",
+    "alt": "Impressionist oil painting of the James T. Foley U.S. Courthouse in Albany, New York, accompanying coverage of the SEC civil complaint alleging a $3.3 million investment scheme by Adeniyi Mayowa Ajoloko."
   },
   "sec-alex-mashinsky-celsius-final-judgment": {
     "refImage": "/paint-refs/sec-alex-mashinsky-celsius-final-judgment.jpg",

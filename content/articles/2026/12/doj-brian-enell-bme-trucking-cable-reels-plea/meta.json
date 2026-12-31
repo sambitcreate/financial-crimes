@@ -1,0 +1,69 @@
+{
+  "id": "fc-2026-211",
+  "slug": "doj-brian-enell-bme-trucking-cable-reels-plea",
+  "publish_date": "2026-12-31T06:02:00-05:00",
+  "edition_date": "2026-12-31",
+  "city": "Columbia",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. District Court for the District of South Carolina"
+  },
+  "category": "Corporate & Bankruptcy Fraud",
+  "agencies": [
+    "DOJ",
+    "USAO-SC",
+    "FBI"
+  ],
+  "docket_number": "U.S. District Court, District of South Carolina (Plea Announced Dec. 29, 2026)",
+  "legal_stage": "guilty_plea",
+  "template": "news",
+  "eyebrow": "SOUTH CAROLINA GUILTY PLEA · FREIGHT & BANKRUPTCY FRAUD",
+  "headline": "Trucking Owner Pleads Guilty to Billing $4.75 Million for Phantom Empty Cable Reels Hauled by a Deceased Driver",
+  "deck": "BME Trucking proprietor Brian Marshall Enell admitted running a four-year fake-invoice scheme using forged bills of lading and a freight factoring firm—then understating assets and denying a family trust under perjury penalty in Chapter 7 bankruptcy.",
+  "byline": "By The Federal Courts Desk",
+  "dateline": "COLUMBIA, S.C.",
+  "read_time_min": 3,
+  "layout_slot": "lead-right",
+  "live_updates": [
+    {
+      "text": "On Dec. 29, the U.S. Attorney’s Office for the District of South Carolina announced that Lexington trucking executive Brian Marshall Enell, 59, pleaded guilty to wire fraud and making false statements in a federal bankruptcy proceeding.",
+      "ago": "Dec 29"
+    },
+    {
+      "text": "Prosecutors said Enell billed a fiber-optic cable customer $4.75 million for hundreds of non-existent empty steel reel return trips—crediting a deceased driver, a former employee, and a non-CDL individual—before concealing assets in Chapter 7.",
+      "ago": "Dec 29"
+    }
+  ],
+  "financials": {
+    "amount_usd": 4750000,
+    "amount_display": "$4.75M Phantom Cable-Reel Invoices",
+    "fine_usd": null,
+    "fine_display": "Pending Sentencing (Mandatory Restitution)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Sentencing (Up to 25 Yrs Statutory Max)",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 29, 2026, the U.S. Attorney's Office for the District of South Carolina announced that Brian Marshall Enell, 59, of Lexington, South Carolina, owner and operator of BME Trucking Inc., pleaded guilty to wire fraud and making false declarations in relation to a federal bankruptcy proceeding. Between January 2019 and July 2023, while contracted to haul fiber-optic cables and returnable steel reels for a victim business, Enell systematically billed the customer for hundreds of non-existent empty steel reel return shipments. Prosecutors said Enell fabricated shipping requests, forged signatures on fraudulent bills of lading and invoices, routed claims through a freight factoring company for immediate cash payouts, and even listed trips as completed by a deceased driver, a former employee no longer at BME, and an individual who never held a commercial driver's license—netting approximately $4.75 million. After the scheme collapsed, Enell filed for Chapter 7 bankruptcy protection and submitted false schedules under penalty of perjury that understated his income and bank balances and falsely denied his financial interest in a family trust. He faces up to 20 years in federal prison for wire fraud and up to 5 years for bankruptcy false statements at sentencing before Chief U.S. District Judge Sherri A. Lydon.",
+    "street_equivalent": "Billing a commercial client $4.75 million over four years for hundreds of phantom empty steel-reel return trips allegedly driven by a deceased trucker, cashing out immediately through a factoring firm, and then hiding a family trust in Chapter 7 bankruptcy",
+    "street_sentence": "Guilty plea entered to federal wire fraud and bankruptcy false statements; faces up to 25 years combined statutory maximum prison and mandatory restitution at sentencing"
+  },
+  "sources": [
+    {
+      "title": "Lexington Trucking Company Owner Pleads Guilty to False Statements and $4.75 Million Shipping Invoice Fraud Scheme",
+      "agency": "U.S. Attorney’s Office, District of South Carolina",
+      "url": "https://www.justice.gov/usao-sc/pr/lexington-trucking-company-owner-pleads-false-statements-and-475-million-shipping",
+      "date": "2026-12-29"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "Fiber-optic cable reels staged for transport. On Dec. 29, Lexington, S.C., trucking owner Brian Marshall Enell pleaded guilty to wire fraud and bankruptcy false statements after billing a customer $4.75 million for hundreds of non-existent empty steel reel return shipments.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

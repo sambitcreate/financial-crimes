@@ -1,0 +1,93 @@
+{
+  "id": "fc-2026-209",
+  "slug": "doj-stephanie-hockridge-nathan-reis-blueacorn-ppp-appeal",
+  "publish_date": "2026-12-31T06:00:00-05:00",
+  "edition_date": "2026-12-31",
+  "city": "Fort Worth",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. Court of Appeals for the Fifth Circuit & U.S. District Court, Northern District of Texas"
+  },
+  "category": "Pandemic Relief & Wire Fraud",
+  "agencies": [
+    "DOJ",
+    "USAO-NDTX",
+    "FBI",
+    "SBA-OIG"
+  ],
+  "docket_number": "No. 25-11332 (5th Cir. Dec. 24, 2026); USDC No. 4:24-CR-287-2 (N.D. Tex.)",
+  "legal_stage": "sentenced",
+  "template": "news",
+  "eyebrow": "FIFTH CIRCUIT AFFIRMS · $63.9M BLUEACORN PPP FRAUD",
+  "headline": "Former TV News Anchor and Husband Lose Final Appeals Over $63.9 Million Blueacorn PPP Loan Scheme",
+  "deck": "The Fifth Circuit unanimously found ‘no reversible error’ in Stephanie Hockridge’s wire-fraud conspiracy conviction, 10-year prison sentence, and $63.9 million restitution order—leaving both Blueacorn co-founders facing a decade in federal prison after prosecutors clawed back nearly $30 million from Nevada family trusts.",
+  "byline": "By The Federal Courts Desk",
+  "dateline": "FORT WORTH",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "live_updates": [
+    {
+      "text": "On Dec. 29, the U.S. Attorney’s Office for the Northern District of Texas announced that federal appeals by Blueacorn co-founders Stephanie Hockridge and Nathan Reis were rejected, upholding both 10-year prison sentences and $63.9 million in restitution.",
+      "ago": "Dec 29"
+    },
+    {
+      "text": "In a unanimous Dec. 24 published opinion (No. 25-11332), Fifth Circuit Judges Stuart Kyle Duncan, Kurt D. Engelhardt, and Irma Ramirez rejected more than a dozen defense challenges, upholding the district court’s $63.6 million loss calculation.",
+      "ago": "Dec 24"
+    }
+  ],
+  "financials": {
+    "amount_usd": 63600000,
+    "amount_display": "$63.6M Revised PPP Loss (>$65M Initial PSR)",
+    "fine_usd": 63900000,
+    "fine_display": "$63.9M Restitution (~$30M Clawed Back From Nevada Trusts)",
+    "fine_ratio_pct": 100.5,
+    "prison_months": 120,
+    "prison_display": "10 Years Each (120 Months · Appeals Rejected)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 10,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2026-12-31T06:06:00-05:00",
+    "components": {
+      "fine_ratio": 2,
+      "no_admission": 0,
+      "accountability_gap": 8
+    },
+    "rationale": "The Fifth Circuit affirmed 10-year (120-month) federal prison sentences for both Blueacorn co-founders and $63.9 million in restitution (100.5% of the $63.6 million revised loss), alongside a ~$30 million garnishment of Nevada family trusts after jury conviction and guilty plea."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 29, 2026, the U.S. Attorney's Office for the Northern District of Texas announced that federal appeals brought by Blueacorn co-founders Stephanie Hockridge (a former Phoenix television news anchor) and her husband Nathan Reis had been rejected. In a unanimous published opinion issued Dec. 24, 2026 (No. 25-11332), the U.S. Court of Appeals for the Fifth Circuit affirmed Hockridge's jury conviction for conspiracy to commit wire fraud (18 U.S.C. § 1349), her 120-month (10-year) prison sentence, and $63.9 million in restitution (against a revised fraud loss estimate of approximately $63.6 million, initially calculated above $65 million in the presentence report), rejecting more than a dozen appellate arguments including venue, acquitted-conduct loss attribution under U.S.S.G. § 1B1.3, and Sixth Amendment restitution challenges. Reis, who pleaded guilty to conspiracy, also lost his appeal of his 10-year sentence and joint restitution. In parallel post-conviction asset recovery on April 29, 2026, a federal court granted the government's garnishment of Nevada family trusts into which the couple had moved brokerage proceeds, recovering approximately $30 million for the U.S. Small Business Administration.",
+    "street_equivalent": "Operating a pandemic loan middleman and 'VIPPP' referral channel that coached borrowers to submit fabricated payroll records, altered bank statements, and bogus tax filings for over $63 million in SBA-backed loans, then parking roughly $30 million of the proceeds in newly formed Nevada family trusts",
+    "street_sentence": "10 years (120 months) in federal prison each for both co-founders, $63.9 million in joint restitution affirmed by the Fifth Circuit, and ~$30 million already garnished from their Nevada trusts"
+  },
+  "sources": [
+    {
+      "title": "Appeals Rejected for Former TV News Anchor Stephanie Hockridge and Husband Nathan Reis",
+      "agency": "U.S. Attorney’s Office, Northern District of Texas",
+      "url": "https://www.justice.gov/usao-ndtx/pr/appeals-rejected-former-tv-news-anchor-stephanie-hockridge-and-husband-nathan-reis",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "United States v. Stephanie Hockridge, No. 25-11332 (Published Opinion Affirming Conviction, Sentence, and Restitution)",
+      "agency": "U.S. Court of Appeals for the Fifth Circuit",
+      "url": "https://www.ca5.uscourts.gov/opinions/pub/25/25-11332-CR0.pdf",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Nevada Trusts Ordered to Return Approximately $30 Million Transferred by Convicted Fraudsters",
+      "agency": "U.S. Attorney’s Office, Northern District of Texas",
+      "url": "https://www.justice.gov/usao-ndtx/pr/nevada-trusts-ordered-return-approximately-30-million-transferred-convicted-fraudsters",
+      "date": "2026-04-29"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "The John Minor Wisdom U.S. Court of Appeals Building in New Orleans, seat of the Fifth Circuit. On Dec. 24, a unanimous panel rejected more than a dozen appellate challenges from Blueacorn co-founder Stephanie Hockridge, affirming her 10-year federal prison term and $63.9 million restitution order.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
