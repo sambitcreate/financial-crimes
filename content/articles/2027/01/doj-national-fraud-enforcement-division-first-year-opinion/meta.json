@@ -1,0 +1,60 @@
+{
+  "id": "fc-2027-005",
+  "slug": "doj-national-fraud-enforcement-division-first-year-opinion",
+  "publish_date": "2027-01-01T06:04:00-05:00",
+  "edition_date": "2027-01-01",
+  "city": "Washington",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. Department of Justice · National Fraud Enforcement Division"
+  },
+  "category": "Opinion",
+  "agencies": [
+    "DOJ",
+    "HHS",
+    "IRS-CI",
+    "USDA-OIG"
+  ],
+  "docket_number": "DOJ Press Release No. 26-1539 (Dec. 30, 2026)",
+  "legal_stage": "interim_order",
+  "template": "opinion",
+  "eyebrow": "OPINION",
+  "headline": "DOJ’s New Fraud Division Tallies 1,100 Years in Prison for Benefits Schemes — and a Single-Window Concierge Desk for Corporate Self-Disclosures",
+  "deck": "In its Dec. 30 year-end scorecard, Main Justice’s first new division in twenty years boasts 780+ defendants and $8 billion in alleged taxpayer-program fraud, while pairing stiff custodial averages for individual billers with streamlined leniency lanes for corporations.",
+  "byline": "By The Editorial Board",
+  "dateline": "WASHINGTON",
+  "read_time_min": 4,
+  "layout_slot": "rail-opinion",
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "$8B+ Alleged Fraud Across 780+ Defendants (Apr.–Dec. 2026 Scorecard)",
+    "fine_usd": null,
+    "fine_display": "300+ Sentenced to 1,100+ Prison Years (Policy Review)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Average ~3.7 Years Per Sentenced Individual (DOJ Division Report)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 30, 2026, the U.S. Department of Justice published Press Release No. 26-1539 announcing the inaugural 2026 results of the National Fraud Enforcement Division, created on April 7, 2026 by Attorney General Todd Blanche as DOJ's first new division in 20 years and grown within eight months to over 400 employees, detailees, and contractors under Assistant Attorney General Colin M. McDonald. DOJ reported charging more than 780 defendants in cases involving over $8 billion in alleged fraud and sentencing more than 300 defendants to over 1,100 combined years in prison (~3.7 years on average). The Division's featured operations centered overwhelmingly on government-program and benefits cases—including the June 23 National Health Care Fraud Takedown (455 defendants, $6.5B+ alleged fraud), Dec. 7 Affordable Care Act enrollment indictments (31 foreign nationals, $730M alleged), Oct. 21 USDA/SNAP actions (40+ defendants, ~$45M), Sept. 14 SBA/PPP actions (80 defendants, $245M+), Oct. 14 tax surge (76 defendants, $490M+), and the Trade Fraud Task Force ($1B+ in recoveries and charged losses)—alongside an Oct. 15 coordinated DOJ/HHS single-disclosure channel allowing corporations to make one filing to seek leniency under DOJ's Corporate Enforcement Policy and HHS's disclosure framework.",
+    "street_equivalent": "Building a 400-person enforcement division that averages 3.7 years in prison per sentenced individual across Medicare, SNAP, and student-aid takedowns while installing a one-stop DOJ/HHS self-disclosure fast lane for corporate compliance departments",
+    "street_sentence": "Policy review of DOJ Press Release No. 26-1539 (Dec. 30, 2026); all cited unadjudicated charges remain allegations pending court disposition"
+  },
+  "sources": [
+    {
+      "title": "National Fraud Enforcement Division Delivers Landmark First-Year Results (Press Release No. 26-1539)",
+      "agency": "U.S. Department of Justice, Office of Public Affairs",
+      "url": "https://www.justice.gov/opa/pr/national-fraud-enforcement-division-delivers-landmark-first-year-results",
+      "date": "2026-12-30"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "monochrome",
+    "caption": "The Robert F. Kennedy Department of Justice Building on Pennsylvania Avenue in Washington. On Dec. 30, DOJ published the inaugural scorecard for its 400-person National Fraud Enforcement Division, highlighting over 780 defendants charged and a coordinated DOJ/HHS corporate self-disclosure lane.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

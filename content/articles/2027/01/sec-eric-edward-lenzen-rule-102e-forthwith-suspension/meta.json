@@ -1,0 +1,92 @@
+{
+  "id": "fc-2027-004",
+  "slug": "sec-eric-edward-lenzen-rule-102e-forthwith-suspension",
+  "publish_date": "2027-01-01T06:03:00-05:00",
+  "edition_date": "2027-01-01",
+  "city": "Milwaukee",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "U.S. Securities and Exchange Commission (Administrative Proceeding) · U.S. District Court, Eastern District of Wisconsin"
+  },
+  "category": "Securities & Tax Enforcement",
+  "agencies": [
+    "SEC",
+    "USAO-EDWI",
+    "IRS-CI"
+  ],
+  "docket_number": "SEC Release No. 34-107389 (File No. 3-22818, Dec. 31, 2026); Wis. Sup. Ct. No. 2025XX196-D",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "SEC RULE 102(E) BAR · 630 DAYS LATER",
+  "headline": "Twenty-One Months After Wisconsin Suspended His Law License Over $2.46 Million in Unpaid Taxes, the SEC Issues an Order of ‘Forthwith’ Suspension",
+  "deck": "On New Year’s Eve, the SEC barred former Milwaukee capital-markets attorney Eric Edward Lenzen from practicing before the Commission—630 days after the Wisconsin Supreme Court suspended his license and 26 months after his 16-month federal prison sentence.",
+  "byline": "By The Securities Enforcement Desk",
+  "dateline": "WASHINGTON",
+  "read_time_min": 3,
+  "layout_slot": "lead-grid",
+  "live_updates": [
+    {
+      "text": "On Dec. 31, the SEC issued Release No. 34-107389 (File No. 3-22818), an Order of Forthwith Suspension under Rule 102(e)(2) barring 46-year-old Milwaukee capital-markets attorney Eric Edward Lenzen from appearing or practicing before the Commission.",
+      "ago": "Dec 31"
+    },
+    {
+      "text": "The order rests on the Wisconsin Supreme Court’s April 10, 2025 summary suspension of Lenzen’s law license (No. 2025XX196-D) following his October 2024 federal sentence of 16 months in prison for willfully failing to pay $2.46 million in federal income taxes.",
+      "ago": "Dec 31"
+    }
+  ],
+  "financials": {
+    "amount_usd": 2462706,
+    "amount_display": "$2.46M Unpaid Federal Income Taxes (~$4.2M IRS Liability w/ Interest)",
+    "fine_usd": 0,
+    "fine_display": "$0 Additional SEC Fine (Rule 102(e)(2) Bar Only; ~$4.2M IRS Liability)",
+    "fine_ratio_pct": 0,
+    "prison_months": 16,
+    "prison_display": "16 Months Federal Prison (Oct. 2024 Tax Sentence) + SEC Practice Bar",
+    "admitted_guilt": true
+  },
+  "slap_on_wrist_score": 28,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2027-01-01T06:05:00-05:00",
+    "components": {
+      "fine_ratio": 10,
+      "no_admission": 0,
+      "accountability_gap": 18
+    },
+    "rationale": "Following his guilty plea to two tax misdemeanors covering $2,462,705.50 in unpaid federal income taxes (~$4.2 million IRS liability with penalties and interest), former capital-markets attorney Eric Edward Lenzen received 16 months in federal prison, a Wisconsin bar suspension, and—630 days later—an SEC Rule 102(e)(2) practice bar carrying $0 additional SEC penalty."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 31, 2026, the U.S. Securities and Exchange Commission issued Release No. 34-107389 (Administrative Proceeding File No. 3-22818), an Order of Forthwith Suspension under Rule 102(e)(2) barring 46-year-old Wisconsin attorney Eric Edward Lenzen—whose capital-markets and financial-services legal practice included advising on corporate transactional documents filed with the SEC—from appearing or practicing before the Commission. Rule 102(e)(2) provides for immediate suspension of any attorney suspended or disbarred by a state court or convicted of a felony or crime of moral turpitude. The SEC's Dec. 31, 2026 order relied on the Supreme Court of Wisconsin's April 10, 2025 summary suspension order (No. 2025XX196-D)—issued 630 days earlier after Lenzen did not respond to its Feb. 3, 2025 show-cause order—following Lenzen's October 2024 federal criminal sentencing in the Eastern District of Wisconsin. In that criminal prosecution, Lenzen pleaded guilty to two misdemeanor counts of willful failure to pay federal income taxes totaling $2,462,705.50 across tax years 2016–2021 (with total IRS restitution and liability exceeding $4.2 million including interest and penalties) while funding private jet travel, jewelry, golf memberships, and home remodels, and was sentenced to 16 months in federal prison.",
+    "street_equivalent": "Advising public-company clients on SEC filings while willfully skipping $2.46 million in personal federal income taxes over six years to fund private planes, jewelry, and golf clubs—then waiting 630 days after your state bar suspension for the SEC to deliver a 'forthwith' practice bar",
+    "street_sentence": "16 months in federal prison and ~$4.2 million in IRS tax liability in the October 2024 criminal case, Wisconsin law-license suspension in April 2025, and an SEC Rule 102(e)(2) practice bar with $0 additional SEC penalty on Dec. 31, 2026"
+  },
+  "sources": [
+    {
+      "title": "Securities Exchange Act of 1934 Release No. 107389 (File No. 3-22818): Order of Forthwith Suspension Pursuant to Rule 102(e)(2) — Eric Edward Lenzen",
+      "agency": "U.S. Securities and Exchange Commission (SEC)",
+      "url": "https://www.sec.gov/files/litigation/admin/2026/34-107389.pdf",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Office of Lawyer Regulation v. Eric E. Lenzen, No. 2025XX196-D (Order of Summary Suspension)",
+      "agency": "Supreme Court of Wisconsin",
+      "url": "https://www.wicourts.gov/sc/order/DisplayDocImage.pdf?docId=941589",
+      "date": "2025-04-10"
+    },
+    {
+      "title": "Milwaukee Lawyer Sentenced to 16 Months Imprisonment for Failure to Pay Taxes",
+      "agency": "U.S. Attorney’s Office, Eastern District of Wisconsin",
+      "url": "https://www.justice.gov/usao-edwi/pr/milwaukee-lawyer-sentenced-16-months-imprisonment-failure-pay-taxes",
+      "date": "2024-10-16"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The U.S. Federal Building and Courthouse in Milwaukee, Wisconsin, seat of the Eastern District of Wisconsin. On Dec. 31, the SEC issued a Rule 102(e)(2) order of forthwith suspension against former Milwaukee capital-markets attorney Eric Edward Lenzen, 630 days after the Wisconsin Supreme Court suspended his law license.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

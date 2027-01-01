@@ -1,34 +1,39 @@
 {
-  "edition_date": "2026-12-31",
-  "volume": "Vol. I, No. 40",
-  "display_date": "Thursday, December 31, 2026",
+  "edition_date": "2027-01-01",
+  "volume": "Vol. II, No. 1",
+  "display_date": "Friday, January 1, 2027",
   "tagline": "All the Crimes Fit to Fine.",
-  "published_at": "2026-12-31T06:10:00-05:00",
+  "published_at": "2027-01-01T06:08:00-05:00",
   "slots": {
-    "lead_hero": "doj-stephanie-hockridge-nathan-reis-blueacorn-ppp-appeal",
-    "lead_live": "sec-adeniyi-ajoloko-mcl-capital-algorithmic-ponzi",
-    "lead_right": "doj-brian-enell-bme-trucking-cable-reels-plea",
+    "lead_hero": "nyag-snap-inc-337m-multistate-consent-judgment",
+    "lead_live": "nyag-powerschool-1-2m-student-data-breach-settlement",
+    "lead_right": "india-ed-alfaraa-infraprojects-gangaramani-bank-of-baroda-pmla",
     "lead_grid": [
-      "india-ed-kalpana-financial-services-amit-mandal-pmla-arrest",
-      "mas-cimb-cgs-raffles-family-office-aml-penalties",
-      "doj-walid-el-hage-venezuela-clap-pdvsa-laundering",
-      "doj-paul-kroes-chanhassen-refrigeration-embezzlement-sentenced"
+      "sec-eric-edward-lenzen-rule-102e-forthwith-suspension",
+      "doj-stephanie-hockridge-nathan-reis-blueacorn-ppp-appeal",
+      "sec-adeniyi-ajoloko-mcl-capital-algorithmic-ponzi",
+      "doj-brian-enell-bme-trucking-cable-reels-plea"
     ],
-    "secondary_1": "india-ed-shootspace-digital-terabyte-ponzi-attachment",
-    "secondary_2": "doj-regina-birdsall-st-louis-dormant-accounts-plea",
+    "secondary_1": "india-ed-kalpana-financial-services-amit-mandal-pmla-arrest",
+    "secondary_2": "mas-cimb-cgs-raffles-family-office-aml-penalties",
     "rail_feature": "sebi-jane-street-mumbai-options-manipulation",
     "rail_mini": [
+      "doj-walid-el-hage-venezuela-clap-pdvsa-laundering",
+      "doj-paul-kroes-chanhassen-refrigeration-embezzlement-sentenced",
+      "india-ed-shootspace-digital-terabyte-ponzi-attachment",
+      "doj-regina-birdsall-st-louis-dormant-accounts-plea"
+    ],
+    "rail_opinion": [
+      "doj-national-fraud-enforcement-division-first-year-opinion",
+      "fca-personal-ai-agents-investing-warning-opinion",
+      "treasury-genius-act-stablecoin-safe-harbor-opinion"
+    ],
+    "ledger": [
       "doj-goga-danelia-operation-gold-rush-medicare-plea",
       "doj-spectra-bank-barkat-ali-board-bribery-indictment",
       "doj-laura-lynn-tucker-calera-pond-10m-embezzlement-sentenced",
-      "doj-jenni-yoon-jeong-lee-federal-way-advisor-ponzi-sentenced"
-    ],
-    "rail_opinion": [
-      "fca-personal-ai-agents-investing-warning-opinion",
-      "treasury-genius-act-stablecoin-safe-harbor-opinion",
-      "asic-holiday-cyber-shutdown-online-registers-opinion"
-    ],
-    "ledger": [
+      "doj-jenni-yoon-jeong-lee-federal-way-advisor-ponzi-sentenced",
+      "asic-holiday-cyber-shutdown-online-registers-opinion",
       "india-ed-lns-international-5900-crore-ponzi-arrests",
       "india-ed-angle-infrastructure-amit-katyal-krrish-florence-pmla",
       "doj-oscar-castanos-garcia-dominican-elder-fraud-sentenced",
@@ -226,22 +231,27 @@
     ]
   },
   "article_slugs": [
+    "nyag-snap-inc-337m-multistate-consent-judgment",
+    "nyag-powerschool-1-2m-student-data-breach-settlement",
+    "india-ed-alfaraa-infraprojects-gangaramani-bank-of-baroda-pmla",
+    "sec-eric-edward-lenzen-rule-102e-forthwith-suspension",
     "doj-stephanie-hockridge-nathan-reis-blueacorn-ppp-appeal",
     "sec-adeniyi-ajoloko-mcl-capital-algorithmic-ponzi",
     "doj-brian-enell-bme-trucking-cable-reels-plea",
     "india-ed-kalpana-financial-services-amit-mandal-pmla-arrest",
     "mas-cimb-cgs-raffles-family-office-aml-penalties",
+    "sebi-jane-street-mumbai-options-manipulation",
     "doj-walid-el-hage-venezuela-clap-pdvsa-laundering",
     "doj-paul-kroes-chanhassen-refrigeration-embezzlement-sentenced",
     "india-ed-shootspace-digital-terabyte-ponzi-attachment",
     "doj-regina-birdsall-st-louis-dormant-accounts-plea",
-    "sebi-jane-street-mumbai-options-manipulation",
+    "doj-national-fraud-enforcement-division-first-year-opinion",
+    "fca-personal-ai-agents-investing-warning-opinion",
+    "treasury-genius-act-stablecoin-safe-harbor-opinion",
     "doj-goga-danelia-operation-gold-rush-medicare-plea",
     "doj-spectra-bank-barkat-ali-board-bribery-indictment",
     "doj-laura-lynn-tucker-calera-pond-10m-embezzlement-sentenced",
     "doj-jenni-yoon-jeong-lee-federal-way-advisor-ponzi-sentenced",
-    "fca-personal-ai-agents-investing-warning-opinion",
-    "treasury-genius-act-stablecoin-safe-harbor-opinion",
     "asic-holiday-cyber-shutdown-online-registers-opinion",
     "india-ed-lns-international-5900-crore-ponzi-arrests",
     "india-ed-angle-infrastructure-amit-katyal-krrish-florence-pmla",

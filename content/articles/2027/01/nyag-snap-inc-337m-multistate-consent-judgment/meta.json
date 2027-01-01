@@ -1,0 +1,92 @@
+{
+  "id": "fc-2027-001",
+  "slug": "nyag-snap-inc-337m-multistate-consent-judgment",
+  "publish_date": "2027-01-01T06:00:00-05:00",
+  "edition_date": "2027-01-01",
+  "city": "New York",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "Supreme Court of the State of New York, County of New York (38-Jurisdiction Coalition)"
+  },
+  "category": "Tech Platforms & Consumer Protection",
+  "agencies": [
+    "NY AG",
+    "CA AG",
+    "Multistate AGs"
+  ],
+  "docket_number": "People of the State of New York v. Snap Inc. — Consent Judgment and Order (NYSCEF Doc. No. 2, Dec. 30, 2026)",
+  "legal_stage": "settlement",
+  "template": "news",
+  "eyebrow": "MULTISTATE SETTLEMENT · 38 ATTORNEYS GENERAL",
+  "headline": "Snap Denies Liability Over Addictive Teen Feeds and Paid Streak Restorations — Then Agrees to Pay 38 States $337 Million on an Eight-Year Installment Plan",
+  "deck": "New York Attorney General Letitia James, California Attorney General Rob Bonta, and 36 counterparts filed a $337.4 million consent judgment (capped at $500 million if all eligible jurisdictions join) stretching annual payments through January 2034, with an express denial of liability and zero executives charged.",
+  "byline": "By The Technology & Enforcement Desk",
+  "dateline": "NEW YORK",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "live_updates": [
+    {
+      "text": "On Dec. 30, New York Attorney General Letitia James and 37 other state and territorial attorneys general announced a $337.4 million consent judgment with Snap Inc. resolving years-long investigations into Snapchat’s youth-engagement features.",
+      "ago": "Dec 30"
+    },
+    {
+      "text": "Under Exhibit 1 of the New York filing, Snap will pay $337,380,734.97 across eight annual installments through Jan. 30, 2034—including $26.69 million to New York and $46.67 million to California—while expressly denying all allegations and liability.",
+      "ago": "Dec 30"
+    }
+  ],
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Nationwide Youth-Addiction & Deceptive-Practices Claims (38 Jurisdictions)",
+    "fine_usd": 337380735,
+    "fine_display": "$337.4M Over 8 Years ($42.1M/Yr; Up to $500M Cap; $26.7M NY / $46.7M CA)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Civil Consent Judgment; 0 Execs Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 92,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2027-01-01T06:05:00-05:00",
+    "components": {
+      "fine_ratio": 42,
+      "no_admission": 15,
+      "accountability_gap": 35
+    },
+    "rationale": "Snap Inc. resolved deceptive-practices claims across 38 attorneys general for $337.38 million stretched over eight annual installments of roughly $42.1 million through 2034 (under 1% of annual revenue per year), with an express denial of liability and zero executives charged."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 30, 2026, New York Attorney General Letitia James, California Attorney General Rob Bonta, and a bipartisan coalition of 36 other state and territorial attorneys general filed parallel Consent Judgments and Orders against Snap Inc. in state courts—including People of the State of New York v. Snap Inc. (Supreme Court, New York County, NYSCEF Doc. No. 2). The coalition alleged violations of state consumer-protection statutes (including NY Executive Law § 63(12) and GBL §§ 349–350), contending Snap intentionally designed Snapchat features—such as algorithmically curated Spotlight and Discover feeds, incessant notifications, disappearing messages without in-app nudity blurring, and gamified Streaks that users can pay to restore—to hook teens while misleading the public about platform harms. Under the Consent Judgment, Snap expressly denies the allegations and any liability, pays $337,380,734.97 across eight annual installments through January 30, 2034 (roughly $42.14 million per year, rising up to a $500 million cap if all eligible jurisdictions join; New York's allocation is $26,691,805.29 and California's base allocation is $46,672,535.99), and implements age verification, 90-minute daily non-messaging teen limits (dropping to 60 minutes in Phase 2 once peer platforms settle), midnight–6 a.m. access blocks, and independent audits. Zero executives were charged.",
+    "street_equivalent": "Monetizing teen social pressure so thoroughly that minors pay cash to revive lapsed messaging streaks while allegedly misleading parents about platform risks, then resolving 38 state investigations via an eight-year interest-free layaway plan of ~$42.1 million a year with a blanket denial of liability",
+    "street_sentence": "$337.38 million paid across eight annual installments through January 2034 plus platform guardrails and independent auditing, with an express denial of liability and zero executives charged"
+  },
+  "sources": [
+    {
+      "title": "Attorney General James Secures $337 Million from Snap and Reforms to Protect Children",
+      "agency": "New York Office of the Attorney General",
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-337-million-snap-and-reforms-protect-children",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "People of the State of New York v. Snap Inc. — Consent Judgment and Order (NYSCEF Doc. No. 2)",
+      "agency": "Supreme Court of the State of New York / New York OAG",
+      "url": "https://ag.ny.gov/sites/default/files/settlements-agreements/new-york-v-snap-inc-consent-judgment-and-order-2026_0.pdf",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Attorney General Bonta Secures Settlement with Parent Company of Snapchat, Continues Fight to Protect Youth Online",
+      "agency": "California Office of the Attorney General",
+      "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-secures-settlement-parent-company-snapchat-continues",
+      "date": "2026-12-30"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "Evan Spiegel, co-founder and chief executive officer of Snap Inc. On Dec. 30, Snap agreed to pay $337.4 million over eight years to 38 attorneys general while expressly denying liability over Snapchat’s youth-engagement features; neither Spiegel nor any executive was charged.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

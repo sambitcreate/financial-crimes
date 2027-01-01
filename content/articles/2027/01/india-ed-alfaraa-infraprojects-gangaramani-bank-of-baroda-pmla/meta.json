@@ -1,0 +1,68 @@
+{
+  "id": "fc-2027-003",
+  "slug": "india-ed-alfaraa-infraprojects-gangaramani-bank-of-baroda-pmla",
+  "publish_date": "2027-01-01T06:02:00-05:00",
+  "edition_date": "2027-01-01",
+  "city": "Mumbai",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Directorate of Enforcement (Mumbai Zonal Office-I) · Prevention of Money Laundering Act, 2002"
+  },
+  "category": "Bank Fraud & Money Laundering",
+  "agencies": [
+    "ED",
+    "CBI"
+  ],
+  "docket_number": "ED Mumbai Zonal Office-I Provisional Attachment Order (Dec. 29, 2026; Press Release Dec. 31, 2026)",
+  "legal_stage": "interim_order",
+  "template": "news",
+  "eyebrow": "INDIA PMLA ATTACHMENT · ₹255.74 CR BANK OF BARODA PROBE",
+  "headline": "Promoters Moved Six Mumbai Properties to a Family Trust and Daughter ‘Without Consideration’ Mid-Probe; ED Attaches ₹43.78 Crore in Bank of Baroda Case",
+  "deck": "India’s Enforcement Directorate provisionally attached seven commercial and residential properties across Bandra West, Juhu, Santacruz West, and Andheri East linked to Alfara’a Infraprojects Pvt. Ltd. and promoter Dr. Jawaharlal Rijhumal Gangaramani over an alleged ₹255.74 crore (~$30M) bank-credit fraud.",
+  "byline": "By The South Asia & Enforcement Desk",
+  "dateline": "MUMBAI",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "live_updates": [
+    {
+      "text": "On Dec. 31, ED’s Mumbai Zonal Office-I announced a Dec. 29 Provisional Attachment Order under Section 5(1) of the PMLA covering seven Mumbai immovable properties valued at ₹43,78,51,800 (~₹43.78 crore / ~$5.14 million).",
+      "ago": "Dec 31"
+    },
+    {
+      "text": "Stemming from a CBI Economic Offences Branch (Chennai) FIR alleging a ₹255.74 crore (~$30.02 million) wrongful loss to Bank of Baroda, ED alleged promoters transferred all seven properties without consideration to a family trust and their daughter during the investigation.",
+      "ago": "Dec 31"
+    }
+  ],
+  "financials": {
+    "amount_usd": 30016432,
+    "amount_display": "₹255.74 Cr (~$30.02M) Alleged Loss to Bank of Baroda",
+    "fine_usd": null,
+    "fine_display": "Pending Investigation (₹43.78 Cr / ~$5.14M Properties Provisionally Attached)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Pending Adjudication & Trial (Section 5(1) PMLA Attachment)",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 31, 2026, India's Directorate of Enforcement (ED), Mumbai Zonal Office-I, announced Provisional Attachment Order dated Dec. 29, 2026 under Section 5(1) of the Prevention of Money Laundering Act (PMLA), 2002, provisionally attaching seven Mumbai immovable properties—commercial offices and residential premises in Andheri (East), Bandra (West), Santacruz (West), and Juhu—worth Rs. 43,78,51,800 (approximately Rs. 43.78 crore, or ~$5.14 million at Rs. 85.2/USD). The PMLA investigation stems from an FIR registered by the Central Bureau of Investigation (CBI), Economic Offences Branch, Chennai, against M/s Alfara'a Infraprojects Pvt. Ltd. (AIPL), promoter Dr. Jawaharlal Rijhumal Gangaramani, and others alleging cheating, forgery, criminal conspiracy, and corruption causing a wrongful loss of Rs. 255.74 crore (~$30.02 million) to Bank of Baroda. ED alleges AIPL availed fund-based and non-fund-based credit using fabricated financial statements and forged documents, routing discounted Letter of Credit proceeds through beneficiary entities back to AIPL and group companies including M/s Belgium Aluminium & Glass Industries Pvt. Ltd. (BAGIPL) without genuine goods supply, obtaining Bank Guarantees on forged renovation agreements, and securing Foreign Bank Guarantees for fictitious export transactions. ED further alleges that during the pending probe, Dr. Jawaharlal Gangaramani and Smt. Usha Jawaharlal Gangaramani transferred six of the seven Mumbai properties without consideration to M/s Gangaramani Family Private Trust and then without consideration to their daughter, Ms. Shalini Jawaharlal Gangaramani (alongside transferring the seventh property directly to her without consideration), to dissipate assets and evade attachment. All allegations remain under investigation.",
+    "street_equivalent": "Allegedly obtaining ₹255.74 crore in Bank of Baroda credit via fabricated financial statements, forged renovation agreements, and fictitious export guarantees—then transferring seven prime Bandra, Juhu, Santacruz, and Andheri properties to a family trust and daughter for zero rupees while investigators are watching",
+    "street_sentence": "Provisional Attachment Order under Section 5(1) PMLA freezing ₹43.78 crore (~$5.14 million) in Mumbai real estate pending Adjudicating Authority confirmation and trial; all accused remain presumed innocent"
+  },
+  "sources": [
+    {
+      "title": "ED Mumbai Zonal Office-I Press Release (31.12.2026): Provisional Attachment of Seven Mumbai Immovable Properties Worth ₹43.78 Crore in Alfara’a Infraprojects / Bank of Baroda PMLA Probe",
+      "agency": "Directorate of Enforcement, Government of India (ED)",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/9b52fb0d-31bc-4f52-978d-8c52514e5584_MBZO-I%20Press%20Release%20dated%201.pdf",
+      "date": "2026-12-31"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "The Mumbai coastline and Bandra–Worli Sea Link leading toward Bandra West. On Dec. 31, India’s Enforcement Directorate announced a provisional PMLA attachment of seven properties across Bandra West, Juhu, Santacruz West, and Andheri East valued at ₹43.78 crore in its ₹255.74 crore Bank of Baroda probe; all allegations remain pending.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

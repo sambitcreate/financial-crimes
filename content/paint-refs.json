@@ -1215,6 +1215,22 @@
     "toySubtext": "$1.1M CHARITY TO CASINO",
     "alt": "Impressionist oil study of the James A. Byrne United States Courthouse in Philadelphia, illustrating the wire-fraud guilty plea of Why Not Prosper founder Michelle Anne Simmons."
   },
+  "doj-national-fraud-enforcement-division-first-year-opinion": {
+    "refImage": "/paint-refs/doj-national-fraud-enforcement-division-first-year-opinion.jpg",
+    "subject": "Robert F. Kennedy Department of Justice Building, Washington, D.C.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg",
+    "sourceLicense": "CC BY 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.52,
+      "v": 0.42
+    },
+    "paletteMood": "monochrome-noir",
+    "toyKind": "redaction",
+    "toyText": "780+ CHARGED",
+    "toySubtext": "$8B+ ALLEGED · 9 MONTHS",
+    "alt": "Monochrome impressionist oil painting of the Robert F. Kennedy Department of Justice Building in Washington, D.C., illustrating an editorial column examining the National Fraud Enforcement Division year-end scorecard."
+  },
   "doj-oscar-castanos-garcia-dominican-elder-fraud-sentenced": {
     "refImage": "/paint-refs/doj-oscar-castanos-garcia-dominican-elder-fraud-sentenced.jpg",
     "subject": "John Joseph Moakley United States Courthouse, Boston",
@@ -2047,6 +2063,22 @@
     "toySubtext": "4 MACHINES SEIZED · CGST",
     "alt": "Impressionist oil painting of North Block on Raisina Hill in New Delhi, headquarters of India's Ministry of Finance, accompanying coverage of a C.G.S.T. Faridabad raid in Rewari under the H.S.N.S. Cess Act."
   },
+  "india-ed-alfaraa-infraprojects-gangaramani-bank-of-baroda-pmla": {
+    "refImage": "/paint-refs/india-ed-alfaraa-infraprojects-gangaramani-bank-of-baroda-pmla.jpg",
+    "subject": "Mumbai coastline and Bandra–Worli Sea Link leading toward Bandra West",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mumbai_Skyline_with_Bandra%E2%80%93Worli_Sea_Link_25_July_2018_(1).jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.58,
+      "v": 0.54
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "envelopes",
+    "toyText": "₹43.78 CR FROZEN",
+    "toySubtext": "PMLA PROBE · PENDING",
+    "alt": "Impressionist oil painting of the Mumbai skyline and Bandra–Worli Sea Link, illustrating the Enforcement Directorate provisional attachment of seven Mumbai properties in its Bank of Baroda probe."
+  },
   "india-ed-amira-pure-foods-feoa-restitution": {
     "refImage": "/paint-refs/india-ed-amira-pure-foods-feoa-restitution.jpg",
     "subject": "Raw Indian Basmati Rice",
@@ -2559,6 +2591,22 @@
     "toySubtext": "0 PRISON · FOUNDERS FLED",
     "alt": "Impressionist oil study of the neoclassical colonnade of the New York County Courthouse at 60 Centre Street in Lower Manhattan, accompanying coverage of the $1.367 billion civil default judgment against NovaTechFx founders Cynthia and Eddy Petion."
   },
+  "nyag-powerschool-1-2m-student-data-breach-settlement": {
+    "refImage": "/paint-refs/nyag-powerschool-1-2m-student-data-breach-settlement.jpg",
+    "subject": "New York State Education Building, Albany, New York",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NYSED_Building_Night_2.JPG",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.48,
+      "v": 0.52
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "stamp",
+    "toyText": "$0.81 PER RECORD",
+    "toySubtext": "NO ADMISSION · 0 EXECS",
+    "alt": "Impressionist oil painting of the illuminated New York State Education Building in Albany, illustrating the $1.2 million settlement by PowerSchool Group LLC with New York regulators over a 2024 data breach."
+  },
   "nyag-sax-llp-cpa-data-breach-settlement": {
     "refImage": "/paint-refs/nyag-sax-llp-cpa-data-breach-settlement.jpg",
     "subject": "28 Liberty Street, Lower Manhattan (New York Attorney General Headquarters)",
@@ -2590,6 +2638,22 @@
     "toyText": "$600K SETTLEMENT",
     "toySubtext": "NO ADMISSION · 0 EXECS",
     "alt": "Impressionist oil painting of the Empire State Building at 350 Fifth Avenue in New York, Shutterstock's headquarters, illustrating its $600,000 subscription-practices settlement with the New York Attorney General."
+  },
+  "nyag-snap-inc-337m-multistate-consent-judgment": {
+    "refImage": "/paint-refs/nyag-snap-inc-337m-multistate-consent-judgment.jpg",
+    "subject": "Evan Spiegel, co-founder and C.E.O. of Snap Inc.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evan_Spiegel_at_TechCrunch_2.jpg",
+    "sourceLicense": "CC BY 2.0",
+    "isPortrait": true,
+    "focalPoint": {
+      "u": 0.51,
+      "v": 0.3
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "coins",
+    "toyText": "$337M / 8 YEARS",
+    "toySubtext": "NO LIABILITY · 0 EXECS",
+    "alt": "Impressionist oil portrait of Snap Inc. chief executive Evan Spiegel, illustrating the company’s $337.4 million multistate consent judgment with 38 attorneys general in which Snap denied liability and no executive was charged."
   },
   "pwc-hong-kong-evergrande-audit-sanctions": {
     "refImage": "/paint-refs/pwc-hong-kong-evergrande-audit-sanctions.jpg",
@@ -2830,6 +2894,22 @@
     "toyText": "CASES DISMISSED",
     "toySubtext": "SEC POLICY DISCRETION",
     "alt": "Impressionist oil painting of Federal Hall National Memorial on Wall Street in New York, illustrating the SEC dismissal of Section 15(b) dealer proceedings against Justin W. Keener and John D. Fierro."
+  },
+  "sec-eric-edward-lenzen-rule-102e-forthwith-suspension": {
+    "refImage": "/paint-refs/sec-eric-edward-lenzen-rule-102e-forthwith-suspension.jpg",
+    "subject": "U.S. Federal Building and Courthouse, Milwaukee, Wisconsin",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milwaukee_August_2022_065_(Federal_Building).jpg",
+    "sourceLicense": "CC BY-SA 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.54,
+      "v": 0.42
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "gavel-ripple",
+    "toyText": "630 DAYS LATE",
+    "toySubtext": "SEC RULE 102(E) BAR",
+    "alt": "Impressionist oil painting of the U.S. Federal Building and Courthouse in Milwaukee, Wisconsin, illustrating the SEC Rule 102(e)(2) order suspending former Milwaukee capital-markets attorney Eric Edward Lenzen."
   },
   "sec-finra-broad-street-srn-advisors-68m-etf-kickbacks": {
     "refImage": "/paint-refs/sec-finra-broad-street-srn-advisors-68m-etf-kickbacks.jpg",

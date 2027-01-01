@@ -1,0 +1,85 @@
+{
+  "id": "fc-2027-002",
+  "slug": "nyag-powerschool-1-2m-student-data-breach-settlement",
+  "publish_date": "2027-01-01T06:01:00-05:00",
+  "edition_date": "2027-01-01",
+  "city": "New York",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "New York Office of the Attorney General & New York State Education Department"
+  },
+  "category": "Corporate Data Security",
+  "agencies": [
+    "NY AG",
+    "NYSED"
+  ],
+  "docket_number": "NY OAG Assurance of Discontinuance No. 26-079 (Dec. 31, 2026)",
+  "legal_stage": "settlement",
+  "template": "news",
+  "eyebrow": "CORPORATE DATA SECURITY · NY AG & NYSED SETTLEMENT",
+  "headline": "Hackers Typed ‘0101010’ Into PowerSchool’s Unprotected Support Portal, Stole 1.49 Million New York Student and Teacher Records — and PowerSchool Pays 81 Cents a Head",
+  "deck": "New York Attorney General Letitia James and Education Commissioner Betty A. Rosa announced a $1.2 million Assurance of Discontinuance after investigators found PowerSchool ignored a 2023 internal warning and a ‘High’ Microsoft Azure alert before 90,723 Social Security numbers were exfiltrated.",
+  "byline": "By The New York & Regulation Desk",
+  "dateline": "NEW YORK",
+  "read_time_min": 4,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Dec. 31, New York Attorney General Letitia James and NYSED Commissioner Betty A. Rosa announced Assurance of Discontinuance No. 26-079 requiring PowerSchool Group LLC to pay $1.2 million in penalties and costs.",
+      "ago": "Dec 31"
+    },
+    {
+      "text": "The AOD details how attackers accessed PowerSchool’s MFA-free PowerSource portal using a subcontractor’s credentials and bogus case numbers ‘0101010’ and ‘10101010,’ exposing 1,486,090 New York students and teachers—including 90,723 Social Security numbers.",
+      "ago": "Dec 31"
+    }
+  ],
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "1,486,090 NY Students & Teachers Exposed (90,723 SSNs)",
+    "fine_usd": 1200000,
+    "fine_display": "$1.2M Penalties & Costs (~$0.81 Per Exposed New Yorker)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Assurance of Discontinuance; 0 Execs Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 89,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2027-01-01T06:05:00-05:00",
+    "components": {
+      "fine_ratio": 44,
+      "no_admission": 15,
+      "accountability_gap": 30
+    },
+    "rationale": "PowerSchool Group LLC settled New York Attorney General and NYSED findings over a preventable breach exposing 1,486,090 New York students and teachers (including 90,723 SSNs) for $1.2 million—roughly $0.81 per exposed New Yorker—while neither admitting nor denying the findings and facing zero individual charges."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 31, 2026, New York Attorney General Letitia James and New York State Education Department (NYSED) Commissioner Betty A. Rosa announced Assurance of Discontinuance No. 26-079 with PowerSchool Group LLC (headquartered in California and relocating to Plano, Texas) for $1,200,000 in penalties and costs. Investigating under NY Executive Law § 63(12), GBL § 349, and Education Law § 2-d(7), NYAG and NYSED found that around August 2024 attackers obtained credentials of a technical support engineer at subcontractor Movate to access PowerSchool's legacy PowerSource portal, which lacked multi-factor authentication for certain administrative users. Although the portal prompted for a customer support case number, PowerSchool did not verify whether the entered number matched an actual ticket; attackers repeatedly entered '0101010' and '10101010' from overseas IP addresses to exfiltrate thousands of school-district databases. PowerSchool had already flagged internal MFA deficiencies as 'high' risk in a November 2023 assessment, received September–October 2024 law enforcement warnings, and received an early-December 'High' severity Microsoft Azure alert on the same engineer's Office 365 account—resetting Office 365 without checking PowerSource. Between Dec. 21 and Dec. 28, 2024, attackers stole records of approximately 1,486,090 New York students and teachers (including 90,723 SSNs, medical alerts, and former-customer files PowerSchool was contractually obliged to delete); PowerSchool learned of the theft only when attackers emailed it on Dec. 28, 2024. Under AOD ¶ 26, PowerSchool neither admits nor denies the findings, pays $1.2 million (~$0.81 per exposed New Yorker), and agrees to security and 90-day post-contract data-deletion reforms. Zero executives were charged.",
+    "street_equivalent": "Leaving the master key to 1.49 million students' and teachers' files behind a support door that accepts '0101010' as a valid ticket number, ignoring a 2023 internal risk audit and a 'High' Microsoft alert, failing to delete former clients' files, finding out only when the intruders email you, and paying 81 cents per exposed person",
+    "street_sentence": "$1.2 million civil Assurance of Discontinuance paid to New York State plus security and 90-day data-deletion mandates, neither admitting nor denying the findings, with zero executives charged"
+  },
+  "sources": [
+    {
+      "title": "Attorney General James Secures $1.2 Million from Education Technology Company that Failed to Protect New Yorkers’ Personal Data",
+      "agency": "New York Office of the Attorney General",
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-12-million-education-technology-company-failed",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "In the Matter of Investigation of PowerSchool Group LLC — Assurance of Discontinuance No. 26-079",
+      "agency": "New York Office of the Attorney General & New York State Education Department",
+      "url": "https://ag.ny.gov/sites/default/files/settlements-agreements/powerschool-group-llc-assurance-of-discontinuance-2026.pdf",
+      "date": "2026-12-31"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "The New York State Education Building in Albany, headquarters of the New York State Education Department. On Dec. 31, NYAG and NYSED announced a $1.2 million Assurance of Discontinuance with PowerSchool Group LLC over a breach exposing 1.486 million New York students and teachers; PowerSchool neither admitted nor denied the findings.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}
