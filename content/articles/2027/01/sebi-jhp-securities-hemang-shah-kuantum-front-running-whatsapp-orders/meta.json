@@ -1,0 +1,96 @@
+{
+  "id": "fc-2027-009",
+  "slug": "sebi-jhp-securities-hemang-shah-kuantum-front-running-whatsapp-orders",
+  "publish_date": "2027-01-02T06:03:00-05:00",
+  "edition_date": "2027-01-02",
+  "city": "Mumbai",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Securities and Exchange Board of India (SEBI), Mumbai"
+  },
+  "category": "India & Market Abuse Oversight",
+  "agencies": [
+    "SEBI"
+  ],
+  "docket_number": "SEBI Adjudication Order No. Order/MS/RG/2026-27/32924 & Settlement Order No. SO/MS/RG/2026-27/8864 (Dec. 31, 2026)",
+  "legal_stage": "regulatory_order",
+  "template": "news",
+  "eyebrow": "SEBI FRONT-RUNNING PROBE · MUMBAI",
+  "headline": "Broker Took ₹74.88 Crore in ‘Big Client’ Orders on WhatsApp, Mailed Untimestamped Sheets From Chandigarh by Post, and Got a ₹4 Lakh Fine — Its Sixth SEBI Order Since 2010",
+  "deck": "Calling post-trade snail-mail order sheets ‘a mere afterthought engineered to project post-facto compliance,’ SEBI fined JHP Securities ₹4 lakh (~$4.7K) on Dec. 31—less than a third of the ₹12.35 lakh (~$14.5K) its own Authorised Person Hemang Shah paid to settle the same day.",
+  "byline": "By The South Asia Bureau",
+  "dateline": "MUMBAI",
+  "read_time_min": 4,
+  "layout_slot": "lead-grid",
+  "live_updates": [
+    {
+      "text": "On Dec. 31, SEBI Adjudicating Officer Medha Sonparote fined JHP Securities Private Limited ₹4,00,000 (~$4.7K) under Section 15HB for failing to keep pre-trade order records for ₹74.88 crore (~$8.79M) in Kuantum Papers trades during a front-running probe.",
+      "ago": "Dec 31"
+    },
+    {
+      "text": "In a companion Dec. 31 Settlement Order, JHP Authorised Person Hemang Shah—who admitted taking Big Client orders on WhatsApp without keeping logs while receiving untimestamped paper sheets from Chandigarh by regular post—settled without admission for ₹12,35,000 (~$14.5K).",
+      "ago": "Dec 31"
+    }
+  ],
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "₹74.88 Cr (~$8.79M) Unrecorded Big-Client Kuantum Trades (₹31.31 Cr on Front-Running Days)",
+    "fine_usd": 19190,
+    "fine_display": "₹16.35 Lakh (~$19.2K) Combined (₹4L JHP Penalty + ₹12.35L AP Settlement)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Monetary Penalty & No-Admission AP Settlement; 0 Broker Execs Penalized)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 87,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2027-01-02T06:06:00-05:00",
+    "components": {
+      "fine_ratio": 46,
+      "no_admission": 15,
+      "accountability_gap": 26
+    },
+    "rationale": "Despite five prior SEBI orders against JHP Securities since 2010 and ₹74.88 crore (~$8.79M) in unrecorded WhatsApp client trades during a Kuantum Papers front-running probe, SEBI fined the brokerage ₹4 lakh (~$4.7K) while its Authorised Person Hemang Shah settled for ₹12.35 lakh (~$14.5K) without admitting or denying the findings and with zero brokerage executives penalized."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In companion Dec. 31, 2026 orders signed by SEBI Adjudicating Officer Medha Sonparote—Adjudication Order No. Order/MS/RG/2026-27/32924 against JHP Securities Private Limited and Settlement Order No. SO/MS/RG/2026-27/8864 for its Authorised Person (AP) Hemang Shah—SEBI detailed glaring record-keeping failures uncovered while investigating alleged front-running of three 'Big Clients' (Kapmead Trading Pvt. Ltd., Demakin Enterprises Pvt. Ltd., and Chittorh Tradecom Pvt. Ltd.) by Navnit Gadoya, Surbhi Aggarwal, and Sudhanshu Aggarwal in Kuantum Papers Limited between Jan. 1 and Aug. 31, 2023. The Big Clients traded Rs. 7,487.97 lakh (Rs. 74.88 crore / ~$8.79 million at Rs. 85.2/USD) across 48 instances, including Rs. 3,130.56 lakh (Rs. 31.31 crore, or 41.81%) on 12 common trading days with the suspected front-runners. Both Hemang Shah and Kapmead director Rajeev Chopra told SEBI the orders were placed via WhatsApp calls and messages with no WhatsApp logs kept, followed by signed, untimestamped paper Order Placement Sheets mailed by normal post/courier from Chandigarh to Mumbai. Rejecting JHP's blame-shifting defense and noting couriered sheets from Chandigarh could not physically reach Mumbai prior to trade execution—calling them 'a mere afterthought engineered to project post-facto compliance'—SEBI cited five prior enforcement orders against JHP between 2010 and 2021 (including a 1-month BSE suspension in 2012 and a 3-month new-client ban in 2021) yet fined JHP just Rs. 4,00,000 (~$4,695) under Section 15HB. Hemang Shah settled the same day without admitting or denying the findings for Rs. 12,35,000 (~$14,495), bringing combined payments to Rs. 16.35 lakh (~$19,190) with zero JHP executives penalized.",
+    "street_equivalent": "Executing ₹74.88 crore in big-client stock orders off WhatsApp with zero logs during an active front-running timeline, mailing untimestamped paper confirmations 1,600 kilometers from Chandigarh to Mumbai after the fact, logging a sixth SEBI enforcement strike since 2010, and paying a ₹4 lakh corporate fine",
+    "street_sentence": "₹4,00,000 (~$4.7K) SEBI adjudication penalty on repeat-offender JHP Securities plus a ₹12,35,000 (~$14.5K) no-admission settlement from Authorised Person Hemang Shah—₹16.35 lakh (~$19.2K) total, with zero brokerage executives suspended or fined"
+  },
+  "sources": [
+    {
+      "title": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of JHP Securities Private Limited (Order/MS/RG/2026-27/32924)",
+      "agency": "Securities and Exchange Board of India (SEBI)",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-jhp-securities-private-limited_106590.html",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "SEBI Adjudication Order PDF — JHP Securities Private Limited (ORDER_1798699813.pdf)",
+      "agency": "Securities and Exchange Board of India (SEBI)",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/ORDER_1798699813.pdf",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Settlement Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of Mr. Hemang Shah (SO/MS/RG/2026-27/8864)",
+      "agency": "Securities and Exchange Board of India (SEBI)",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-mr-hemang-shah_106588.html",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "SEBI Settlement Order PDF — Mr. Hemang Shah (1798714811101_1.pdf)",
+      "agency": "Securities and Exchange Board of India (SEBI)",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798714811101_1.pdf",
+      "date": "2026-12-31"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "Phiroze Jeejeebhoy Towers (Bombay Stock Exchange) on Dalal Street in Mumbai. On Dec. 31, SEBI fined repeat-offender brokerage JHP Securities ₹4 lakh and settled with Authorised Person Hemang Shah for ₹12.35 lakh over unrecorded WhatsApp orders in a ₹74.88 crore Kuantum Papers front-running investigation.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

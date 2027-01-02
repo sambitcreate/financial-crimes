@@ -1,0 +1,84 @@
+{
+  "id": "fc-2027-007",
+  "slug": "sebi-fpi-qsf-quaestio-1498-crore-beneficial-ownership-settlement",
+  "publish_date": "2027-01-02T06:01:00-05:00",
+  "edition_date": "2027-01-02",
+  "city": "Mumbai",
+  "edition": "india",
+  "jurisdiction": {
+    "country_iso": "IN",
+    "venue": "Securities and Exchange Board of India (SEBI), Mumbai"
+  },
+  "category": "India & Foreign Portfolio Regulation",
+  "agencies": [
+    "SEBI"
+  ],
+  "docket_number": "SEBI Settlement Order No. SO/AK/BK/2026-27/9015 (Jan. 1, 2027)",
+  "legal_stage": "settlement",
+  "template": "news",
+  "eyebrow": "SEBI NEW YEAR’S DAY SETTLEMENT · MUMBAI",
+  "headline": "Foreign Fund QSF Invested ₹1,498 Crore Over Three Years Without Disclosing Beneficial Owners — Then Settled With SEBI on New Year’s Day for ₹27.6 Lakh",
+  "deck": "Category I Foreign Portfolio Investor QSF (formerly Quaestio Solutions Limited) resolved a three-year segregated-portfolio disclosure lapse covering ~$175.8 million in Indian investments for $32,424—0.02% of the undisclosed sum—without admitting or denying the findings.",
+  "byline": "By The South Asia Bureau",
+  "dateline": "MUMBAI",
+  "read_time_min": 3,
+  "layout_slot": "lead-live",
+  "live_updates": [
+    {
+      "text": "On Jan. 1, 2027, SEBI Adjudicating Officer Amit Kapoor issued Settlement Order No. SO/AK/BK/2026-27/9015 disposing of adjudication proceedings against Category I FPI QSF (formerly Quaestio Solutions Limited).",
+      "ago": "Jan 1"
+    },
+    {
+      "text": "SEBI had alleged QSF waited three years to disclose its June 2021 shift to a segregated portfolio while investing roughly ₹1,497.78 crore (~$175.80M) through August 2024 without beneficial-ownership details; QSF settled for ₹27,62,500 (~$32.4K, or 0.02%) without admitting or denying the findings.",
+      "ago": "Jan 1"
+    }
+  ],
+  "financials": {
+    "amount_usd": 175795775,
+    "amount_display": "₹1,497.78 Cr (~$175.80M) Invested Without Beneficial-Ownership Details (2021–2024)",
+    "fine_usd": 32424,
+    "fine_display": "₹27.625 Lakh (~$32.4K) Settlement Charge (0.02% of Undisclosed Investments)",
+    "fine_ratio_pct": 0.02,
+    "prison_months": 0,
+    "prison_display": "0 Days (No-Admission SEBI Settlement; 0 Individuals Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 99,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2027-01-02T06:06:00-05:00",
+    "components": {
+      "fine_ratio": 49,
+      "no_admission": 15,
+      "accountability_gap": 35
+    },
+    "rationale": "QSF (formerly Quaestio Solutions Limited) settled allegations that it invested roughly ₹1,497.78 crore (~$175.80M) over three years without disclosing segregated-portfolio beneficial ownership for ₹27.625 lakh (~$32.4K, or 0.02%), without admitting or denying the findings and with zero individuals charged."
+  },
+  "street_crime_compare": {
+    "exec_summary": "In Settlement Order No. SO/AK/BK/2026-27/9015 signed Jan. 1, 2027, Securities and Exchange Board of India (SEBI) Adjudicating Officer Amit Kapoor disposed of adjudication proceedings against Category I Foreign Portfolio Investor (FPI) QSF, formerly known as Quaestio Solutions Limited (PAN AAAAQ0779K). SEBI's Sept. 24, 2025 Show Cause Notice alleged violations of Regulation 22(1)(c) of the SEBI (Foreign Portfolio Investors) Regulations, 2019 and Clauses 12 and 14(i) of Part A of the May 30, 2024 FPI Master Circular: specifically, that QSF changed its structure from a non-segregated portfolio to a segregated portfolio effective June 11, 2021, waited three years to intimate the change, and invested approximately Rs. 1,497.78 crore (~$175.80 million at Rs. 85.2/USD) in Indian markets between June 11, 2021 and Aug. 2, 2024 without providing beneficial ownership details for the segregated portfolios. Applying under SEBI's settlement regulations on Jan. 2, 2026 without admitting or denying the facts or conclusions of law, QSF met SEBI's Internal Committee in June 2026, received High Powered Advisory Committee and Panel of Whole Time Members approval in July and October 2026, and remitted Rs. 27,62,500 (~$32,424, or 0.0184% of the Rs. 1,497.78 crore invested) on Dec. 1, 2026. Zero individuals were charged or penalized.",
+    "street_equivalent": "Quietly converting a foreign investment vehicle into a segregated-portfolio structure, deploying $175.8 million across Indian markets for three years without filing who actually owned the underlying portfolios, and clearing the regulatory slate for $32,424—two cents per $100 invested—without admitting a thing",
+    "street_sentence": "₹27,62,500 (~$32,424) SEBI settlement payment (0.02% of the ₹1,497.78 crore invested during the disclosure blackout), without admitting or denying the findings, with zero officers or fund managers penalized"
+  },
+  "sources": [
+    {
+      "title": "Settlement Order in the matter of delay in intimation change by FPI QSF (SO/AK/BK/2026-27/9015)",
+      "agency": "Securities and Exchange Board of India (SEBI)",
+      "url": "https://www.sebi.gov.in/enforcement/orders/jan-2027/settlement-order-in-the-matter-of-delay-in-intimation-change-by-fpi-qsf_106605.html",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "SEBI Settlement Order PDF (1798798529131_3.pdf — SO/AK/BK/2026-27/9015)",
+      "agency": "Securities and Exchange Board of India (SEBI)",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jan-2027/1798798529131_3.pdf",
+      "date": "2027-01-01"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "crimson",
+    "theme": "newsprint",
+    "caption": "Mumbai’s Bandra Kurla Complex financial district, home to SEBI headquarters. On Jan. 1, 2027, SEBI settled a three-year beneficial-ownership disclosure proceeding involving ₹1,497.78 crore in investments by Category I Foreign Portfolio Investor QSF for ₹27.625 lakh (~$32.4K) without admission.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

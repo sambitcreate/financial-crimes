@@ -1,0 +1,67 @@
+{
+  "id": "fc-2027-006",
+  "slug": "waag-kalshi-prediction-market-contempt-sanctions",
+  "publish_date": "2027-01-02T06:00:00-05:00",
+  "edition_date": "2027-01-02",
+  "city": "Seattle",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "King County Superior Court, State of Washington"
+  },
+  "category": "Prediction Markets & Gaming Enforcement",
+  "agencies": [
+    "WA AG"
+  ],
+  "docket_number": "State of Washington v. KalshiEX, LLC, No. 26-2-10264-3 SEA (Order Signed Dec. 23, 2026; Filed Dec. 24, 2026; Announced Dec. 31, 2026)",
+  "legal_stage": "interim_order",
+  "template": "news",
+  "eyebrow": "FIRST-IN-NATION CONTEMPT ORDER · SEATTLE",
+  "headline": "Kalshi Geofenced Its Own App in Washington — Then Let 14 Brokers Keep Routing Banned Bets; Judge Orders $120,000-a-Day Contempt Sanctions",
+  "deck": "In the nation’s first contempt ruling against a prediction market, King County Superior Court Judge John F. McHale imposed the maximum $125,000 Consumer Protection Act penalty plus $120,000 per calendar day retroactive to Nov. 5—roughly $6.72 million through Dec. 31, reducible by half if Kalshi purges contempt by Jan. 19.",
+  "byline": "By The Markets & State Enforcement Desk",
+  "dateline": "SEATTLE",
+  "read_time_min": 4,
+  "layout_slot": "lead-hero",
+  "live_updates": [
+    {
+      "text": "On Dec. 31, Washington Attorney General Nick Brown announced that King County Superior Court Judge John F. McHale found KalshiEX, LLC in civil contempt of an Aug. 12 preliminary injunction barring sports, election, political, culture, tech, science, and mention wagers in Washington.",
+      "ago": "Dec 31"
+    },
+    {
+      "text": "After Kalshi disclosed on Nov. 2 that 14 Futures Commission Merchant broker intermediaries were still offering enjoined contracts without Washington geofencing, the court imposed $120,000 per day in coercive sanctions retroactive to Nov. 5 plus a $125,000 CPA civil penalty and state attorneys’ fees.",
+      "ago": "Dec 31"
+    }
+  ],
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "Ongoing Enjoined Event-Contract Wagers Through 14 Brokers in Washington",
+    "fine_usd": 125000,
+    "fine_display": "$125K CPA Penalty + $120K/Day Coercive Sanctions From Nov. 5 (50% Purgeable by Jan. 19)",
+    "fine_ratio_pct": null,
+    "prison_months": null,
+    "prison_display": "Civil Contempt Order; Underlying State Lawsuit Pending",
+    "admitted_guilt": null
+  },
+  "slap_on_wrist_score": null,
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 31, 2026, Washington Attorney General Nick Brown announced an Order Enforcing Preliminary Injunction and Finding Defendant KalshiEX, LLC in Contempt and Entering Remedial Sanctions signed Dec. 23 and filed Dec. 24, 2026 by King County Superior Court Judge John F. McHale in State of Washington v. KalshiEX, LLC (No. 26-2-10264-3 SEA). On Aug. 12, 2026, the court had preliminarily enjoined Kalshi from offering or facilitating event contracts in Washington related to sports, elections, politics, entertainment, culture, tech and science, or mentions, ordering GeoComply geofencing. While Kalshi geofenced its own direct website and app, it admitted in a Nov. 2, 2026 letter that 14 Futures Commission Merchant (FCM) broker intermediaries continued offering enjoined Kalshi contracts in Washington without geographic restrictions—doing nothing beyond mailing them a copy of the injunction. Judge McHale rejected Kalshi's claim that federal 'impartial access' rules barred restricting brokers, pointing to KalshiEX Rulebook v. 1.31 powers to demand customer addresses, freeze broker accounts, and impose geo-restrictions at its sole discretion. Finding the statutory $2,000/day contempt cap inadequate for a multi-billion-dollar company, the court imposed $120,000 per calendar day in coercive remedial sanctions retroactive to Nov. 5, 2026 (roughly $6.72 million accrued through Dec. 31, reducible by half if Kalshi purges contempt via sworn affidavit by Jan. 19, 2027), the statutory maximum $125,000 Consumer Protection Act penalty under RCW 19.86.140, and the State's attorneys' fees and costs. The underlying state gambling and CPA lawsuit remains pending.",
+    "street_equivalent": "Locking the front door of an unlicensed sportsbook after a judge orders you closed, leaving 14 side-door bookies routing wagers onto your house ledger, handing them a photocopy of the injunction, and telling the court federal exchange rules forbid telling them to stop",
+    "street_sentence": "Civil contempt finding with $120,000/day coercive sanctions retroactive to Nov. 5, 2026 (reducible by 50% if compliance is sworn by Jan. 19, 2027), a $125,000 statutory CPA injunction penalty, and state attorneys' fees while the underlying lawsuit proceeds"
+  },
+  "sources": [
+    {
+      "title": "WA judge finds Kalshi in contempt of court order",
+      "agency": "Washington State Office of the Attorney General",
+      "url": "https://www.atg.wa.gov/news/news-releases/wa-judge-finds-kalshi-contempt-court-order",
+      "date": "2026-12-31"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "slate",
+    "theme": "newsprint",
+    "caption": "The King County Courthouse in downtown Seattle, where Superior Court Judge John F. McHale signed a Dec. 23 civil contempt order against KalshiEX, LLC imposing $120,000-a-day retroactive sanctions and a $125,000 Consumer Protection Act penalty while the state’s gambling lawsuit proceeds.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "fc-2027-008",
+  "slug": "waag-russell-wilson-why-not-you-foundation-charity-settlement",
+  "publish_date": "2027-01-02T06:02:00-05:00",
+  "edition_date": "2027-01-02",
+  "city": "Seattle",
+  "edition": "us",
+  "jurisdiction": {
+    "country_iso": "US",
+    "venue": "King County Superior Court, State of Washington"
+  },
+  "category": "Charity Governance & Nonprofit Oversight",
+  "agencies": [
+    "WA AG"
+  ],
+  "docket_number": "In re: Russell Wilson Foundation d/b/a Why Not You Foundation, No. 26-2-41880-2 SEA (Assurance of Discontinuance, Dec. 30, 2026)",
+  "legal_stage": "settlement",
+  "template": "news",
+  "eyebrow": "CHARITY GOVERNANCE SETTLEMENT · SEATTLE",
+  "headline": "Russell Wilson’s Charity Tied a Charter School Grant to Buying From a Director-Linked Firm — and Pays Washington $250,000 Plus Mandatory ‘Nonprofit Fundamentals’ Class",
+  "deck": "Washington Attorney General Nick Brown filed an Assurance of Discontinuance finding the Why Not You Foundation’s friends-and-associates board bypassed conflict rules from 2019 to 2022; the charity denies wrongdoing, commits $1 million in local grants, and must elect two unrelated directors.",
+  "byline": "By The Philanthropy & State Enforcement Desk",
+  "dateline": "SEATTLE",
+  "read_time_min": 4,
+  "layout_slot": "lead-right",
+  "live_updates": [
+    {
+      "text": "On Dec. 30, Washington Attorney General Nick Brown announced a $250,000 Assurance of Discontinuance with the Russell Wilson Foundation d/b/a Why Not You Foundation in King County Superior Court (No. 26-2-41880-2 SEA).",
+      "ago": "Dec 30"
+    },
+    {
+      "text": "State investigators found the board—composed mainly of Wilson’s relatives and business associates—failed to follow conflict-of-interest law between 2019 and 2022 when tying a charter school grant to a director-affiliated vendor and hiring another director’s law firm; the charity denies wrongdoing and must add two independent directors by Aug. 31, 2027.",
+      "ago": "Dec 30"
+    }
+  ],
+  "financials": {
+    "amount_usd": null,
+    "amount_display": "2019–2022 Conflicted Charter-School Grant & Director-Firm Services (Plus $1M Grant Pledge)",
+    "fine_usd": 250000,
+    "fine_display": "$250,000 to WA AG (+ $1M Mandatory WA Charity Grants by End of 2027)",
+    "fine_ratio_pct": null,
+    "prison_months": 0,
+    "prison_display": "0 Days (Assurance of Discontinuance; 0 Directors Fined or Charged)",
+    "admitted_guilt": false
+  },
+  "slap_on_wrist_score": 77,
+  "score_provenance": {
+    "model": "gemini-4-neon-high",
+    "prompt_sha256": "fc241c944c3f42c86c2c31874ec19eb107aa27995999479a03f51aaf3a8de5d1",
+    "judged_at": "2027-01-02T06:06:00-05:00",
+    "components": {
+      "fine_ratio": 34,
+      "no_admission": 15,
+      "accountability_gap": 28
+    },
+    "rationale": "The Russell Wilson Foundation d/b/a Why Not You Foundation resolved 2019–2022 board conflict-of-interest findings via an Assurance of Discontinuance paying $250,000 to the Washington Attorney General (alongside a $1 million charitable grant commitment and governance training) while denying wrongdoing and facing zero individual director penalties."
+  },
+  "street_crime_compare": {
+    "exec_summary": "On Dec. 30, 2026, Washington Attorney General Nick Brown announced an Assurance of Discontinuance filed in King County Superior Court (In re: Russell Wilson Foundation d/b/a Why Not You Foundation, No. 26-2-41880-2 SEA) under Washington's Nonprofit Corporation Act (RCW 24.03A.956). Incorporated in February 2014 in Seattle by former NFL quarterback Russell Wilson, the charity was governed by a board consisting primarily of individuals related to or having business relationships with Wilson. Following an investigation under RCW 24.03A.950, the Attorney General found that between at least 2019 and 2022 the Foundation's directors and officers did not strictly follow its own conflicts-of-interest policy or RCW 24.03A.615—specifically making a grant to a Washington charter school conditioned on purchasing and using educational programming from a business affiliated with some of the Foundation's directors, and hiring a law firm associated with a Foundation director/officer for professional services. Under Paragraph 3.5, the Foundation expressly denies any wrongdoing and does not admit violating the Nonprofit Corporation Act, while agreeing to pay $250,000 to the Attorney General's Office within 90 days (under RCW 24.03A.958), distribute $1 million in pledged grants to Washington partner charities by the end of 2027 (documented by Jan. 31, 2028), elect two new volunteer directors with no family or business ties to existing board members by Aug. 31, 2027, adopt formal disinterested-director conflict voting rules, and complete nonprofit governance training such as the Nonprofit Association of Washington's 'Nonprofit Fundamentals' course. Zero individual directors were fined or charged.",
+    "street_equivalent": "Staffing a celebrity public charity’s board with relatives and business partners, conditioning a charter school’s grant on buying curriculum from a director-linked company and hiring another director’s law firm without statutory conflict sign-off, then resolving the state probe for $250,000, two outside seats, and a governance class while denying wrongdoing",
+    "street_sentence": "$250,000 payment to the Washington Attorney General, $1 million in documented Washington charity grants by end of 2027, election of two independent volunteer directors, and mandatory governance training, with denial of wrongdoing and zero individual penalties"
+  },
+  "sources": [
+    {
+      "title": "Washington settles with the Why Not You Foundation over alleged charity law violations",
+      "agency": "Washington State Office of the Attorney General",
+      "url": "https://www.atg.wa.gov/news/news-releases/washington-settles-why-not-you-foundation-over-alleged-charity-law-violations",
+      "date": "2026-12-30"
+    }
+  ],
+  "interactive_art_spec": {
+    "accent": "gold",
+    "theme": "newsprint",
+    "caption": "Former Seattle Seahawks quarterback Russell Wilson, founder and namesake of the Why Not You Foundation. On Dec. 30, the Seattle charity agreed to pay $250,000 to Washington State, elect two unrelated directors, and complete governance training to resolve 2019–2022 conflict-of-interest findings while denying wrongdoing.",
+    "credit": "Oil Study · The Financial Crimes"
+  },
+  "status": "published"
+}

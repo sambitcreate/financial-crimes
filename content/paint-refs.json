@@ -2703,6 +2703,22 @@
     "toySubtext": "$49.9M CHECK · D.P.A.",
     "alt": "Monochrome impressionist oil portrait of early Bitcoin investor Roger Ver, accompanying an Opinion column on his $49.9 million exit-tax deferred prosecution agreement with zero prison time."
   },
+  "sebi-fpi-qsf-quaestio-1498-crore-beneficial-ownership-settlement": {
+    "refImage": "/paint-refs/sebi-fpi-qsf-quaestio-1498-crore-beneficial-ownership-settlement.jpg",
+    "subject": "Bandra Kurla Complex financial district, Mumbai (headquarters of SEBI)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bandra-Kurla-Complex-Mumbai-Maharashtra-India.jpg",
+    "sourceLicense": "CC BY 4.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.45,
+      "v": 0.56
+    },
+    "paletteMood": "verdict-crimson",
+    "toyKind": "stamp",
+    "toyText": "0.018% SETTLEMENT",
+    "toySubtext": "NO ADMISSION · 3-YR DELAY",
+    "alt": "Impressionist oil painting of Mumbai's Bandra Kurla Complex financial district, illustrating SEBI's Jan. 1, 2027 settlement order with Foreign Portfolio Investor QSF over ₹1,497.78 crore invested without segregated-portfolio beneficial-ownership disclosures."
+  },
   "sebi-gb-global-mandhana-fund-diversion-order": {
     "refImage": "/paint-refs/sebi-gb-global-mandhana-fund-diversion-order.jpg",
     "subject": "SEBI Bhavan, Bandra Kurla Complex, Mumbai",
@@ -2734,6 +2750,22 @@
     "toyText": "₹4,844 CR ESCROW",
     "toySubtext": "APPEAL PENDING",
     "alt": "Impressionist oil painting of Phiroze Jeejeebhoy Towers on Dalal Street in Mumbai, illustrating SEBI's ₹4,843.57 crore options-manipulation order against Jane Street trading affiliates."
+  },
+  "sebi-jhp-securities-hemang-shah-kuantum-front-running-whatsapp-orders": {
+    "refImage": "/paint-refs/sebi-jhp-securities-hemang-shah-kuantum-front-running-whatsapp-orders.jpg",
+    "subject": "Bombay Stock Exchange (Phiroze Jeejeebhoy Towers) on Dalal Street, Mumbai",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BSE_building_at_Dalal_Street.JPG",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.45,
+      "v": 0.46
+    },
+    "paletteMood": "bullion-gold",
+    "toyKind": "envelopes",
+    "toyText": "₹4L FINE · 6TH HIT",
+    "toySubtext": "WHATSAPP TRADES BY POST",
+    "alt": "Impressionist oil painting of the Bombay Stock Exchange tower on Dalal Street in Mumbai, illustrating SEBI's Dec. 31, 2026 adjudication penalty against JHP Securities and settlement with Authorised Person Hemang Shah over unrecorded WhatsApp orders."
   },
   "sebi-kanodia-front-running-oath-penalty": {
     "refImage": "/paint-refs/sebi-kanodia-front-running-oath-penalty.jpg",
@@ -3470,5 +3502,37 @@
     "toyText": "99.96% NEGATIVE",
     "toySubtext": "46 MOS · OUT IN 15 MOS",
     "alt": "Impressionist oil painting of the carved sandstone portico of Halifax Town Hall in Calderdale, West Yorkshire, illustrating the sentencing of former councillor Faisal Shoukat over RT Diagnostics’ fraudulent Covid-19 testing lab."
+  },
+  "waag-kalshi-prediction-market-contempt-sanctions": {
+    "refImage": "/paint-refs/waag-kalshi-prediction-market-contempt-sanctions.jpg",
+    "subject": "King County Courthouse in downtown Seattle, Washington",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seattle_-_King_County_Courthouse_03.jpg",
+    "sourceLicense": "CC BY-SA 3.0",
+    "isPortrait": false,
+    "focalPoint": {
+      "u": 0.65,
+      "v": 0.44
+    },
+    "paletteMood": "subpoena-cobalt",
+    "toyKind": "gavel-ripple",
+    "toyText": "$120K/DAY CONTEMPT",
+    "toySubtext": "14 BROKERS · JAN 19 PURGE",
+    "alt": "Impressionist oil painting of the King County Courthouse in downtown Seattle, illustrating the Superior Court's civil contempt order against KalshiEX, LLC while Washington's gambling lawsuit proceeds."
+  },
+  "waag-russell-wilson-why-not-you-foundation-charity-settlement": {
+    "refImage": "/paint-refs/waag-russell-wilson-why-not-you-foundation-charity-settlement.jpg",
+    "subject": "Russell Wilson, founder and namesake of the Why Not You Foundation",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wilson_2021.jpg",
+    "sourceLicense": "CC BY-SA 2.0",
+    "isPortrait": true,
+    "focalPoint": {
+      "u": 0.38,
+      "v": 0.21
+    },
+    "paletteMood": "courtroom-ochre",
+    "toyKind": "coins",
+    "toyText": "$250K · NO ADMIT",
+    "toySubtext": "CHARITY CONFLICT OVERHAUL",
+    "alt": "Impressionist oil portrait of Russell Wilson, founder of the Why Not You Foundation, illustrating the charity's Dec. 30, 2026 Assurance of Discontinuance with Washington State resolving conflict-of-interest allegations while denying wrongdoing."
   }
 }
